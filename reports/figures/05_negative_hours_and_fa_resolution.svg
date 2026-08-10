@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="600" viewBox="0 0 1150 600">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#172033}.title{font-size:24px;font-weight:700}.axis{font-size:12px;fill:#536078}.value{font-size:12px;font-weight:600}.grid{stroke:#dfe5ec;stroke-width:1}.axisline{stroke:#7d899d;stroke-width:1.2}</style>
+<text x="60" y="38" class="title">Negative hours and zero-event 95% bound (3/T)</text>
+<line x1="85" y1="470.0" x2="1060" y2="470.0" class="grid"/>
+<text x="75" y="474.0" text-anchor="end" class="axis">0.0 h</text>
+<text x="1070" y="474.0" class="axis">0.00</text>
+<line x1="85" y1="392.0" x2="1060" y2="392.0" class="grid"/>
+<text x="75" y="396.0" text-anchor="end" class="axis">2.2 h</text>
+<text x="1070" y="396.0" class="axis">0.67</text>
+<line x1="85" y1="314.0" x2="1060" y2="314.0" class="grid"/>
+<text x="75" y="318.0" text-anchor="end" class="axis">4.4 h</text>
+<text x="1070" y="318.0" class="axis">1.35</text>
+<line x1="85" y1="236.0" x2="1060" y2="236.0" class="grid"/>
+<text x="75" y="240.0" text-anchor="end" class="axis">6.6 h</text>
+<text x="1070" y="240.0" class="axis">2.02</text>
+<line x1="85" y1="158.0" x2="1060" y2="158.0" class="grid"/>
+<text x="75" y="162.0" text-anchor="end" class="axis">8.8 h</text>
+<text x="1070" y="162.0" class="axis">2.69</text>
+<line x1="85" y1="80.0" x2="1060" y2="80.0" class="grid"/>
+<text x="75" y="84.0" text-anchor="end" class="axis">10.9 h</text>
+<text x="1070" y="84.0" class="axis">3.36</text>
+<rect x="128.9" y="80.0" width="74.8" height="390.0" fill="#4c78a8" rx="3"/>
+<circle cx="166.2" cy="438.2" r="6" fill="#d1495b"/>
+<text x="166.2" y="490" text-anchor="end" transform="rotate(-35 166.2 490)" class="axis">crowd/test</text>
+<rect x="291.4" y="155.5" width="74.8" height="314.5" fill="#4c78a8" rx="3"/>
+<circle cx="328.8" cy="430.6" r="6" fill="#d1495b"/>
+<text x="328.8" y="490" text-anchor="end" transform="rotate(-35 328.8 490)" class="axis">crowd/train</text>
+<rect x="453.9" y="438.2" width="74.8" height="31.8" fill="#4c78a8" rx="3"/>
+<circle cx="491.2" cy="80.0" r="6" fill="#d1495b"/>
+<text x="491.2" y="490" text-anchor="end" transform="rotate(-35 491.2 490)" class="axis">crowd/validation</text>
+<rect x="616.4" y="420.2" width="74.8" height="49.8" fill="#4c78a8" rx="3"/>
+<circle cx="653.8" cy="221.0" r="6" fill="#d1495b"/>
+<text x="653.8" y="490" text-anchor="end" transform="rotate(-35 653.8 490)" class="axis">farfield/test</text>
+<rect x="778.9" y="107.2" width="74.8" height="362.8" fill="#4c78a8" rx="3"/>
+<circle cx="816.2" cy="435.8" r="6" fill="#d1495b"/>
+<text x="816.2" y="490" text-anchor="end" transform="rotate(-35 816.2 490)" class="axis">farfield/train</text>
+<rect x="941.4" y="434.1" width="74.8" height="35.9" fill="#4c78a8" rx="3"/>
+<circle cx="978.8" cy="124.6" r="6" fill="#d1495b"/>
+<text x="978.8" y="490" text-anchor="end" transform="rotate(-35 978.8 490)" class="axis">farfield/validation</text>
+<rect x="85" y="570" width="20" height="12" fill="#4c78a8"/><text x="113" y="580" class="axis">negative hours (left axis)</text>
+<circle cx="345" cy="576" r="6" fill="#d1495b"/><text x="360" y="580" class="axis">3/T FA/hour (right axis)</text>
+</svg>

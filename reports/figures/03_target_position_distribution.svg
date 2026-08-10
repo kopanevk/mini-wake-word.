@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#172033}.title{font-size:24px;font-weight:700}.axis{font-size:12px;fill:#536078}.value{font-size:12px;font-weight:600}.grid{stroke:#dfe5ec;stroke-width:1}.axisline{stroke:#7d899d;stroke-width:1.2}</style>
+<text x="60" y="38" class="title">Position of the first exact «алиса» token</text>
+<line x1="80" y1="435.0" x2="1070" y2="435.0" class="grid"/>
+<text x="70" y="439.0" text-anchor="end" class="axis">0</text>
+<line x1="80" y1="363.0" x2="1070" y2="363.0" class="grid"/>
+<text x="70" y="367.0" text-anchor="end" class="axis">29</text>
+<line x1="80" y1="291.0" x2="1070" y2="291.0" class="grid"/>
+<text x="70" y="295.0" text-anchor="end" class="axis">59</text>
+<line x1="80" y1="219.0" x2="1070" y2="219.0" class="grid"/>
+<text x="70" y="223.0" text-anchor="end" class="axis">88</text>
+<line x1="80" y1="147.0" x2="1070" y2="147.0" class="grid"/>
+<text x="70" y="151.0" text-anchor="end" class="axis">118</text>
+<line x1="80" y1="75.0" x2="1070" y2="75.0" class="grid"/>
+<text x="70" y="79.0" text-anchor="end" class="axis">147</text>
+<rect x="109.7" y="381.1" width="105.6" height="53.9" rx="3" fill="#b64b2a"/>
+<text x="162.5" y="374.1" text-anchor="middle" class="value">22</text>
+<text x="162.5" y="453" text-anchor="end" transform="rotate(-35 162.5 453)" class="axis">farfield/first</text>
+<rect x="274.7" y="239.1" width="105.6" height="195.9" rx="3" fill="#b64b2a"/>
+<text x="327.5" y="232.1" text-anchor="middle" class="value">80</text>
+<text x="327.5" y="453" text-anchor="end" transform="rotate(-35 327.5 453)" class="axis">farfield/middle</text>
+<rect x="439.7" y="432.6" width="105.6" height="2.4" rx="3" fill="#b64b2a"/>
+<text x="492.5" y="425.6" text-anchor="middle" class="value">1</text>
+<text x="492.5" y="453" text-anchor="end" transform="rotate(-35 492.5 453)" class="axis">farfield/last</text>
+<rect x="604.7" y="75.0" width="105.6" height="360.0" rx="3" fill="#b64b2a"/>
+<text x="657.5" y="87.0" text-anchor="middle" class="value">147</text>
+<text x="657.5" y="453" text-anchor="end" transform="rotate(-35 657.5 453)" class="axis">crowd/first</text>
+<rect x="769.7" y="334.6" width="105.6" height="100.4" rx="3" fill="#b64b2a"/>
+<text x="822.5" y="327.6" text-anchor="middle" class="value">41</text>
+<text x="822.5" y="453" text-anchor="end" transform="rotate(-35 822.5 453)" class="axis">crowd/middle</text>
+<rect x="934.7" y="430.1" width="105.6" height="4.9" rx="3" fill="#b64b2a"/>
+<text x="987.5" y="423.1" text-anchor="middle" class="value">2</text>
+<text x="987.5" y="453" text-anchor="end" transform="rotate(-35 987.5 453)" class="axis">crowd/last</text>
+<line x1="80" y1="435" x2="1070" y2="435" class="axisline"/>
+<text x="20" y="255.0" transform="rotate(-90 20 255.0)" text-anchor="middle" class="axis">positive utterances</text>
+</svg>

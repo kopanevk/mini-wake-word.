@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Алиса — manual audio review</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17211b;
+      --muted: #667069;
+      --line: #dce2dc;
+      --paper: #ffffff;
+      --wash: #f4f7f4;
+      --accent: #176b45;
+      --accent-soft: #e4f3eb;
+      --present: #19724a;
+      --absent: #b83a3a;
+      --uncertain: #9a6700;
+      --truncated: #6847b7;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+    }
+
+    button,
+    input { font: inherit; }
+
+    .page-header {
+      padding: 24px max(18px, calc((100vw - 1120px) / 2));
+      color: #f8fffa;
+      background: #183d2e;
+    }
+
+    .page-header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+      letter-spacing: -0.02em;
+    }
+
+    .page-header p {
+      max-width: 760px;
+      margin: 0;
+      color: #cfe1d6;
+      line-height: 1.45;
+    }
+
+    .review-bar {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid #cfd8d1;
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 5px 18px rgba(23, 33, 27, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .review-bar__inner {
+      display: flex;
+      max-width: 1120px;
+      min-height: 68px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .summary-item {
+      display: inline-flex;
+      gap: 5px;
+      padding: 6px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      background: #fff;
+      font-size: 0.79rem;
+      white-space: nowrap;
+    }
+
+    .summary-item strong { color: var(--ink); }
+
+    .summary-item--reviewed {
+      border-color: #b9d7c6;
+      background: var(--accent-soft);
+    }
+
+    .actions {
+      display: flex;
+      flex-shrink: 0;
+      gap: 8px;
+    }
+
+    .button {
+      min-height: 38px;
+      padding: 8px 13px;
+      border: 1px solid #bfc9c1;
+      border-radius: 9px;
+      color: var(--ink);
+      background: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .button:hover { background: #f3f6f3; }
+
+    .button:focus-visible,
+    input:focus-visible,
+    audio:focus-visible {
+      outline: 3px solid rgba(23, 107, 69, 0.28);
+      outline-offset: 2px;
+    }
+
+    .button--primary {
+      border-color: var(--accent);
+      color: #fff;
+      background: var(--accent);
+    }
+
+    .button--primary:hover { background: #115b39; }
+
+    main {
+      width: min(1120px, calc(100% - 36px));
+      margin: 18px auto 42px;
+    }
+
+    .notice {
+      min-height: 22px;
+      margin: 0 2px 10px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .notice[data-kind="error"] { color: var(--absent); }
+    .notice[data-kind="success"] { color: var(--present); }
+
+    .sample-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .sample-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(330px, 0.8fr);
+      gap: 14px 20px;
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-left: 4px solid #bec7c0;
+      border-radius: 12px;
+      background: var(--paper);
+      box-shadow: 0 2px 7px rgba(23, 33, 27, 0.035);
+      scroll-margin-top: 88px;
+    }
+
+    .sample-card.is-current {
+      border-color: #78a98f;
+      border-left-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(23, 107, 69, 0.10);
+    }
+
+    .sample-card[data-status="PRESENT"] { border-left-color: var(--present); }
+    .sample-card[data-status="ABSENT"] { border-left-color: var(--absent); }
+    .sample-card[data-status="UNCERTAIN"] { border-left-color: var(--uncertain); }
+    .sample-card[data-status="TRUNCATED"] { border-left-color: var(--truncated); }
+
+    .sample-title-row {
+      display: flex;
+      min-width: 0;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .sample-number {
+      flex: 0 0 auto;
+      color: var(--accent);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sample-filename {
+      overflow: hidden;
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.96rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 9px 31px;
+    }
+
+    .tag {
+      padding: 3px 7px;
+      border-radius: 6px;
+      color: #526057;
+      background: #edf1ed;
+      font-size: 0.75rem;
+    }
+
+    .source {
+      overflow-wrap: anywhere;
+      margin: 0 0 8px 31px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .transcription {
+      margin: 0 0 12px 31px;
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+
+    audio {
+      display: block;
+      width: calc(100% - 31px);
+      height: 40px;
+      margin-left: 31px;
+    }
+
+    .review-controls {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      justify-content: center;
+      gap: 11px;
+    }
+
+    fieldset {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    legend {
+      width: 100%;
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .status-option {
+      display: flex;
+      min-height: 36px;
+      padding: 7px 9px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 750;
+      cursor: pointer;
+    }
+
+    .status-option:hover { background: #f6f8f6; }
+    .status-option:has(input:checked) { background: #f0f5f1; }
+    .status-option--present:has(input:checked) { border-color: var(--present); color: var(--present); }
+    .status-option--absent:has(input:checked) { border-color: var(--absent); color: var(--absent); }
+    .status-option--uncertain:has(input:checked) { border-color: var(--uncertain); color: var(--uncertain); }
+    .status-option--truncated:has(input:checked) { border-color: var(--truncated); color: var(--truncated); }
+
+    .comment-label {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .comment-input {
+      width: 100%;
+      min-height: 38px;
+      margin-top: 6px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    .comment-input::placeholder { color: #9aa29c; }
+
+    @media (max-width: 830px) {
+      .review-bar { position: static; }
+      .review-bar__inner { align-items: stretch; flex-direction: column; }
+      .actions { width: 100%; }
+      .actions .button { flex: 1; }
+      .sample-card { grid-template-columns: 1fr; }
+      .sample-card { scroll-margin-top: 14px; }
+    }
+
+    @media (max-width: 520px) {
+      .page-header { padding-top: 19px; padding-bottom: 19px; }
+      main { width: min(100% - 20px, 1120px); }
+      .sample-card { padding: 13px 12px; }
+      .metadata, .source, .transcription, audio { margin-left: 0; }
+      audio { width: 100%; }
+      fieldset { grid-template-columns: 1fr; }
+      .actions { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Manual audio check: «Алиса»</h1>
+    <p>Прослушайте каждый WAV столько раз, сколько нужно, затем выберите один статус. Результаты сохраняются в этом браузере автоматически.</p>
+  </header>
+
+  <section class="review-bar" aria-label="Review summary and actions">
+    <div class="review-bar__inner">
+      <div class="summary" aria-live="polite">
+        <span class="summary-item summary-item--reviewed">Reviewed: <strong id="reviewed-count">0 / 24</strong></span>
+        <span class="summary-item">PRESENT: <strong id="present-count">0</strong></span>
+        <span class="summary-item">ABSENT: <strong id="absent-count">0</strong></span>
+        <span class="summary-item">UNCERTAIN: <strong id="uncertain-count">0</strong></span>
+        <span class="summary-item">TRUNCATED: <strong id="truncated-count">0</strong></span>
+      </div>
+      <div class="actions">
+        <button class="button button--primary" id="play-next" type="button">Play next unreviewed</button>
+        <button class="button" id="export-results" type="button">Export results</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <p class="notice" id="notice" aria-live="polite"></p>
+    <div class="sample-list" id="sample-list"></div>
+  </main>
+
+  <script>
+    "use strict";
+
+    const samples = [
+      { filename: "crowd_test_003834.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "test", transcription: "привет алиса время работы парка в отеле", duration: "6.385063", expectedTargetPosition: "middle" },
+      { filename: "crowd_test_007524.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "test", transcription: "алиса в стране чудес", duration: "2.114125", expectedTargetPosition: "first" },
+      { filename: "crowd_test_009036.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "test", transcription: "алиса примите заказ и доставьте по моему адресу творог однопроцентной жирности производства авида", duration: "14.18", expectedTargetPosition: "first" },
+      { filename: "crowd_test_009379.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "test", transcription: "алиса расскажи про подробности и ремонте одежды в отеле", duration: "6.08", expectedTargetPosition: "first" },
+      { filename: "crowd_train_002210.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "train", transcription: "алиса как мне связаться с администратором", duration: "2.48", expectedTargetPosition: "first" },
+      { filename: "crowd_train_004351.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "train", transcription: "сбер филатов энд карас алиса", duration: "3.68", expectedTargetPosition: "last" },
+      { filename: "crowd_train_006168.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "train", transcription: "сбер алиса сколько будет пятьдесят процентов от трех тысяч", duration: "5.154438", expectedTargetPosition: "middle" },
+      { filename: "crowd_train_006212.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "train", transcription: "алиса конфеты один килограмм коровка", duration: "4.88", expectedTargetPosition: "first" },
+      { filename: "crowd_validation_000021.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "validation", transcription: "алиса давай посмотрим какое нибудь спортивное событие прямой эфир", duration: "7.1", expectedTargetPosition: "first" },
+      { filename: "crowd_validation_000073.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "validation", transcription: "алиса включи форест гамп с субтитрами", duration: "4.66", expectedTargetPosition: "first" },
+      { filename: "crowd_validation_000226.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "validation", transcription: "алиса закажи двухсот пятидесяти граммовую пачку макарон ричард", duration: "9.72", expectedTargetPosition: "first" },
+      { filename: "crowd_validation_000292.wav", source: "bond005/sberdevices_golos_10h_crowd", domain: "crowd", split: "validation", transcription: "алиса закажи мне корм вискас для котят мягкий с курицей", duration: "8.1", expectedTargetPosition: "first" },
+      { filename: "farfield_test_000264.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "test", transcription: "салют алиса найди мне ларса фонтриера антихрист", duration: "2.935188", expectedTargetPosition: "middle" },
+      { filename: "farfield_test_001243.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "test", transcription: "салют алиса смести будильник на сегодня на два часа", duration: "3.827313", expectedTargetPosition: "middle" },
+      { filename: "farfield_test_001546.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "test", transcription: "афина алиса какая завтра будет погода", duration: "4.565375", expectedTargetPosition: "middle" },
+      { filename: "farfield_test_001653.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "test", transcription: "салют алиса работы ханта молодого режиссера в студию по порядку", duration: "7.329562", expectedTargetPosition: "middle" },
+      { filename: "farfield_train_002133.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "train", transcription: "афина останови будильник алиса", duration: "3.63325", expectedTargetPosition: "last" },
+      { filename: "farfield_train_002645.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "train", transcription: "алиса оплати связь другу", duration: "2.348813", expectedTargetPosition: "first" },
+      { filename: "farfield_train_004678.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "train", transcription: "джой алиса какая валюта в италии", duration: "4.508563", expectedTargetPosition: "middle" },
+      { filename: "farfield_train_008563.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "train", transcription: "алиса какая валюта используется в нью йорке", duration: "3.361687", expectedTargetPosition: "first" },
+      { filename: "farfield_validation_000121.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "validation", transcription: "алиса какая валюта используется в манчестере", duration: "3.201062", expectedTargetPosition: "first" },
+      { filename: "farfield_validation_000316.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "validation", transcription: "сбер алиса зайди в приложение будильник семь ноль ноль вторник", duration: "4.789562", expectedTargetPosition: "middle" },
+      { filename: "farfield_validation_000742.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "validation", transcription: "алиса посчитай сколько будет двести пятьдесят пять в квадрате", duration: "8.35175", expectedTargetPosition: "first" },
+      { filename: "farfield_validation_000774.wav", source: "bond005/sberdevices_golos_100h_farfield", domain: "farfield", split: "validation", transcription: "алиса какая валюта в зимбабве", duration: "2.703313", expectedTargetPosition: "first" }
+    ];
+
+    const statuses = ["PRESENT", "ABSENT", "UNCERTAIN", "TRUNCATED"];
+    const testStorageSuffix = new URLSearchParams(window.location.search).has("test") ? ".test" : "";
+    const storageKey = "miniWakeWord.alisaAudioManualReview.v1" + testStorageSuffix;
+    const sampleList = document.getElementById("sample-list");
+    const notice = document.getElementById("notice");
+    let currentIndex = -1;
+    let reviewState = loadState();
+
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function loadState() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(storageKey) || "{}");
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch (error) {
+        showNotice("Не удалось прочитать localStorage. Изменения будут жить только до перезагрузки страницы.", "error");
+        return {};
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(reviewState));
+      } catch (error) {
+        showNotice("Не удалось сохранить изменения в localStorage.", "error");
+      }
+    }
+
+    function showNotice(message, kind = "") {
+      notice.textContent = message;
+      notice.dataset.kind = kind;
+    }
+
+    function getReview(filename) {
+      const saved = reviewState[filename];
+      return saved && typeof saved === "object" ? saved : { status: "", comment: "" };
+    }
+
+    function renderSamples() {
+      sampleList.innerHTML = samples.map((sample, index) => {
+        const review = getReview(sample.filename);
+        const selectedStatus = statuses.includes(review.status) ? review.status : "";
+        const statusOptions = statuses.map((status) => {
+          const cssStatus = status.toLowerCase();
+          const checked = selectedStatus === status ? " checked" : "";
+          return `<label class="status-option status-option--${cssStatus}"><input type="radio" name="status-${index}" value="${status}"${checked}>${status}</label>`;
+        }).join("");
+
+        return `
+          <article class="sample-card" id="sample-${index + 1}" data-index="${index}" data-filename="${escapeHtml(sample.filename)}" data-status="${selectedStatus}">
+            <div class="sample-audio">
+              <div class="sample-title-row">
+                <span class="sample-number">${String(index + 1).padStart(2, "0")}.</span>
+                <h2 class="sample-filename" title="${escapeHtml(sample.filename)}">${escapeHtml(sample.filename)}</h2>
+              </div>
+              <div class="metadata">
+                <span class="tag">domain: ${escapeHtml(sample.domain)}</span>
+                <span class="tag">split: ${escapeHtml(sample.split)}</span>
+                <span class="tag">duration: ${escapeHtml(sample.duration)} s</span>
+                <span class="tag">expected: ${escapeHtml(sample.expectedTargetPosition || "n/a")}</span>
+              </div>
+              <p class="source"><strong>source:</strong> ${escapeHtml(sample.source)}</p>
+              <p class="transcription" lang="ru">${escapeHtml(sample.transcription)}</p>
+              <audio controls preload="metadata" src="${escapeHtml(sample.filename)}">Ваш браузер не поддерживает HTML5 audio.</audio>
+            </div>
+            <div class="review-controls">
+              <fieldset>
+                <legend>Manual status</legend>
+                ${statusOptions}
+              </fieldset>
+              <label class="comment-label">Comment
+                <input class="comment-input" type="text" value="${escapeHtml(review.comment || "")}" placeholder="Необязательный комментарий" autocomplete="off">
+              </label>
+            </div>
+          </article>`;
+      }).join("");
+
+      sampleList.querySelectorAll(".sample-card").forEach((card) => {
+        const index = Number(card.dataset.index);
+        const sample = samples[index];
+        const audio = card.querySelector("audio");
+
+        card.querySelectorAll('input[type="radio"]').forEach((radio) => {
+          radio.addEventListener("change", () => {
+            currentIndex = index;
+            const previous = getReview(sample.filename);
+            reviewState[sample.filename] = { status: radio.value, comment: previous.comment || "" };
+            card.dataset.status = radio.value;
+            saveState();
+            updateSummary();
+            markCurrent(index);
+          });
+        });
+
+        card.querySelector(".comment-input").addEventListener("input", (event) => {
+          const previous = getReview(sample.filename);
+          reviewState[sample.filename] = { status: previous.status || "", comment: event.target.value };
+          saveState();
+        });
+
+        audio.addEventListener("play", () => {
+          currentIndex = index;
+          document.querySelectorAll("audio").forEach((otherAudio) => {
+            if (otherAudio !== audio) otherAudio.pause();
+          });
+          markCurrent(index);
+        });
+      });
+    }
+
+    function updateSummary() {
+      const counts = Object.fromEntries(statuses.map((status) => [status, 0]));
+      samples.forEach((sample) => {
+        const status = getReview(sample.filename).status;
+        if (statuses.includes(status)) counts[status] += 1;
+      });
+      const reviewed = statuses.reduce((total, status) => total + counts[status], 0);
+
+      document.getElementById("reviewed-count").textContent = `${reviewed} / ${samples.length}`;
+      document.getElementById("present-count").textContent = counts.PRESENT;
+      document.getElementById("absent-count").textContent = counts.ABSENT;
+      document.getElementById("uncertain-count").textContent = counts.UNCERTAIN;
+      document.getElementById("truncated-count").textContent = counts.TRUNCATED;
+    }
+
+    function markCurrent(index) {
+      document.querySelectorAll(".sample-card").forEach((card) => {
+        card.classList.toggle("is-current", Number(card.dataset.index) === index);
+      });
+    }
+
+    async function playNextUnreviewed() {
+      let nextIndex = -1;
+      for (let offset = 1; offset <= samples.length; offset += 1) {
+        const candidate = (currentIndex + offset + samples.length) % samples.length;
+        if (!statuses.includes(getReview(samples[candidate].filename).status)) {
+          nextIndex = candidate;
+          break;
+        }
+      }
+
+      if (nextIndex === -1) {
+        showNotice("Все 24 записи уже проверены.", "success");
+        return;
+      }
+
+      currentIndex = nextIndex;
+      const card = document.getElementById(`sample-${nextIndex + 1}`);
+      const audio = card.querySelector("audio");
+      markCurrent(nextIndex);
+      card.scrollIntoView({ behavior: "smooth", block: "center" });
+      showNotice(`Следующая непроверенная запись: ${samples[nextIndex].filename}`);
+
+      try {
+        await audio.play();
+      } catch (error) {
+        showNotice("Браузер заблокировал автозапуск. Нажмите Play во встроенном плеере.", "error");
+        audio.focus();
+      }
+    }
+
+    function escapeCsv(value) {
+      return `"${String(value ?? "").replaceAll('"', '""')}"`;
+    }
+
+    function exportResults() {
+      const headers = ["filename", "source", "domain", "split", "transcription", "duration", "status", "comment"];
+      const rows = samples.map((sample) => {
+        const review = getReview(sample.filename);
+        return [
+          sample.filename,
+          sample.source,
+          sample.domain,
+          sample.split,
+          sample.transcription,
+          sample.duration,
+          statuses.includes(review.status) ? review.status : "",
+          review.comment || ""
+        ].map(escapeCsv).join(",");
+      });
+
+      const blob = new Blob(["\uFEFF", [headers.join(","), ...rows].join("\r\n")], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "alisa_audio_manual_review.csv";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showNotice("CSV экспортирован: alisa_audio_manual_review.csv", "success");
+    }
+
+    renderSamples();
+    updateSummary();
+    document.getElementById("play-next").addEventListener("click", playNextUnreviewed);
+    document.getElementById("export-results").addEventListener("click", exportResults);
+  </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+corpus_domain_split,domain,split,negative_hours,three_over_t,interpretation
+Golos HF/crowd/test,crowd,test,10.942316597222222,0.27416497899188635,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/crowd/train,crowd,train,8.82359140625,0.33999761116261745,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/crowd/validation,crowd,validation,0.8918922569444444,3.3636349868960336,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/farfield/test,farfield,test,1.3971670486111112,2.1472020850922764,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/farfield/train,farfield,train,10.179407517361112,0.2947126338034371,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/farfield/validation,farfield,validation,1.0070205034722222,2.9790853211587587,0 observed FA implies only an approximate 95% upper bound of 3/T
+Golos HF/crowd/all audited splits,crowd,all,20.657800260416664,0.14522359409914687,capacity only; train/validation rows must not be reused as final evaluation
+Golos HF/farfield/all audited splits,farfield,all,12.583595069444446,0.23840563713660942,capacity only; train/validation rows must not be reused as final evaluation

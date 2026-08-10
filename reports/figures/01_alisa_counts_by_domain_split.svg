@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#172033}.title{font-size:24px;font-weight:700}.axis{font-size:12px;fill:#536078}.value{font-size:12px;font-weight:600}.grid{stroke:#dfe5ec;stroke-width:1}.axisline{stroke:#7d899d;stroke-width:1.2}</style>
+<text x="60" y="38" class="title">Exact «алиса» utterance counts by domain and split</text>
+<line x1="80" y1="435.0" x2="1070" y2="435.0" class="grid"/>
+<text x="70" y="439.0" text-anchor="end" class="axis">0</text>
+<line x1="80" y1="363.0" x2="1070" y2="363.0" class="grid"/>
+<text x="70" y="367.0" text-anchor="end" class="axis">20</text>
+<line x1="80" y1="291.0" x2="1070" y2="291.0" class="grid"/>
+<text x="70" y="295.0" text-anchor="end" class="axis">40</text>
+<line x1="80" y1="219.0" x2="1070" y2="219.0" class="grid"/>
+<text x="70" y="223.0" text-anchor="end" class="axis">61</text>
+<line x1="80" y1="147.0" x2="1070" y2="147.0" class="grid"/>
+<text x="70" y="151.0" text-anchor="end" class="axis">81</text>
+<line x1="80" y1="75.0" x2="1070" y2="75.0" class="grid"/>
+<text x="70" y="79.0" text-anchor="end" class="axis">101</text>
+<rect x="109.7" y="75.0" width="105.6" height="360.0" rx="3" fill="#0b6e99"/>
+<text x="162.5" y="87.0" text-anchor="middle" class="value">101</text>
+<text x="162.5" y="453" text-anchor="end" transform="rotate(-35 162.5 453)" class="axis">crowd/test</text>
+<rect x="274.7" y="135.6" width="105.6" height="299.4" rx="3" fill="#0b6e99"/>
+<text x="327.5" y="128.6" text-anchor="middle" class="value">84</text>
+<text x="327.5" y="453" text-anchor="end" transform="rotate(-35 327.5 453)" class="axis">crowd/train</text>
+<rect x="439.7" y="417.2" width="105.6" height="17.8" rx="3" fill="#0b6e99"/>
+<text x="492.5" y="410.2" text-anchor="middle" class="value">5</text>
+<text x="492.5" y="453" text-anchor="end" transform="rotate(-35 492.5 453)" class="axis">crowd/validation</text>
+<rect x="604.7" y="406.5" width="105.6" height="28.5" rx="3" fill="#0b6e99"/>
+<text x="657.5" y="399.5" text-anchor="middle" class="value">8</text>
+<text x="657.5" y="453" text-anchor="end" transform="rotate(-35 657.5 453)" class="axis">farfield/test</text>
+<rect x="769.7" y="124.9" width="105.6" height="310.1" rx="3" fill="#0b6e99"/>
+<text x="822.5" y="117.9" text-anchor="middle" class="value">87</text>
+<text x="822.5" y="453" text-anchor="end" transform="rotate(-35 822.5 453)" class="axis">farfield/train</text>
+<rect x="934.7" y="406.5" width="105.6" height="28.5" rx="3" fill="#0b6e99"/>
+<text x="987.5" y="399.5" text-anchor="middle" class="value">8</text>
+<text x="987.5" y="453" text-anchor="end" transform="rotate(-35 987.5 453)" class="axis">farfield/validation</text>
+<line x1="80" y1="435" x2="1070" y2="435" class="axisline"/>
+<text x="20" y="255.0" transform="rotate(-90 20 255.0)" text-anchor="middle" class="axis">utterances</text>
+</svg>

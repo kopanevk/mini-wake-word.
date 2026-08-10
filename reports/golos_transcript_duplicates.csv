@@ -1,0 +1,1146 @@
+scope,domain,splits,normalized_transcription,occurrence_count,utterance_ids,example_transcriptions
+within_split,crowd,test,поставь на смотрешке телеканал кхл тв,2,crowd:test:49 | crowd:test:3690,поставь на смотрешке телеканал кхл тв
+within_split,crowd,test,салют,3,crowd:test:115 | crowd:test:295 | crowd:test:2610,салют
+within_split,crowd,test,отключи,4,crowd:test:197 | crowd:test:2560 | crowd:test:5725 | crowd:test:6300,отключи
+within_split,crowd,test,ок,6,crowd:test:211 | crowd:test:437 | crowd:test:3599 | crowd:test:6418 | crowd:test:7925 | crowd:test:9154,ок
+within_split,crowd,test,афина какие истории иерусалима ты знаешь,2,crowd:test:212 | crowd:test:8793,афина какие истории иерусалима ты знаешь
+within_split,crowd,test,анджелина джоли,2,crowd:test:237 | crowd:test:6270,анджелина джоли
+within_split,crowd,test,лен тв,2,crowd:test:323 | crowd:test:7376,лен тв
+within_split,crowd,test,смотреть челси манчестер сити,2,crowd:test:355 | crowd:test:7752,смотреть челси манчестер сити
+within_split,crowd,test,запускай комедию,2,crowd:test:445 | crowd:test:5516,запускай комедию
+within_split,crowd,test,включи канал тнт,4,crowd:test:451 | crowd:test:2993 | crowd:test:4220 | crowd:test:5804,включи канал тнт
+within_split,crowd,test,включи фильм нимани,6,crowd:test:476 | crowd:test:944 | crowd:test:1931 | crowd:test:8071 | crowd:test:8944 | crowd:test:9196,включи фильм нимани
+within_split,crowd,test,включи бра,5,crowd:test:516 | crowd:test:3254 | crowd:test:5709 | crowd:test:6412 | crowd:test:9657,включи бра
+within_split,crowd,test,громче,3,crowd:test:528 | crowd:test:5905 | crowd:test:6143,громче
+within_split,crowd,test,популярные фильмы в жанре фэнтези,2,crowd:test:536 | crowd:test:7262,популярные фильмы в жанре фэнтези
+within_split,crowd,test,фильм,7,crowd:test:584 | crowd:test:5976 | crowd:test:7097 | crowd:test:7191 | crowd:test:8675 | crowd:test:8894 | crowd:test:9142,фильм
+within_split,crowd,test,отчаянные домохозяйки пятый сезон,2,crowd:test:600 | crowd:test:8556,отчаянные домохозяйки пятый сезон
+within_split,crowd,test,давай я посмотрю киноработу в стиле научной фантастики,2,crowd:test:627 | crowd:test:4528,давай я посмотрю киноработу в стиле научной фантастики
+within_split,crowd,test,в метре друг от друга,2,crowd:test:630 | crowd:test:5507,в метре друг от друга
+within_split,crowd,test,найти популярные фильмы в жанре биография,2,crowd:test:657 | crowd:test:6017,найти популярные фильмы в жанре биография
+within_split,crowd,test,включи путешествия,3,crowd:test:774 | crowd:test:3090 | crowd:test:6200,включи путешествия
+within_split,crowd,test,у тебя найдется шпионка,2,crowd:test:797 | crowd:test:3842,у тебя найдется шпионка
+within_split,crowd,test,предыдущая,2,crowd:test:808 | crowd:test:7946,предыдущая
+within_split,crowd,test,советские фильмы,2,crowd:test:945 | crowd:test:8150,советские фильмы
+within_split,crowd,test,выключи,12,crowd:test:956 | crowd:test:3287 | crowd:test:4149 | crowd:test:5295 | crowd:test:5739 | crowd:test:6659 | crowd:test:6722 | crowd:test:6944 | crowd:test:7515 | crowd:test:9079,выключи
+within_split,crowd,test,да не,4,crowd:test:965 | crowd:test:3426 | crowd:test:4469 | crowd:test:9786,да не
+within_split,crowd,test,аш д,3,crowd:test:992 | crowd:test:1881 | crowd:test:3442,аш д
+within_split,crowd,test,энимал плэнет на смотрешке,2,crowd:test:1047 | crowd:test:8518,энимал плэнет на смотрешке
+within_split,crowd,test,про рок,2,crowd:test:1048 | crowd:test:6384,про рок
+within_split,crowd,test,закажи пиццу,2,crowd:test:1097 | crowd:test:8341,закажи пиццу
+within_split,crowd,test,ок ок,8,crowd:test:1133 | crowd:test:3128 | crowd:test:4549 | crowd:test:5409 | crowd:test:5485 | crowd:test:6870 | crowd:test:8726 | crowd:test:9380,ок ок
+within_split,crowd,test,икра,4,crowd:test:1165 | crowd:test:2260 | crowd:test:7572 | crowd:test:8789,икра
+within_split,crowd,test,включи россия один,2,crowd:test:1174 | crowd:test:2011,включи россия один
+within_split,crowd,test,имеется ли у тебя киношка дэнни гловер,2,crowd:test:1179 | crowd:test:3165,имеется ли у тебя киношка дэнни гловер
+within_split,crowd,test,включи мне на смотрешке телеканал кухня тв,2,crowd:test:1183 | crowd:test:8858,включи мне на смотрешке телеканал кухня тв
+within_split,crowd,test,вам необходимо пополнить телефон друга,2,crowd:test:1282 | crowd:test:9915,вам необходимо пополнить телефон друга
+within_split,crowd,test,запускай сериал наркомовский обоз,2,crowd:test:1311 | crowd:test:2129,запускай сериал наркомовский обоз
+within_split,crowd,test,бра,3,crowd:test:1390 | crowd:test:5241 | crowd:test:9792,бра
+within_split,crowd,test,кольчугино,2,crowd:test:1420 | crowd:test:6592,кольчугино
+within_split,crowd,test,твм на смотрешке,3,crowd:test:1457 | crowd:test:3712 | crowd:test:9227,твм на смотрешке
+within_split,crowd,test,татарск,2,crowd:test:1476 | crowd:test:2456,татарск
+within_split,crowd,test,манчестер юнайтед кристал пэлас,2,crowd:test:1516 | crowd:test:5929,манчестер юнайтед кристал пэлас
+within_split,crowd,test,из панка,6,crowd:test:1519 | crowd:test:1896 | crowd:test:4661 | crowd:test:5955 | crowd:test:8523 | crowd:test:9055,из панка
+within_split,crowd,test,заинску,2,crowd:test:1521 | crowd:test:8615,заинску
+within_split,crowd,test,прекрати,4,crowd:test:1598 | crowd:test:3770 | crowd:test:3855 | crowd:test:4585,прекрати
+within_split,crowd,test,включи мне на смотрешке канал бокс тв плюс,2,crowd:test:1668 | crowd:test:2973,включи мне на смотрешке канал бокс тв плюс
+within_split,crowd,test,детский,3,crowd:test:1688 | crowd:test:5740 | crowd:test:6321,детский
+within_split,crowd,test,покажи на смотрешке телеканал малыш тв,2,crowd:test:1700 | crowd:test:8899,покажи на смотрешке телеканал малыш тв
+within_split,crowd,test,сезон двенадцать сериала цыган,2,crowd:test:1722 | crowd:test:8550,сезон двенадцать сериала цыган
+within_split,crowd,test,включи ю два,2,crowd:test:1735 | crowd:test:7396,включи ю два
+within_split,crowd,test,моя планета на смотрешке,2,crowd:test:1816 | crowd:test:2530,моя планета на смотрешке
+within_split,crowd,test,восьмой канал на смотрешке,2,crowd:test:1843 | crowd:test:6991,восьмой канал на смотрешке
+within_split,crowd,test,дизлайк,4,crowd:test:1901 | crowd:test:3920 | crowd:test:6522 | crowd:test:9701,дизлайк
+within_split,crowd,test,популярные фильмы в жанре мелодрама,2,crowd:test:1958 | crowd:test:6313,популярные фильмы в жанре мелодрама
+within_split,crowd,test,кинолента,4,crowd:test:1970 | crowd:test:2253 | crowd:test:3484 | crowd:test:8047,кинолента
+within_split,crowd,test,можешь показать кинематографический фильм с актрисой сандрой буллок,2,crowd:test:1976 | crowd:test:4062,можешь показать кинематографический фильм с актрисой сандрой буллок
+within_split,crowd,test,врубай фильм в жанре ужасы,2,crowd:test:2065 | crowd:test:4441,врубай фильм в жанре ужасы
+within_split,crowd,test,розеткед,3,crowd:test:2075 | crowd:test:2666 | crowd:test:6059,розеткед
+within_split,crowd,test,скачай кинематографический фильм майкл шин я знаю твои секреты,2,crowd:test:2081 | crowd:test:4872,скачай кинематографический фильм майкл шин я знаю твои секреты
+within_split,crowd,test,приключенческий,2,crowd:test:2124 | crowd:test:9916,приключенческий
+within_split,crowd,test,ищи на смотрешке телеканал егэ тв,3,crowd:test:2140 | crowd:test:3095 | crowd:test:5659,ищи на смотрешке телеканал егэ тв
+within_split,crowd,test,квентин тарантино,2,crowd:test:2154 | crowd:test:3748,квентин тарантино
+within_split,crowd,test,подключи,8,crowd:test:2233 | crowd:test:2424 | crowd:test:3218 | crowd:test:3261 | crowd:test:4376 | crowd:test:5766 | crowd:test:6025 | crowd:test:8618,подключи
+within_split,crowd,test,картина на окко,2,crowd:test:2238 | crowd:test:9854,картина на окко
+within_split,crowd,test,театр,2,crowd:test:2360 | crowd:test:4530,театр
+within_split,crowd,test,король лев,3,crowd:test:2372 | crowd:test:4003 | crowd:test:8599,король лев
+within_split,crowd,test,кино,5,crowd:test:2374 | crowd:test:3087 | crowd:test:6706 | crowd:test:6993 | crowd:test:8325,кино
+within_split,crowd,test,покажи мне штрафбат,2,crowd:test:2379 | crowd:test:8972,покажи мне штрафбат
+within_split,crowd,test,включи мне на смотрешке канал бридж тв хитс,2,crowd:test:2404 | crowd:test:2921,включи мне на смотрешке канал бридж тв хитс
+within_split,crowd,test,найди на смотрешке муз тв,2,crowd:test:2463 | crowd:test:8638,найди на смотрешке муз тв
+within_split,crowd,test,на окко фильм,2,crowd:test:2476 | crowd:test:8100,на окко фильм
+within_split,crowd,test,покажи текст песни,2,crowd:test:2567 | crowd:test:7661,покажи текст песни
+within_split,crowd,test,дроидер,3,crowd:test:2568 | crowd:test:6989 | crowd:test:7594,дроидер
+within_split,crowd,test,дальше,2,crowd:test:2584 | crowd:test:4124,дальше
+within_split,crowd,test,мужское женское,2,crowd:test:2628 | crowd:test:7083,мужское женское
+within_split,crowd,test,лилль,2,crowd:test:2635 | crowd:test:5991,лилль
+within_split,crowd,test,кинолента с актером робертом дювалом мстители финал,2,crowd:test:2709 | crowd:test:3013,кинолента с актером робертом дювалом мстители финал
+within_split,crowd,test,включи муз тв,3,crowd:test:2744 | crowd:test:4924 | crowd:test:7636,включи муз тв
+within_split,crowd,test,покажи на смотрешке телеканал лдпр тв,2,crowd:test:2777 | crowd:test:5840,покажи на смотрешке телеканал лдпр тв
+within_split,crowd,test,пополнить телефон коллеги,2,crowd:test:2785 | crowd:test:4792,пополнить телефон коллеги
+within_split,crowd,test,включи группу у два,2,crowd:test:2817 | crowd:test:5674,включи группу у два
+within_split,crowd,test,прямой эфир между арсеналом и ливерпулем,2,crowd:test:2891 | crowd:test:7991,прямой эфир между арсеналом и ливерпулем
+within_split,crowd,test,боевик,3,crowd:test:2914 | crowd:test:4735 | crowd:test:8849,боевик
+within_split,crowd,test,алатыря,2,crowd:test:2958 | crowd:test:4227,алатыря
+within_split,crowd,test,точка на смотрешке,2,crowd:test:3083 | crowd:test:3338,точка на смотрешке
+within_split,crowd,test,следующий трек,3,crowd:test:3093 | crowd:test:6073 | crowd:test:9124,следующий трек
+within_split,crowd,test,вместе эр эф на смотрешке,2,crowd:test:3168 | crowd:test:8943,вместе эр эф на смотрешке
+within_split,crowd,test,включи на смотрешке передачу кхл тв,2,crowd:test:3242 | crowd:test:6301,включи на смотрешке передачу кхл тв
+within_split,crowd,test,повтори,3,crowd:test:3255 | crowd:test:4237 | crowd:test:6607,повтори
+within_split,crowd,test,окей,4,crowd:test:3284 | crowd:test:5809 | crowd:test:7534 | crowd:test:8265,окей
+within_split,crowd,test,следующая,3,crowd:test:3292 | crowd:test:7021 | crowd:test:7290,следующая
+within_split,crowd,test,включи мюзикл,2,crowd:test:3296 | crowd:test:8186,включи мюзикл
+within_split,crowd,test,аш ди,3,crowd:test:3342 | crowd:test:8660 | crowd:test:9086,аш ди
+within_split,crowd,test,лучшие спортивные фильмы,2,crowd:test:3411 | crowd:test:3461,лучшие спортивные фильмы
+within_split,crowd,test,выключи бра,3,crowd:test:3446 | crowd:test:5542 | crowd:test:5616,выключи бра
+within_split,crowd,test,включи мне на смотрешке передачу кухня тв,2,crowd:test:3532 | crowd:test:8087,включи мне на смотрешке передачу кухня тв
+within_split,crowd,test,закажи швабру,2,crowd:test:3553 | crowd:test:3964,закажи швабру
+within_split,crowd,test,а тебе,5,crowd:test:3558 | crowd:test:4395 | crowd:test:5077 | crowd:test:7797 | crowd:test:8584,а тебе
+within_split,crowd,test,агат,7,crowd:test:3562 | crowd:test:3849 | crowd:test:5384 | crowd:test:5916 | crowd:test:5948 | crowd:test:6551 | crowd:test:7417,агат
+within_split,crowd,test,звезда на смотрешке,2,crowd:test:3673 | crowd:test:3677,звезда на смотрешке
+within_split,crowd,test,врубай на смотрешке здоровое тв,2,crowd:test:3675 | crowd:test:3899,врубай на смотрешке здоровое тв
+within_split,crowd,test,покажи мне на смотрешке передачу кухня тв,2,crowd:test:3699 | crowd:test:8321,покажи мне на смотрешке передачу кухня тв
+within_split,crowd,test,у тебя будет фильмище жанр романтика,2,crowd:test:3779 | crowd:test:9132,у тебя будет фильмище жанр романтика
+within_split,crowd,test,фильм в жанре шоу,2,crowd:test:3820 | crowd:test:5763,фильм в жанре шоу
+within_split,crowd,test,сколько футов в метре,4,crowd:test:3827 | crowd:test:3869 | crowd:test:4954 | crowd:test:9238,сколько футов в метре
+within_split,crowd,test,инн,6,crowd:test:3913 | crowd:test:4603 | crowd:test:5897 | crowd:test:6705 | crowd:test:7047 | crowd:test:9591,инн
+within_split,crowd,test,сбер что будет если земля прекратит свое вращение,2,crowd:test:3960 | crowd:test:6469,сбер что будет если земля прекратит свое вращение
+within_split,crowd,test,короткометражный,3,crowd:test:3990 | crowd:test:6187 | crowd:test:9338,короткометражный
+within_split,crowd,test,калейдоскоп на смотрешке,2,crowd:test:4022 | crowd:test:4201,калейдоскоп на смотрешке
+within_split,crowd,test,включи дом два,2,crowd:test:4162 | crowd:test:8455,включи дом два
+within_split,crowd,test,драма,2,crowd:test:4253 | crowd:test:6305,драма
+within_split,crowd,test,продолжить,5,crowd:test:4387 | crowd:test:4782 | crowd:test:6633 | crowd:test:8333 | crowd:test:9748,продолжить
+within_split,crowd,test,тюкалинску,2,crowd:test:4397 | crowd:test:5000,тюкалинску
+within_split,crowd,test,помоги нам найти футбольную игру между арсеналом и ньюкаслом,2,crowd:test:4464 | crowd:test:5643,помоги нам найти футбольную игру между арсеналом и ньюкаслом
+within_split,crowd,test,предыдущий трек,3,crowd:test:4504 | crowd:test:5777 | crowd:test:8191,предыдущий трек
+within_split,crowd,test,драйв на смотрешке,2,crowd:test:4649 | crowd:test:7407,драйв на смотрешке
+within_split,crowd,test,видео,2,crowd:test:4712 | crowd:test:5908,видео
+within_split,crowd,test,у тебя будет сериал флэш часть двадцать два,2,crowd:test:4869 | crowd:test:6281,у тебя будет сериал флэш часть двадцать два
+within_split,crowd,test,есть ли у тебя сериал жан клод ван дамм гримм,2,crowd:test:5059 | crowd:test:8555,есть ли у тебя сериал жан клод ван дамм гримм
+within_split,crowd,test,у два,3,crowd:test:5119 | crowd:test:7199 | crowd:test:7405,у два
+within_split,crowd,test,афина,2,crowd:test:5176 | crowd:test:5843,афина
+within_split,crowd,test,включи стс,2,crowd:test:5203 | crowd:test:6916,включи стс
+within_split,crowd,test,фильм малефисента,2,crowd:test:5243 | crowd:test:8020,фильм малефисента
+within_split,crowd,test,включи мне на смотрешке передачу наше тв,2,crowd:test:5512 | crowd:test:9480,включи мне на смотрешке передачу наше тв
+within_split,crowd,test,кино окко,2,crowd:test:5565 | crowd:test:6845,кино окко
+within_split,crowd,test,кинематографический фильм на окко,2,crowd:test:5581 | crowd:test:6294,кинематографический фильм на окко
+within_split,crowd,test,алиса в стране чудес,2,crowd:test:5640 | crowd:test:7524,алиса в стране чудес
+within_split,crowd,test,юнивет,2,crowd:test:5679 | crowd:test:5874,юнивет
+within_split,crowd,test,комедия,4,crowd:test:5697 | crowd:test:8101 | crowd:test:8745 | crowd:test:9767,комедия
+within_split,crowd,test,бридж русский хит на смотрешке,2,crowd:test:5983 | crowd:test:7347,бридж русский хит на смотрешке
+within_split,crowd,test,доверие на смотрешке,2,crowd:test:6023 | crowd:test:7403,доверие на смотрешке
+within_split,crowd,test,карусель на смотрешке,2,crowd:test:6103 | crowd:test:9220,карусель на смотрешке
+within_split,crowd,test,включи канал стс,2,crowd:test:6142 | crowd:test:7739,включи канал стс
+within_split,crowd,test,покажи фильм жанра анимация,2,crowd:test:6145 | crowd:test:9764,покажи фильм жанра анимация
+within_split,crowd,test,повтор,4,crowd:test:6184 | crowd:test:7125 | crowd:test:8771 | crowd:test:9357,повтор
+within_split,crowd,test,запусти боевик,2,crowd:test:6222 | crowd:test:9111,запусти боевик
+within_split,crowd,test,юту,2,crowd:test:6280 | crowd:test:7183,юту
+within_split,crowd,test,есть ли у тебя кинчик питера сигала,2,crowd:test:6477 | crowd:test:7737,есть ли у тебя кинчик питера сигала
+within_split,crowd,test,открытый мир на смотрешке,2,crowd:test:6597 | crowd:test:7746,открытый мир на смотрешке
+within_split,crowd,test,четыре ка,2,crowd:test:6617 | crowd:test:7632,четыре ка
+within_split,crowd,test,окко фильм,2,crowd:test:7068 | crowd:test:8188,окко фильм
+within_split,crowd,test,фэшен ван на смотрешке,2,crowd:test:7133 | crowd:test:9032,фэшен ван на смотрешке
+within_split,crowd,test,покажи на смотрешке канал нано тв,2,crowd:test:7250 | crowd:test:7893,покажи на смотрешке канал нано тв
+within_split,crowd,test,запусти на смотрешке передачу рбк тв,2,crowd:test:7261 | crowd:test:9363,запусти на смотрешке передачу рбк тв
+within_split,crowd,test,ти джи на смотрешке,2,crowd:test:7270 | crowd:test:8442,ти джи на смотрешке
+within_split,crowd,test,популярные фильмы в жанре шоу,2,crowd:test:7341 | crowd:test:8922,популярные фильмы в жанре шоу
+within_split,crowd,test,майонез,2,crowd:test:7370 | crowd:test:9932,майонез
+within_split,crowd,test,мир увлечений на смотрешке,4,crowd:test:7427 | crowd:test:8702 | crowd:test:8964 | crowd:test:9640,мир увлечений на смотрешке
+within_split,crowd,test,джой переведи денег другу саше,2,crowd:test:7476 | crowd:test:9946,джой переведи денег другу саше
+within_split,crowd,test,дождь на смотрешке,2,crowd:test:7796 | crowd:test:8878,дождь на смотрешке
+within_split,crowd,test,покажи мне на смотрешке тв три эйч ди,2,crowd:test:7799 | crowd:test:8438,покажи мне на смотрешке тв три эйч ди
+within_split,crowd,test,найти лучшие фильмы жанра музыкальный,2,crowd:test:7819 | crowd:test:9879,найти лучшие фильмы жанра музыкальный
+within_split,crowd,test,ганьчжоу,2,crowd:test:8163 | crowd:test:9685,ганьчжоу
+within_split,crowd,test,морковка,2,crowd:test:8335 | crowd:test:9056,морковка
+within_split,crowd,test,случайный трек,2,crowd:test:8382 | crowd:test:9538,случайный трек
+within_split,crowd,test,дмитриевым,2,crowd:test:9098 | crowd:test:9156,дмитриевым
+within_split,crowd,train,три ангела на смотрешке,2,crowd:train:1 | crowd:train:5595,три ангела на смотрешке
+within_split,crowd,train,повтори,3,crowd:train:15 | crowd:train:1186 | crowd:train:5047,повтори
+within_split,crowd,train,включи группу у два,5,crowd:train:27 | crowd:train:1079 | crowd:train:2163 | crowd:train:3886 | crowd:train:5604,включи группу у два
+within_split,crowd,train,покажи мне на смотрешке канал синергия тв,2,crowd:train:54 | crowd:train:1960,покажи мне на смотрешке канал синергия тв
+within_split,crowd,train,лишинга,2,crowd:train:132 | crowd:train:5773,лишинга
+within_split,crowd,train,хоум четыре ка на смотрешке,2,crowd:train:139 | crowd:train:538,хоум четыре ка на смотрешке
+within_split,crowd,train,бра,5,crowd:train:159 | crowd:train:2167 | crowd:train:6092 | crowd:train:6635 | crowd:train:6999,бра
+within_split,crowd,train,покажи текст песни,2,crowd:train:197 | crowd:train:4774,покажи текст песни
+within_split,crowd,train,предыдущий трек,2,crowd:train:198 | crowd:train:7981,предыдущий трек
+within_split,crowd,train,фильмы ужасов,3,crowd:train:201 | crowd:train:1574 | crowd:train:5022,фильмы ужасов
+within_split,crowd,train,лен тв,3,crowd:train:216 | crowd:train:4446 | crowd:train:5140,лен тв
+within_split,crowd,train,подключи,5,crowd:train:219 | crowd:train:856 | crowd:train:1266 | crowd:train:3127 | crowd:train:3537,подключи
+within_split,crowd,train,фаридабад,2,crowd:train:262 | crowd:train:7092,фаридабад
+within_split,crowd,train,триста шестьдесят пять дней на смотрешке,2,crowd:train:280 | crowd:train:1205,триста шестьдесят пять дней на смотрешке
+within_split,crowd,train,афта двадцать четыре на смотрешке,2,crowd:train:308 | crowd:train:466,афта двадцать четыре на смотрешке
+within_split,crowd,train,сергей безруков,2,crowd:train:376 | crowd:train:3325,сергей безруков
+within_split,crowd,train,тэ вэ эм чено на смотрешке,2,crowd:train:431 | crowd:train:2217,тэ вэ эм чено на смотрешке
+within_split,crowd,train,тнт эйч ди на смотрешке,2,crowd:train:439 | crowd:train:5960,тнт эйч ди на смотрешке
+within_split,crowd,train,перемотка,2,crowd:train:446 | crowd:train:548,перемотка
+within_split,crowd,train,мир на смотрешке,3,crowd:train:495 | crowd:train:3363 | crowd:train:4542,мир на смотрешке
+within_split,crowd,train,стс на смотрешке,3,crowd:train:496 | crowd:train:2345 | crowd:train:3276,стс на смотрешке
+within_split,crowd,train,открой на смотрешке передачу малыш тв,2,crowd:train:526 | crowd:train:6083,открой на смотрешке передачу малыш тв
+within_split,crowd,train,поставь на смотрешке канал бокс тв плюс,2,crowd:train:591 | crowd:train:4163,поставь на смотрешке канал бокс тв плюс
+within_split,crowd,train,нарой фильм с кристен уиг,2,crowd:train:592 | crowd:train:5079,нарой фильм с кристен уиг
+within_split,crowd,train,тдк на смотрешке,2,crowd:train:633 | crowd:train:3762,тдк на смотрешке
+within_split,crowd,train,включи бра,4,crowd:train:650 | crowd:train:2111 | crowd:train:3281 | crowd:train:3793,включи бра
+within_split,crowd,train,тв три на смотрешке,2,crowd:train:669 | crowd:train:7841,тв три на смотрешке
+within_split,crowd,train,отключи,3,crowd:train:693 | crowd:train:5285 | crowd:train:6035,отключи
+within_split,crowd,train,тнт четыре на смотрешке,2,crowd:train:739 | crowd:train:5342,тнт четыре на смотрешке
+within_split,crowd,train,да не,6,crowd:train:754 | crowd:train:2132 | crowd:train:4394 | crowd:train:7406 | crowd:train:7690 | crowd:train:7812,да не
+within_split,crowd,train,а тебе,4,crowd:train:757 | crowd:train:953 | crowd:train:4682 | crowd:train:5255,а тебе
+within_split,crowd,train,киноха,2,crowd:train:802 | crowd:train:4267,киноха
+within_split,crowd,train,инн,3,crowd:train:825 | crowd:train:3566 | crowd:train:4953,инн
+within_split,crowd,train,ультра эйч ди,2,crowd:train:848 | crowd:train:7289,ультра эйч ди
+within_split,crowd,train,тосно,3,crowd:train:849 | crowd:train:4227 | crowd:train:6430,тосно
+within_split,crowd,train,фильм,3,crowd:train:871 | crowd:train:2905 | crowd:train:4587,фильм
+within_split,crowd,train,шоу,4,crowd:train:900 | crowd:train:1927 | crowd:train:2202 | crowd:train:5076,шоу
+within_split,crowd,train,караоке,3,crowd:train:917 | crowd:train:1195 | crowd:train:4965,караоке
+within_split,crowd,train,найти популярные фильмы в жанре спорт,2,crowd:train:937 | crowd:train:4365,найти популярные фильмы в жанре спорт
+within_split,crowd,train,окей,4,crowd:train:941 | crowd:train:1590 | crowd:train:2745 | crowd:train:5591,окей
+within_split,crowd,train,назад,2,crowd:train:978 | crowd:train:5147,назад
+within_split,crowd,train,сколько футов в метре,3,crowd:train:989 | crowd:train:1558 | crowd:train:6169,сколько футов в метре
+within_split,crowd,train,агат,5,crowd:train:997 | crowd:train:4999 | crowd:train:6463 | crowd:train:6989 | crowd:train:7712,агат
+within_split,crowd,train,ок ок,3,crowd:train:1005 | crowd:train:2062 | crowd:train:2180,ок ок
+within_split,crowd,train,у тебя будет кинчик оливера стоуна стажер,2,crowd:train:1047 | crowd:train:1650,у тебя будет кинчик оливера стоуна стажер
+within_split,crowd,train,предыдущая,2,crowd:train:1054 | crowd:train:3903,предыдущая
+within_split,crowd,train,с робином уильямсом,2,crowd:train:1095 | crowd:train:4121,с робином уильямсом
+within_split,crowd,train,окко кино,2,crowd:train:1260 | crowd:train:3970,окко кино
+within_split,crowd,train,включи на смотрешке передачу кухня тв,2,crowd:train:1291 | crowd:train:4830,включи на смотрешке передачу кухня тв
+within_split,crowd,train,найди на смотрешке малыш тв,2,crowd:train:1317 | crowd:train:7096,найди на смотрешке малыш тв
+within_split,crowd,train,чорлу,2,crowd:train:1340 | crowd:train:7176,чорлу
+within_split,crowd,train,следующая,4,crowd:train:1345 | crowd:train:5661 | crowd:train:6385 | crowd:train:6585,следующая
+within_split,crowd,train,пес и ко на смотрешке,2,crowd:train:1356 | crowd:train:2640,пес и ко на смотрешке
+within_split,crowd,train,закажи пельмени мираторг,2,crowd:train:1358 | crowd:train:7687,закажи пельмени мираторг
+within_split,crowd,train,набери база куантико,2,crowd:train:1425 | crowd:train:7359,набери база куантико
+within_split,crowd,train,ю на смотрешке,2,crowd:train:1430 | crowd:train:6963,ю на смотрешке
+within_split,crowd,train,выключи,9,crowd:train:1445 | crowd:train:2673 | crowd:train:2818 | crowd:train:3605 | crowd:train:3942 | crowd:train:4880 | crowd:train:6025 | crowd:train:6162 | crowd:train:7786,выключи
+within_split,crowd,train,на окко кино,2,crowd:train:1530 | crowd:train:3652,на окко кино
+within_split,crowd,train,фильм окко,2,crowd:train:1582 | crowd:train:3755,фильм окко
+within_split,crowd,train,закажи средство для мытья стекол,2,crowd:train:1718 | crowd:train:3237,закажи средство для мытья стекол
+within_split,crowd,train,включи на смотрешке лдпр тв,2,crowd:train:1778 | crowd:train:2299,включи на смотрешке лдпр тв
+within_split,crowd,train,икра,2,crowd:train:1788 | crowd:train:5891,икра
+within_split,crowd,train,включи мне на смотрешке телеканал бокс тв плюс,2,crowd:train:1823 | crowd:train:7511,включи мне на смотрешке телеканал бокс тв плюс
+within_split,crowd,train,остановить,2,crowd:train:1869 | crowd:train:4562,остановить
+within_split,crowd,train,любовь и голуби,2,crowd:train:1912 | crowd:train:7145,любовь и голуби
+within_split,crowd,train,верхний тагил,2,crowd:train:1917 | crowd:train:4874,верхний тагил
+within_split,crowd,train,концерт,3,crowd:train:1923 | crowd:train:5620 | crowd:train:7975,концерт
+within_split,crowd,train,научная фантастика,3,crowd:train:2021 | crowd:train:2066 | crowd:train:6803,научная фантастика
+within_split,crowd,train,нтв,2,crowd:train:2032 | crowd:train:2484,нтв
+within_split,crowd,train,включи нтв,2,crowd:train:2048 | crowd:train:7658,включи нтв
+within_split,crowd,train,открытый мир на смотрешке,2,crowd:train:2055 | crowd:train:2091,открытый мир на смотрешке
+within_split,crowd,train,карусель на смотрешке,3,crowd:train:2123 | crowd:train:2459 | crowd:train:5670,карусель на смотрешке
+within_split,crowd,train,стоп,3,crowd:train:2182 | crowd:train:7224 | crowd:train:7876,стоп
+within_split,crowd,train,тнт на смотрешке,3,crowd:train:2193 | crowd:train:2387 | crowd:train:6051,тнт на смотрешке
+within_split,crowd,train,короткометражный,2,crowd:train:2243 | crowd:train:3487,короткометражный
+within_split,crowd,train,продолжить,2,crowd:train:2245 | crowd:train:5756,продолжить
+within_split,crowd,train,из панка,4,crowd:train:2272 | crowd:train:4697 | crowd:train:4754 | crowd:train:7529,из панка
+within_split,crowd,train,популярные фильмы в жанре приключенческий,3,crowd:train:2354 | crowd:train:3702 | crowd:train:5451,популярные фильмы в жанре приключенческий
+within_split,crowd,train,индийское кино на смотрешке,2,crowd:train:2401 | crowd:train:5182,индийское кино на смотрешке
+within_split,crowd,train,найди список фильмов с актрисой кейт уинслет,2,crowd:train:2442 | crowd:train:7956,найди список фильмов с актрисой кейт уинслет
+within_split,crowd,train,россия один на смотрешке,2,crowd:train:2467 | crowd:train:5929,россия один на смотрешке
+within_split,crowd,train,врубай на смотрешке телеканал рбк тв,2,crowd:train:2477 | crowd:train:7249,врубай на смотрешке телеканал рбк тв
+within_split,crowd,train,асино,2,crowd:train:2479 | crowd:train:7008,асино
+within_split,crowd,train,конный мир на смотрешке,2,crowd:train:2487 | crowd:train:4740,конный мир на смотрешке
+within_split,crowd,train,бабаево,2,crowd:train:2498 | crowd:train:3068,бабаево
+within_split,crowd,train,бокс тв плюс на смотрешке,2,crowd:train:2515 | crowd:train:5956,бокс тв плюс на смотрешке
+within_split,crowd,train,четыре кей,3,crowd:train:2536 | crowd:train:2816 | crowd:train:3123,четыре кей
+within_split,crowd,train,показывай концерт,2,crowd:train:2539 | crowd:train:4239,показывай концерт
+within_split,crowd,train,твм на смотрешке,2,crowd:train:2551 | crowd:train:3095,твм на смотрешке
+within_split,crowd,train,розеткед,4,crowd:train:2602 | crowd:train:2648 | crowd:train:7061 | crowd:train:7912,розеткед
+within_split,crowd,train,дальше,2,crowd:train:2662 | crowd:train:5487,дальше
+within_split,crowd,train,аш ди окко,2,crowd:train:2699 | crowd:train:7020,аш ди окко
+within_split,crowd,train,восьмой на смотрешке,2,crowd:train:2712 | crowd:train:6108,восьмой на смотрешке
+within_split,crowd,train,хватит,2,crowd:train:2826 | crowd:train:4764,хватит
+within_split,crowd,train,включай роуд муви,2,crowd:train:2913 | crowd:train:5990,включай роуд муви
+within_split,crowd,train,найди фильмик в стиле научной фантастики,2,crowd:train:2932 | crowd:train:5381,найди фильмик в стиле научной фантастики
+within_split,crowd,train,айди инвестигейшн на смотрешке,2,crowd:train:3007 | crowd:train:7097,айди инвестигейшн на смотрешке
+within_split,crowd,train,включи первый канал,5,crowd:train:3113 | crowd:train:4889 | crowd:train:5101 | crowd:train:5187 | crowd:train:7797,включи первый канал
+within_split,crowd,train,покажи на смотрешке канал рубль тв,2,crowd:train:3246 | crowd:train:5625,покажи на смотрешке канал рубль тв
+within_split,crowd,train,кино,3,crowd:train:3254 | crowd:train:6512 | crowd:train:7717,кино
+within_split,crowd,train,случайный трек,4,crowd:train:3360 | crowd:train:3387 | crowd:train:3881 | crowd:train:7730,случайный трек
+within_split,crowd,train,известия на смотрешке,2,crowd:train:3371 | crowd:train:3729,известия на смотрешке
+within_split,crowd,train,эйч ди окко,2,crowd:train:3420 | crowd:train:7682,эйч ди окко
+within_split,crowd,train,на окко видео,2,crowd:train:3423 | crowd:train:5095,на окко видео
+within_split,crowd,train,матч страна на смотрешке,2,crowd:train:3483 | crowd:train:7182,матч страна на смотрешке
+within_split,crowd,train,у тебя будет драма,2,crowd:train:3625 | crowd:train:6828,у тебя будет драма
+within_split,crowd,train,покажи на смотрешке передачу рбк тв,2,crowd:train:3728 | crowd:train:5957,покажи на смотрешке передачу рбк тв
+within_split,crowd,train,включи фильм нимани,2,crowd:train:3774 | crowd:train:4724,включи фильм нимани
+within_split,crowd,train,часть двадцать три первый сезон яблочный двор,2,crowd:train:4049 | crowd:train:6850,часть двадцать три первый сезон яблочный двор
+within_split,crowd,train,санто доминго оэсте,2,crowd:train:4230 | crowd:train:4574,санто доминго оэсте
+within_split,crowd,train,хочу увидеть пациентов,2,crowd:train:4302 | crowd:train:7747,хочу увидеть пациентов
+within_split,crowd,train,прекрати,3,crowd:train:4314 | crowd:train:4335 | crowd:train:4488,прекрати
+within_split,crowd,train,фильм аш ди на окко,2,crowd:train:4450 | crowd:train:6603,фильм аш ди на окко
+within_split,crowd,train,маша и медведь,2,crowd:train:4486 | crowd:train:4900,маша и медведь
+within_split,crowd,train,включи рэп,2,crowd:train:4521 | crowd:train:5428,включи рэп
+within_split,crowd,train,дважды два на смотрешке,2,crowd:train:4793 | crowd:train:5040,дважды два на смотрешке
+within_split,crowd,train,включи мне на смотрешке передачу кухня тв,2,crowd:train:4823 | crowd:train:7453,включи мне на смотрешке передачу кухня тв
+within_split,crowd,train,давай найдем ливерпуль ньюкасл юнайтед,2,crowd:train:4902 | crowd:train:7330,давай найдем ливерпуль ньюкасл юнайтед
+within_split,crowd,train,включи мне на смотрешке квн тв,2,crowd:train:5163 | crowd:train:5871,включи мне на смотрешке квн тв
+within_split,crowd,train,включи на смотрешке телеканал кино тв,2,crowd:train:5218 | crowd:train:6943,включи на смотрешке телеканал кино тв
+within_split,crowd,train,дерби апл челси и астон вилла,2,crowd:train:5241 | crowd:train:6222,дерби апл челси и астон вилла
+within_split,crowd,train,спорт,2,crowd:train:5250 | crowd:train:7808,спорт
+within_split,crowd,train,лилль,3,crowd:train:5286 | crowd:train:6761 | crowd:train:7343,лилль
+within_split,crowd,train,запись лестера и юнайтед,2,crowd:train:5370 | crowd:train:6317,запись лестера и юнайтед
+within_split,crowd,train,юрьев польский,2,crowd:train:5519 | crowd:train:5739,юрьев польский
+within_split,crowd,train,покажи мне на смотрешке телеканал лдпр тв,3,crowd:train:5812 | crowd:train:6086 | crowd:train:6958,покажи мне на смотрешке телеканал лдпр тв
+within_split,crowd,train,отр на смотрешке,2,crowd:train:5824 | crowd:train:7166,отр на смотрешке
+within_split,crowd,train,повтор,2,crowd:train:6356 | crowd:train:7794,повтор
+within_split,crowd,validation,хочу прямой эфир апл юнайтед с челси,2,crowd:validation:242 | crowd:validation:379,хочу прямой эфир апл юнайтед с челси
+within_split,farfield,test,джой надоел,7,farfield:test:1 | farfield:test:350 | farfield:test:631 | farfield:test:818 | farfield:test:1618 | farfield:test:1648 | farfield:test:1730,джой надоел
+within_split,farfield,test,сбер выйти из приложения,2,farfield:test:6 | farfield:test:739,сбер выйти из приложения
+within_split,farfield,test,сбер скрой приложение,6,farfield:test:10 | farfield:test:261 | farfield:test:467 | farfield:test:712 | farfield:test:1191 | farfield:test:1761,сбер скрой приложение
+within_split,farfield,test,афина прекрати,3,farfield:test:11 | farfield:test:1552 | farfield:test:1779,афина прекрати
+within_split,farfield,test,афина как отправить видео на сайт канала карусель фиксикам,2,farfield:test:12 | farfield:test:142,афина как отправить видео на сайт канала карусель фиксикам
+within_split,farfield,test,джой домой,2,farfield:test:17 | farfield:test:488,джой домой
+within_split,farfield,test,афина дальше,3,farfield:test:20 | farfield:test:377 | farfield:test:1900,афина дальше
+within_split,farfield,test,салют случайный трек,2,farfield:test:23 | farfield:test:166,салют случайный трек
+within_split,farfield,test,джой случайный трек,2,farfield:test:25 | farfield:test:999,джой случайный трек
+within_split,farfield,test,сбер тима тома,2,farfield:test:29 | farfield:test:1144,сбер тима тома
+within_split,farfield,test,афина почему страусы так много весят,2,farfield:test:32 | farfield:test:1163,афина почему страусы так много весят
+within_split,farfield,test,джой закрой приложение,3,farfield:test:37 | farfield:test:1492 | farfield:test:1820,джой закрой приложение
+within_split,farfield,test,сбер надоел,5,farfield:test:43 | farfield:test:155 | farfield:test:966 | farfield:test:1486 | farfield:test:1866,сбер надоел
+within_split,farfield,test,афина приложение сверни,2,farfield:test:45 | farfield:test:767,афина приложение сверни
+within_split,farfield,test,сбер почему люди болеют,3,farfield:test:48 | farfield:test:586 | farfield:test:1302,сбер почему люди болеют
+within_split,farfield,test,сбер домой,2,farfield:test:49 | farfield:test:1744,сбер домой
+within_split,farfield,test,сбер громче,5,farfield:test:53 | farfield:test:251 | farfield:test:576 | farfield:test:1375 | farfield:test:1585,сбер громче
+within_split,farfield,test,афина завершить навык,4,farfield:test:55 | farfield:test:688 | farfield:test:1314 | farfield:test:1356,афина завершить навык
+within_split,farfield,test,сбер пауза,3,farfield:test:57 | farfield:test:379 | farfield:test:1230,сбер пауза
+within_split,farfield,test,афина выключи,8,farfield:test:62 | farfield:test:65 | farfield:test:439 | farfield:test:1108 | farfield:test:1130 | farfield:test:1306 | farfield:test:1828 | farfield:test:1871,афина выключи
+within_split,farfield,test,сбер найди ближайшую запись на маникюр и педикюр,2,farfield:test:64 | farfield:test:1121,сбер найди ближайшую запись на маникюр и педикюр
+within_split,farfield,test,сбер надоела,5,farfield:test:69 | farfield:test:81 | farfield:test:381 | farfield:test:662 | farfield:test:697,сбер надоела
+within_split,farfield,test,салют завершить сценарий,4,farfield:test:71 | farfield:test:823 | farfield:test:855 | farfield:test:1204,салют завершить сценарий
+within_split,farfield,test,афина хватит,5,farfield:test:74 | farfield:test:106 | farfield:test:635 | farfield:test:689 | farfield:test:1322,афина хватит
+within_split,farfield,test,сбер дизлайк,2,farfield:test:75 | farfield:test:1154,сбер дизлайк
+within_split,farfield,test,джой предыдущий трек,6,farfield:test:78 | farfield:test:404 | farfield:test:682 | farfield:test:772 | farfield:test:816 | farfield:test:1748,джой предыдущий трек
+within_split,farfield,test,салют закрой приложение,2,farfield:test:82 | farfield:test:270,салют закрой приложение
+within_split,farfield,test,афина почему трамваи едут по рельсам,2,farfield:test:83 | farfield:test:1533,афина почему трамваи едут по рельсам
+within_split,farfield,test,салют возможно ли поменять офис в котором буду получать карту,2,farfield:test:85 | farfield:test:394,салют возможно ли поменять офис в котором буду получать карту
+within_split,farfield,test,салют тише,3,farfield:test:86 | farfield:test:468 | farfield:test:1574,салют тише
+within_split,farfield,test,джой караоке,2,farfield:test:87 | farfield:test:1278,джой караоке
+within_split,farfield,test,сбер выйти из навыка,4,farfield:test:92 | farfield:test:327 | farfield:test:1255 | farfield:test:1289,сбер выйти из навыка
+within_split,farfield,test,салют йоко,2,farfield:test:94 | farfield:test:980,салют йоко
+within_split,farfield,test,джой пауза,6,farfield:test:98 | farfield:test:719 | farfield:test:849 | farfield:test:1055 | farfield:test:1300 | farfield:test:1487,джой пауза
+within_split,farfield,test,салют пауза,3,farfield:test:99 | farfield:test:794 | farfield:test:1831,салют пауза
+within_split,farfield,test,салют продолжить,3,farfield:test:100 | farfield:test:939 | farfield:test:1234,салют продолжить
+within_split,farfield,test,джой хватит,5,farfield:test:110 | farfield:test:293 | farfield:test:597 | farfield:test:637 | farfield:test:1516,джой хватит
+within_split,farfield,test,джой не нравится,3,farfield:test:117 | farfield:test:306 | farfield:test:820,джой не нравится
+within_split,farfield,test,джой сворачивай приложение,5,farfield:test:118 | farfield:test:218 | farfield:test:887 | farfield:test:1024 | farfield:test:1573,джой сворачивай приложение
+within_split,farfield,test,где кончается бесконечность,2,farfield:test:120 | farfield:test:1058,где кончается бесконечность
+within_split,farfield,test,джой перемотка,6,farfield:test:126 | farfield:test:232 | farfield:test:292 | farfield:test:420 | farfield:test:1539 | farfield:test:1852,джой перемотка
+within_split,farfield,test,салют домой,2,farfield:test:129 | farfield:test:339,салют домой
+within_split,farfield,test,джой выйди из приложения,4,farfield:test:130 | farfield:test:579 | farfield:test:1474 | farfield:test:1479,джой выйди из приложения
+within_split,farfield,test,сбер найди чоп чоп ниндзя,2,farfield:test:137 | farfield:test:1797,сбер найди чоп чоп ниндзя
+within_split,farfield,test,афина выйти из сценария,2,farfield:test:139 | farfield:test:1712,афина выйти из сценария
+within_split,farfield,test,сбер предыдущая,4,farfield:test:141 | farfield:test:482 | farfield:test:569 | farfield:test:1290,сбер предыдущая
+within_split,farfield,test,сбер стоп,4,farfield:test:145 | farfield:test:208 | farfield:test:1406 | farfield:test:1490,сбер стоп
+within_split,farfield,test,сбер выйди,3,farfield:test:148 | farfield:test:324 | farfield:test:1123,сбер выйди
+within_split,farfield,test,сбер покажи текст песни,6,farfield:test:149 | farfield:test:374 | farfield:test:556 | farfield:test:734 | farfield:test:811 | farfield:test:886,сбер покажи текст песни
+within_split,farfield,test,джой прекрати,5,farfield:test:154 | farfield:test:217 | farfield:test:1151 | farfield:test:1465 | farfield:test:1848,джой прекрати
+within_split,farfield,test,зачем мыться,2,farfield:test:156 | farfield:test:1633,зачем мыться
+within_split,farfield,test,сбер нравится,3,farfield:test:158 | farfield:test:843 | farfield:test:1386,сбер нравится
+within_split,farfield,test,что делать если кошка дерет обои,2,farfield:test:159 | farfield:test:405,что делать если кошка дерет обои
+within_split,farfield,test,джой мне не нравится,2,farfield:test:161 | farfield:test:1072,джой мне не нравится
+within_split,farfield,test,салют почему лед и снег холодные,2,farfield:test:162 | farfield:test:284,салют почему лед и снег холодные
+within_split,farfield,test,афина закрой приложение,4,farfield:test:164 | farfield:test:914 | farfield:test:1500 | farfield:test:1841,афина закрой приложение
+within_split,farfield,test,салют голосовой ассистент переведи моему другу пять тысяч рублей в долг,2,farfield:test:171 | farfield:test:1769,салют голосовой ассистент переведи моему другу пять тысяч рублей в долг
+within_split,farfield,test,салют мне нравится,2,farfield:test:176 | farfield:test:426,салют мне нравится
+within_split,farfield,test,сбер завершить навык,5,farfield:test:177 | farfield:test:1145 | farfield:test:1603 | farfield:test:1671 | farfield:test:1837,сбер завершить навык
+within_split,farfield,test,джой приложение сверни,6,farfield:test:183 | farfield:test:184 | farfield:test:230 | farfield:test:448 | farfield:test:724 | farfield:test:1303,джой приложение сверни
+within_split,farfield,test,салют мне не нравится,6,farfield:test:186 | farfield:test:211 | farfield:test:771 | farfield:test:1106 | farfield:test:1637 | farfield:test:1767,салют мне не нравится
+within_split,farfield,test,джой повтор,6,farfield:test:189 | farfield:test:709 | farfield:test:1007 | farfield:test:1237 | farfield:test:1554 | farfield:test:1709,джой повтор
+within_split,farfield,test,афина предыдущий трек,2,farfield:test:192 | farfield:test:1556,афина предыдущий трек
+within_split,farfield,test,сбер караоке,3,farfield:test:193 | farfield:test:602 | farfield:test:1582,сбер караоке
+within_split,farfield,test,сбер сверни приложение,2,farfield:test:196 | farfield:test:1451,сбер сверни приложение
+within_split,farfield,test,афина что такое китайский новый год,2,farfield:test:197 | farfield:test:1250,афина что такое китайский новый год
+within_split,farfield,test,салют выйти из сценария,6,farfield:test:200 | farfield:test:487 | farfield:test:643 | farfield:test:825 | farfield:test:1369 | farfield:test:1781,салют выйти из сценария
+within_split,farfield,test,салют приложение сверни,4,farfield:test:206 | farfield:test:717 | farfield:test:1293 | farfield:test:1530,салют приложение сверни
+within_split,farfield,test,салют завершить навык,3,farfield:test:209 | farfield:test:1527 | farfield:test:1610,салют завершить навык
+within_split,farfield,test,сбер назад,5,farfield:test:214 | farfield:test:780 | farfield:test:978 | farfield:test:1101 | farfield:test:1763,сбер назад
+within_split,farfield,test,афина как украсть миллион,2,farfield:test:215 | farfield:test:247,афина как украсть миллион
+within_split,farfield,test,джой почему злая мачеха в спящей красавице всех ненавидела,2,farfield:test:220 | farfield:test:1774,джой почему злая мачеха в спящей красавице всех ненавидела
+within_split,farfield,test,афина где живет бог,2,farfield:test:229 | farfield:test:1084,афина где живет бог
+within_split,farfield,test,афина остановить,2,farfield:test:231 | farfield:test:342,афина остановить
+within_split,farfield,test,афина мне нравится,2,farfield:test:233 | farfield:test:527,афина мне нравится
+within_split,farfield,test,салют смотреть кладбище домашних животных,2,farfield:test:238 | farfield:test:1789,салют смотреть кладбище домашних животных
+within_split,farfield,test,сбер тише,3,farfield:test:239 | farfield:test:828 | farfield:test:1893,сбер тише
+within_split,farfield,test,джой продолжить,5,farfield:test:241 | farfield:test:502 | farfield:test:988 | farfield:test:1239 | farfield:test:1623,джой продолжить
+within_split,farfield,test,салют выйти из приложения,6,farfield:test:242 | farfield:test:289 | farfield:test:775 | farfield:test:905 | farfield:test:1021 | farfield:test:1522,салют выйти из приложения
+within_split,farfield,test,сбер закрой приложение,3,farfield:test:243 | farfield:test:498 | farfield:test:1061,сбер закрой приложение
+within_split,farfield,test,салют следующий трек,4,farfield:test:244 | farfield:test:328 | farfield:test:607 | farfield:test:1087,салют следующий трек
+within_split,farfield,test,сбер предыдущий трек,2,farfield:test:246 | farfield:test:1220,сбер предыдущий трек
+within_split,farfield,test,джой надоела,6,farfield:test:253 | farfield:test:1020 | farfield:test:1448 | farfield:test:1454 | farfield:test:1684 | farfield:test:1873,джой надоела
+within_split,farfield,test,сбер чем по составу отличается горячая вода от холодной,2,farfield:test:254 | farfield:test:1436,сбер чем по составу отличается горячая вода от холодной
+within_split,farfield,test,салют мне перевели деньги но на моем счету их нет,2,farfield:test:266 | farfield:test:1362,салют мне перевели деньги но на моем счету их нет
+within_split,farfield,test,сбер братья кратт,2,farfield:test:268 | farfield:test:537,сбер братья кратт
+within_split,farfield,test,джой громче,3,farfield:test:269 | farfield:test:1450 | farfield:test:1567,джой громче
+within_split,farfield,test,салют смотреть фильм звонок производства япония,2,farfield:test:271 | farfield:test:1359,салют смотреть фильм звонок производства япония
+within_split,farfield,test,зачем красить ногти,2,farfield:test:276 | farfield:test:1170,зачем красить ногти
+within_split,farfield,test,салют надоело,3,farfield:test:278 | farfield:test:870 | farfield:test:1188,салют надоело
+within_split,farfield,test,салют в бразилии сейчас лето или зима,2,farfield:test:279 | farfield:test:1135,салют в бразилии сейчас лето или зима
+within_split,farfield,test,салют следующая,6,farfield:test:283 | farfield:test:356 | farfield:test:1100 | farfield:test:1346 | farfield:test:1410 | farfield:test:1641,салют следующая
+within_split,farfield,test,салют повтор,5,farfield:test:286 | farfield:test:316 | farfield:test:490 | farfield:test:1464 | farfield:test:1711,салют повтор
+within_split,farfield,test,афина выйти,4,farfield:test:288 | farfield:test:1074 | farfield:test:1494 | farfield:test:1578,афина выйти
+within_split,farfield,test,джой включи баста песня калифорния,2,farfield:test:294 | farfield:test:1433,джой включи баста песня калифорния
+within_split,farfield,test,афина выйти из приложения,6,farfield:test:297 | farfield:test:304 | farfield:test:1014 | farfield:test:1398 | farfield:test:1446 | farfield:test:1586,афина выйти из приложения
+within_split,farfield,test,сбер какие есть города побратимы у фрайбург,2,farfield:test:299 | farfield:test:745,сбер какие есть города побратимы у фрайбург
+within_split,farfield,test,джой выйти из приложения,3,farfield:test:305 | farfield:test:1071 | farfield:test:1736,джой выйти из приложения
+within_split,farfield,test,сбер лайк,3,farfield:test:308 | farfield:test:681 | farfield:test:1462,сбер лайк
+within_split,farfield,test,афина следующий трек,3,farfield:test:314 | farfield:test:1227 | farfield:test:1329,афина следующий трек
+within_split,farfield,test,салют кто лучше играет месси или роналду,2,farfield:test:319 | farfield:test:1466,салют кто лучше играет месси или роналду
+within_split,farfield,test,сбер прошу звук громче сделай,2,farfield:test:320 | farfield:test:723,сбер прошу звук громче сделай
+within_split,farfield,test,сбер перестань,3,farfield:test:329 | farfield:test:1605 | farfield:test:1694,сбер перестань
+within_split,farfield,test,афина перестань,2,farfield:test:331 | farfield:test:1164,афина перестань
+within_split,farfield,test,джой почему люди умирают,2,farfield:test:338 | farfield:test:1908,джой почему люди умирают
+within_split,farfield,test,афина дизлайк,2,farfield:test:344 | farfield:test:1176,афина дизлайк
+within_split,farfield,test,сбер закройся,2,farfield:test:346 | farfield:test:1050,сбер закройся
+within_split,farfield,test,сбер сворачивай приложение,2,farfield:test:349 | farfield:test:925,сбер сворачивай приложение
+within_split,farfield,test,я попаду в ад,2,farfield:test:352 | farfield:test:1118,я попаду в ад
+within_split,farfield,test,салют предыдущий трек,2,farfield:test:353 | farfield:test:638,салют предыдущий трек
+within_split,farfield,test,салют стоп,6,farfield:test:361 | farfield:test:443 | farfield:test:664 | farfield:test:788 | farfield:test:1625 | farfield:test:1882,салют стоп
+within_split,farfield,test,джой выйди,4,farfield:test:369 | farfield:test:411 | farfield:test:1232 | farfield:test:1816,джой выйди
+within_split,farfield,test,джой завершить навык,4,farfield:test:372 | farfield:test:1272 | farfield:test:1496 | farfield:test:1505,джой завершить навык
+within_split,farfield,test,сбер сколько времени в омске,2,farfield:test:385 | farfield:test:1416,сбер сколько времени в омске
+within_split,farfield,test,сбер сворачивай,4,farfield:test:390 | farfield:test:711 | farfield:test:1162 | farfield:test:1394,сбер сворачивай
+within_split,farfield,test,салют остановить,2,farfield:test:393 | farfield:test:1840,салют остановить
+within_split,farfield,test,сбер выйди из приложения,6,farfield:test:399 | farfield:test:814 | farfield:test:872 | farfield:test:1148 | farfield:test:1475 | farfield:test:1683,сбер выйди из приложения
+within_split,farfield,test,джой включи хронодетки,2,farfield:test:403 | farfield:test:940,джой включи хронодетки
+within_split,farfield,test,джой жихарка,2,farfield:test:412 | farfield:test:1808,джой жихарка
+within_split,farfield,test,салют нравится,2,farfield:test:417 | farfield:test:1778,салют нравится
+within_split,farfield,test,сбер повтор,3,farfield:test:419 | farfield:test:704 | farfield:test:1413,сбер повтор
+within_split,farfield,test,джой как понять нужно ли поцеловать девушку в конце свидания или нет и как вообще правильно прощаться,2,farfield:test:421 | farfield:test:839,джой как понять нужно ли поцеловать девушку в конце свидания или нет и как вообще правильно прощаться
+within_split,farfield,test,сбер фунтик,2,farfield:test:424 | farfield:test:1910,сбер фунтик
+within_split,farfield,test,салют перемотка,3,farfield:test:425 | farfield:test:781 | farfield:test:867,салют перемотка
+within_split,farfield,test,сбер случайный трек,5,farfield:test:427 | farfield:test:706 | farfield:test:1619 | farfield:test:1668 | farfield:test:1803,сбер случайный трек
+within_split,farfield,test,джой скрой приложение,4,farfield:test:428 | farfield:test:1690 | farfield:test:1716 | farfield:test:1843,джой скрой приложение
+within_split,farfield,test,сбер остановить,6,farfield:test:430 | farfield:test:463 | farfield:test:789 | farfield:test:865 | farfield:test:1626 | farfield:test:1747,сбер остановить
+within_split,farfield,test,салют лайк,3,farfield:test:432 | farfield:test:661 | farfield:test:1133,салют лайк
+within_split,farfield,test,салют зачем копить деньги,2,farfield:test:434 | farfield:test:1606,салют зачем копить деньги
+within_split,farfield,test,афина случайный трек,6,farfield:test:446 | farfield:test:619 | farfield:test:732 | farfield:test:1153 | farfield:test:1717 | farfield:test:1790,афина случайный трек
+within_split,farfield,test,что такое быстрый сон,2,farfield:test:449 | farfield:test:1152,что такое быстрый сон
+within_split,farfield,test,салют надоел,4,farfield:test:452 | farfield:test:1175 | farfield:test:1511 | farfield:test:1611,салют надоел
+within_split,farfield,test,джой какая машина самая длинная,2,farfield:test:453 | farfield:test:667,джой какая машина самая длинная
+within_split,farfield,test,джой следующий трек,2,farfield:test:458 | farfield:test:718,джой следующий трек
+within_split,farfield,test,афина страна порт новороссийск,2,farfield:test:462 | farfield:test:753,афина страна порт новороссийск
+within_split,farfield,test,салют мне нужно подключить уведомление по карте,2,farfield:test:470 | farfield:test:1326,салют мне нужно подключить уведомление по карте
+within_split,farfield,test,паровозики из чаггингтон,2,farfield:test:475 | farfield:test:1229,паровозики из чаггингтон
+within_split,farfield,test,афина повтор,3,farfield:test:479 | farfield:test:770 | farfield:test:1210,афина повтор
+within_split,farfield,test,сбер найди бинг,2,farfield:test:481 | farfield:test:764,сбер найди бинг
+within_split,farfield,test,салют повтори,3,farfield:test:492 | farfield:test:787 | farfield:test:1754,салют повтори
+within_split,farfield,test,афина надоел,2,farfield:test:493 | farfield:test:844,афина надоел
+within_split,farfield,test,афина сделай чуть потише,2,farfield:test:497 | farfield:test:1245,афина сделай чуть потише
+within_split,farfield,test,салют громче,3,farfield:test:510 | farfield:test:1114 | farfield:test:1884,салют громче
+within_split,farfield,test,джой выйти из навыка,2,farfield:test:511 | farfield:test:892,джой выйти из навыка
+within_split,farfield,test,афина назад,3,farfield:test:515 | farfield:test:1178 | farfield:test:1682,афина назад
+within_split,farfield,test,салют назад,5,farfield:test:529 | farfield:test:1138 | farfield:test:1388 | farfield:test:1584 | farfield:test:1846,салют назад
+within_split,farfield,test,сбер выйти из сценария,4,farfield:test:534 | farfield:test:878 | farfield:test:911 | farfield:test:1161,сбер выйти из сценария
+within_split,farfield,test,афина выйди из приложения,5,farfield:test:535 | farfield:test:908 | farfield:test:1088 | farfield:test:1275 | farfield:test:1379,афина выйди из приложения
+within_split,farfield,test,сбер что такое святое,2,farfield:test:536 | farfield:test:1557,сбер что такое святое
+within_split,farfield,test,сбер добавь песню в избранное,2,farfield:test:540 | farfield:test:755,сбер добавь песню в избранное
+within_split,farfield,test,джой сворачивай,5,farfield:test:542 | farfield:test:941 | farfield:test:1288 | farfield:test:1335 | farfield:test:1811,джой сворачивай
+within_split,farfield,test,салют надоела,3,farfield:test:547 | farfield:test:1187 | farfield:test:1829,салют надоела
+within_split,farfield,test,сбер продолжить,3,farfield:test:550 | farfield:test:1524 | farfield:test:1664,сбер продолжить
+within_split,farfield,test,откуда взялись люди,2,farfield:test:558 | farfield:test:891,откуда взялись люди
+within_split,farfield,test,джой дизлайк,3,farfield:test:559 | farfield:test:733 | farfield:test:1713,джой дизлайк
+within_split,farfield,test,джой стоп,6,farfield:test:571 | farfield:test:666 | farfield:test:1040 | farfield:test:1343 | farfield:test:1420 | farfield:test:1879,джой стоп
+within_split,farfield,test,афина громче,4,farfield:test:572 | farfield:test:1419 | farfield:test:1483 | farfield:test:1710,афина громче
+within_split,farfield,test,афина продолжить,2,farfield:test:585 | farfield:test:1735,афина продолжить
+within_split,farfield,test,сбер следующая,3,farfield:test:592 | farfield:test:1421 | farfield:test:1699,сбер следующая
+within_split,farfield,test,салют сколько сейчас время на пхукете,2,farfield:test:605 | farfield:test:1899,салют сколько сейчас время на пхукете
+within_split,farfield,test,афина закройся,3,farfield:test:608 | farfield:test:782 | farfield:test:1595,афина закройся
+within_split,farfield,test,что такое допинг,2,farfield:test:622 | farfield:test:951,что такое допинг
+within_split,farfield,test,салют набери виктора владимировича,2,farfield:test:625 | farfield:test:1182,салют набери виктора владимировича
+within_split,farfield,test,афина предыдущая,4,farfield:test:628 | farfield:test:947 | farfield:test:1143 | farfield:test:1208,афина предыдущая
+within_split,farfield,test,афина планета экзотики,2,farfield:test:629 | farfield:test:1589,афина планета экзотики
+within_split,farfield,test,афина как вызвать фею желаний,2,farfield:test:636 | farfield:test:1062,афина как вызвать фею желаний
+within_split,farfield,test,афина включи братья кратт,2,farfield:test:641 | farfield:test:869,афина включи братья кратт
+within_split,farfield,test,афина нравится,3,farfield:test:650 | farfield:test:881 | farfield:test:1798,афина нравится
+within_split,farfield,test,афина домой,4,farfield:test:652 | farfield:test:797 | farfield:test:1044 | farfield:test:1632,афина домой
+within_split,farfield,test,сбер существуют ли альтернативные реальности,2,farfield:test:653 | farfield:test:876,сбер существуют ли альтернативные реальности
+within_split,farfield,test,джой перестань,3,farfield:test:655 | farfield:test:1491 | farfield:test:1499,джой перестань
+within_split,farfield,test,джой найди египтус,2,farfield:test:675 | farfield:test:756,джой найди египтус
+within_split,farfield,test,афина надоела,3,farfield:test:684 | farfield:test:1222 | farfield:test:1560,афина надоела
+within_split,farfield,test,джой остановить,2,farfield:test:686 | farfield:test:1073,джой остановить
+within_split,farfield,test,афина сверни,4,farfield:test:692 | farfield:test:757 | farfield:test:790 | farfield:test:981,афина сверни
+within_split,farfield,test,джой включи шоу профессора бинокса,2,farfield:test:693 | farfield:test:1056,джой включи шоу профессора бинокса
+within_split,farfield,test,как получить бесплатные румбики,2,farfield:test:698 | farfield:test:1075,как получить бесплатные румбики
+within_split,farfield,test,афина алиса какая завтра будет погода,2,farfield:test:700 | farfield:test:1546,афина алиса какая завтра будет погода
+within_split,farfield,test,салют выключи,2,farfield:test:716 | farfield:test:1096,салют выключи
+within_split,farfield,test,афина лайк,2,farfield:test:721 | farfield:test:1783,афина лайк
+within_split,farfield,test,джой надоело,3,farfield:test:725 | farfield:test:1128 | farfield:test:1745,джой надоело
+within_split,farfield,test,сбер добрый вечер могу ли я погасить свой кредит досрочно,2,farfield:test:742 | farfield:test:1752,сбер добрый вечер могу ли я погасить свой кредит досрочно
+within_split,farfield,test,салют хватит,4,farfield:test:749 | farfield:test:1345 | farfield:test:1559 | farfield:test:1617,салют хватит
+within_split,farfield,test,джой как дед мороз приходит ночью тихо ли с музыкой ли как,2,farfield:test:750 | farfield:test:1600,джой как дед мороз приходит ночью тихо ли с музыкой ли как
+within_split,farfield,test,джой что делать есть уронил телефон на рельсы,2,farfield:test:759 | farfield:test:1168,джой что делать есть уронил телефон на рельсы
+within_split,farfield,test,джой что такое трансгрессия,2,farfield:test:760 | farfield:test:1541,джой что такое трансгрессия
+within_split,farfield,test,джой следующая,2,farfield:test:769 | farfield:test:1550,джой следующая
+within_split,farfield,test,салют не нравится,4,farfield:test:783 | farfield:test:836 | farfield:test:933 | farfield:test:1621,салют не нравится
+within_split,farfield,test,афина стоп,4,farfield:test:784 | farfield:test:909 | farfield:test:1205 | farfield:test:1327,афина стоп
+within_split,farfield,test,сбер завершить сценарий,6,farfield:test:786 | farfield:test:877 | farfield:test:897 | farfield:test:964 | farfield:test:1141 | farfield:test:1435,сбер завершить сценарий
+within_split,farfield,test,афина сворачивай приложение,2,farfield:test:802 | farfield:test:1334,афина сворачивай приложение
+within_split,farfield,test,салют дальше,2,farfield:test:813 | farfield:test:1513,салют дальше
+within_split,farfield,test,салют сворачивай приложение,3,farfield:test:815 | farfield:test:1670 | farfield:test:1851,салют сворачивай приложение
+within_split,farfield,test,сбер прекрати,5,farfield:test:821 | farfield:test:1117 | farfield:test:1644 | farfield:test:1802 | farfield:test:1805,сбер прекрати
+within_split,farfield,test,сбер сверни,3,farfield:test:824 | farfield:test:889 | farfield:test:1443,сбер сверни
+within_split,farfield,test,афина надоело,2,farfield:test:829 | farfield:test:1775,афина надоело
+within_split,farfield,test,сбер бинг,2,farfield:test:833 | farfield:test:1341,сбер бинг
+within_split,farfield,test,салют выйти,3,farfield:test:837 | farfield:test:1240 | farfield:test:1814,салют выйти
+within_split,farfield,test,джой какую валюту брать на фареры,2,farfield:test:840 | farfield:test:1620,джой какую валюту брать на фареры
+within_split,farfield,test,сбер продолжить воспроизведение плейлиста,2,farfield:test:842 | farfield:test:1726,сбер продолжить воспроизведение плейлиста
+within_split,farfield,test,джой нравится,2,farfield:test:845 | farfield:test:1459,джой нравится
+within_split,farfield,test,афина покажи текст песни,4,farfield:test:866 | farfield:test:1285 | farfield:test:1540 | farfield:test:1570,афина покажи текст песни
+within_split,farfield,test,афина что такое чиркаши,2,farfield:test:868 | farfield:test:1295,афина что такое чиркаши
+within_split,farfield,test,джой сверни,4,farfield:test:871 | farfield:test:1458 | farfield:test:1734 | farfield:test:1834,джой сверни
+within_split,farfield,test,джой набери окси,2,farfield:test:880 | farfield:test:1665,джой набери окси
+within_split,farfield,test,афина караоке,3,farfield:test:895 | farfield:test:1080 | farfield:test:1438,афина караоке
+within_split,farfield,test,афина мне не нравится,4,farfield:test:896 | farfield:test:1351 | farfield:test:1392 | farfield:test:1469,афина мне не нравится
+within_split,farfield,test,сбер реши мне математику,2,farfield:test:907 | farfield:test:1209,сбер реши мне математику
+within_split,farfield,test,салют дизлайк,2,farfield:test:912 | farfield:test:1751,салют дизлайк
+within_split,farfield,test,афина почему нельзя есть козявки,2,farfield:test:924 | farfield:test:1608,афина почему нельзя есть козявки
+within_split,farfield,test,сбер следующий трек,2,farfield:test:956 | farfield:test:1601,сбер следующий трек
+within_split,farfield,test,сбер что прозрачнее призрак или привидение,2,farfield:test:957 | farfield:test:1212,сбер что прозрачнее призрак или привидение
+within_split,farfield,test,сбер дальше,4,farfield:test:960 | farfield:test:1115 | farfield:test:1537 | farfield:test:1741,сбер дальше
+within_split,farfield,test,салют вперед,3,farfield:test:963 | farfield:test:1217 | farfield:test:1380,салют вперед
+within_split,farfield,test,джой какие виды телепатия ты знаешь,2,farfield:test:965 | farfield:test:1597,джой какие виды телепатия ты знаешь
+within_split,farfield,test,сбер кто такие зайцы в автобусе,2,farfield:test:970 | farfield:test:1068,сбер кто такие зайцы в автобусе
+within_split,farfield,test,сбер зачем человеку цель в жизни,2,farfield:test:979 | farfield:test:1904,сбер зачем человеку цель в жизни
+within_split,farfield,test,салют перестань,2,farfield:test:986 | farfield:test:1786,салют перестань
+within_split,farfield,test,джой ближайший путь к банкомату,2,farfield:test:991 | farfield:test:1219,джой ближайший путь к банкомату
+within_split,farfield,test,джой включи пожалуйста таймер на один час,2,farfield:test:993 | farfield:test:1689,джой включи пожалуйста таймер на один час
+within_split,farfield,test,салют сверни,3,farfield:test:996 | farfield:test:1034 | farfield:test:1679,салют сверни
+within_split,farfield,test,джой выдай пожалуйста справку о платеже в электронном виде,2,farfield:test:997 | farfield:test:1048,джой выдай пожалуйста справку о платеже в электронном виде
+within_split,farfield,test,афина а узнать реквизиты своей карты для проведения,2,farfield:test:1023 | farfield:test:1136,афина а узнать реквизиты своей карты для проведения
+within_split,farfield,test,сбер не нравится,3,farfield:test:1039 | farfield:test:1377 | farfield:test:1442,сбер не нравится
+within_split,farfield,test,салют выйди из приложения,3,farfield:test:1045 | farfield:test:1428 | farfield:test:1444,салют выйди из приложения
+within_split,farfield,test,сбер надоело,5,farfield:test:1049 | farfield:test:1368 | farfield:test:1370 | farfield:test:1732 | farfield:test:1780,сбер надоело
+within_split,farfield,test,салют название лнр,2,farfield:test:1059 | farfield:test:1657,салют название лнр
+within_split,farfield,test,джой выйти,3,farfield:test:1067 | farfield:test:1260 | farfield:test:1650,джой выйти
+within_split,farfield,test,салют зачем человеку цель в жизни,2,farfield:test:1070 | farfield:test:1418,салют зачем человеку цель в жизни
+within_split,farfield,test,сбер переведи насте денежки,2,farfield:test:1078 | farfield:test:1645,сбер переведи насте денежки
+within_split,farfield,test,джой дальше,3,farfield:test:1081 | farfield:test:1764 | farfield:test:1765,джой дальше
+within_split,farfield,test,сбер мне нравится,2,farfield:test:1086 | farfield:test:1093,сбер мне нравится
+within_split,farfield,test,сбер почему зимой холодно,2,farfield:test:1092 | farfield:test:1099,сбер почему зимой холодно
+within_split,farfield,test,салют покажи текст песни,2,farfield:test:1125 | farfield:test:1561,салют покажи текст песни
+within_split,farfield,test,что такое стыд,2,farfield:test:1129 | farfield:test:1714,что такое стыд
+within_split,farfield,test,салют сворачивай,2,farfield:test:1131 | farfield:test:1822,салют сворачивай
+within_split,farfield,test,как повысить температуру тела,2,farfield:test:1160 | farfield:test:1614,как повысить температуру тела
+within_split,farfield,test,салют хиробрин,2,farfield:test:1165 | farfield:test:1915,салют хиробрин
+within_split,farfield,test,салют прекрати,3,farfield:test:1166 | farfield:test:1262 | farfield:test:1528,салют прекрати
+within_split,farfield,test,сбер что такое концессия,2,farfield:test:1169 | farfield:test:1568,сбер что такое концессия
+within_split,farfield,test,афина кто красит редиску под землей,2,farfield:test:1174 | farfield:test:1651,афина кто красит редиску под землей
+within_split,farfield,test,джой выйти из сценария,3,farfield:test:1186 | farfield:test:1401 | farfield:test:1627,джой выйти из сценария
+within_split,farfield,test,джой закройся,4,farfield:test:1193 | farfield:test:1489 | farfield:test:1576 | farfield:test:1864,джой закройся
+within_split,farfield,test,сбер как сделать печенье,2,farfield:test:1195 | farfield:test:1225,сбер как сделать печенье
+within_split,farfield,test,афина как твои дела на сегодня,2,farfield:test:1235 | farfield:test:1624,афина как твои дела на сегодня
+within_split,farfield,test,салют выйти из навыка,2,farfield:test:1253 | farfield:test:1526,салют выйти из навыка
+within_split,farfield,test,салют предыдущая,2,farfield:test:1269 | farfield:test:1681,салют предыдущая
+within_split,farfield,test,афина что делать с монстром под кроватью,2,farfield:test:1281 | farfield:test:1510,афина что делать с монстром под кроватью
+within_split,farfield,test,афина перемотка,3,farfield:test:1315 | farfield:test:1431 | farfield:test:1809,афина перемотка
+within_split,farfield,test,салют закройся,3,farfield:test:1344 | farfield:test:1371 | farfield:test:1721,салют закройся
+within_split,farfield,test,сбер хватит,2,farfield:test:1348 | farfield:test:1405,сбер хватит
+within_split,farfield,test,афина где и когда есть место для наращивания ресниц,2,farfield:test:1361 | farfield:test:1896,афина где и когда есть место для наращивания ресниц
+within_split,farfield,test,салют что такое деньги,2,farfield:test:1372 | farfield:test:1461,салют что такое деньги
+within_split,farfield,test,афина долгота синг синг,2,farfield:test:1408 | farfield:test:1693,афина долгота синг синг
+within_split,farfield,test,сбер выйти,2,farfield:test:1414 | farfield:test:1759,сбер выйти
+within_split,farfield,test,сбер найти каналы киносерия,2,farfield:test:1430 | farfield:test:1529,сбер найти каналы киносерия
+within_split,farfield,test,джой может ли утка утонуть,2,farfield:test:1453 | farfield:test:1695,джой может ли утка утонуть
+within_split,farfield,test,афина повтори,2,farfield:test:1498 | farfield:test:1858,афина повтори
+within_split,farfield,test,джой найди мне банкомат который близ меня,2,farfield:test:1504 | farfield:test:1673,джой найди мне банкомат который близ меня
+within_split,farfield,test,джой куда ползут муравьи,2,farfield:test:1542 | farfield:test:1724,джой куда ползут муравьи
+within_split,farfield,test,джой что такое опера,2,farfield:test:1544 | farfield:test:1906,джой что такое опера
+within_split,farfield,test,сбер откуда взялись цифры,2,farfield:test:1565 | farfield:test:1742,сбер откуда взялись цифры
+within_split,farfield,test,афина пауза,3,farfield:test:1609 | farfield:test:1756 | farfield:test:1892,афина пауза
+within_split,farfield,test,джой какое мороженое любит бурико,2,farfield:test:1658 | farfield:test:1766,джой какое мороженое любит бурико
+within_split,farfield,test,афина зачем нужна лимфа,2,farfield:test:1718 | farfield:test:1815,афина зачем нужна лимфа
+within_split,farfield,test,джой почему медвежонка называют тедди,2,farfield:test:1782 | farfield:test:1914,джой почему медвежонка называют тедди
+within_split,farfield,train,салют средняя продолжительность жизни в новой зеландии,2,farfield:train:10 | farfield:train:8090,салют средняя продолжительность жизни в новой зеландии
+within_split,farfield,train,джой включи будильник на шесть утра на будни,2,farfield:train:29 | farfield:train:1384,джой включи будильник на шесть утра на будни
+within_split,farfield,train,сбер последний фильм с зеленским,2,farfield:train:90 | farfield:train:7306,сбер последний фильм с зеленским
+within_split,farfield,train,салют как перестать думать и забыть о первой любви,2,farfield:train:135 | farfield:train:5247,салют как перестать думать и забыть о первой любви
+within_split,farfield,train,сбер как называется валюта в ботсване,2,farfield:train:136 | farfield:train:2395,сбер как называется валюта в ботсване
+within_split,farfield,train,афина мне нужно наращивание ногтей с покрытием и педикюр,2,farfield:train:156 | farfield:train:8904,афина мне нужно наращивание ногтей с покрытием и педикюр
+within_split,farfield,train,что любит делать анатолий попов в свободное время,2,farfield:train:180 | farfield:train:8912,что любит делать анатолий попов в свободное время
+within_split,farfield,train,салют все ложим трубку,2,farfield:train:185 | farfield:train:6314,салют все ложим трубку
+within_split,farfield,train,сбер,12,farfield:train:203 | farfield:train:330 | farfield:train:1886 | farfield:train:2233 | farfield:train:2811 | farfield:train:3737 | farfield:train:4521 | farfield:train:4929 | farfield:train:5375 | farfield:train:5676,сбер
+within_split,farfield,train,сбер как можно увеличить лимит на кредитной карте,3,farfield:train:223 | farfield:train:4246 | farfield:train:6112,сбер как можно увеличить лимит на кредитной карте
+within_split,farfield,train,салют когда плакал последний раз мальцев сергей,2,farfield:train:290 | farfield:train:3127,салют когда плакал последний раз мальцев сергей
+within_split,farfield,train,сбер хочу оформить карту помоги,2,farfield:train:313 | farfield:train:8854,сбер хочу оформить карту помоги
+within_split,farfield,train,сбер эта роль сделала арнольда шварценеггера,2,farfield:train:339 | farfield:train:6288,сбер эта роль сделала арнольда шварценеггера
+within_split,farfield,train,нужно сделать перевод коллеге из соседнего отдела,2,farfield:train:345 | farfield:train:6302,нужно сделать перевод коллеге из соседнего отдела
+within_split,farfield,train,джой сериал ведьма две тысячи девятнадцатый год,2,farfield:train:353 | farfield:train:2581,джой сериал ведьма две тысячи девятнадцатый год
+within_split,farfield,train,афина столица мавритании,2,farfield:train:363 | farfield:train:2335,афина столица мавритании
+within_split,farfield,train,салют популярные фильмы в жанре мелодрама,2,farfield:train:366 | farfield:train:7341,салют популярные фильмы в жанре мелодрама
+within_split,farfield,train,салют робот я хочу веселья развесели меня пожалуйста,2,farfield:train:442 | farfield:train:6893,салют робот я хочу веселья развесели меня пожалуйста
+within_split,farfield,train,джой какая валюта у иорданцев,2,farfield:train:448 | farfield:train:2279,джой какая валюта у иорданцев
+within_split,farfield,train,джой включи телеканал большая азия,2,farfield:train:450 | farfield:train:9365,джой включи телеканал большая азия
+within_split,farfield,train,джой ближайший банкомат с функцией снятия или вложения денег,2,farfield:train:478 | farfield:train:3554,джой ближайший банкомат с функцией снятия или вложения денег
+within_split,farfield,train,афина чем заняться в ожидании весны,2,farfield:train:587 | farfield:train:2247,афина чем заняться в ожидании весны
+within_split,farfield,train,что такое дифференцированные платежи,2,farfield:train:589 | farfield:train:4225,что такое дифференцированные платежи
+within_split,farfield,train,сбер до какого времени работаете,2,farfield:train:618 | farfield:train:3610,сбер до какого времени работаете
+within_split,farfield,train,джой какая погода нас ждет в ближайшие выходные,2,farfield:train:620 | farfield:train:9054,джой какая погода нас ждет в ближайшие выходные
+within_split,farfield,train,показать каналы малыш тв,2,farfield:train:654 | farfield:train:8122,показать каналы малыш тв
+within_split,farfield,train,джой переведи пятьсот рублей андрею коллеге,2,farfield:train:658 | farfield:train:1944,джой переведи пятьсот рублей андрею коллеге
+within_split,farfield,train,афина показать канал малыш тв,2,farfield:train:665 | farfield:train:5305,афина показать канал малыш тв
+within_split,farfield,train,афина,7,farfield:train:694 | farfield:train:1042 | farfield:train:1852 | farfield:train:3199 | farfield:train:4723 | farfield:train:6422 | farfield:train:8610,афина
+within_split,farfield,train,включи мимимишки,2,farfield:train:703 | farfield:train:7781,включи мимимишки
+within_split,farfield,train,салют какой баланс составляет карта мастеркард,2,farfield:train:782 | farfield:train:5495,салют какой баланс составляет карта мастеркард
+within_split,farfield,train,салют какой род занятий у сурман белый,2,farfield:train:792 | farfield:train:1749,салют какой род занятий у сурман белый
+within_split,farfield,train,какое сегодня число и день недели,2,farfield:train:814 | farfield:train:3236,какое сегодня число и день недели
+within_split,farfield,train,афина заплати за телефон дениса,2,farfield:train:825 | farfield:train:3930,афина заплати за телефон дениса
+within_split,farfield,train,джой посоветуй хороший фильм режиссера эльдара рязанова,2,farfield:train:834 | farfield:train:4612,джой посоветуй хороший фильм режиссера эльдара рязанова
+within_split,farfield,train,сбер кто похоронен в иордании,2,farfield:train:866 | farfield:train:8625,сбер кто похоронен в иордании
+within_split,farfield,train,джой как узнать сумму бонусов спасибо,2,farfield:train:867 | farfield:train:4540,джой как узнать сумму бонусов спасибо
+within_split,farfield,train,джой проиграй музыку в жанре русский рэп,2,farfield:train:895 | farfield:train:7182,джой проиграй музыку в жанре русский рэп
+within_split,farfield,train,афина король лев фильм смотреть онлайн в хорошем качестве,2,farfield:train:901 | farfield:train:2157,афина король лев фильм смотреть онлайн в хорошем качестве
+within_split,farfield,train,афина какие джин ты знаешь,2,farfield:train:908 | farfield:train:2827,афина какие джин ты знаешь
+within_split,farfield,train,джой как называется сиквел к фильму идентификация борна,2,farfield:train:921 | farfield:train:1270,джой как называется сиквел к фильму идентификация борна
+within_split,farfield,train,салют разблокируйте мне виртуальную карту,2,farfield:train:942 | farfield:train:8982,салют разблокируйте мне виртуальную карту
+within_split,farfield,train,салют надо сделать немного светлее,2,farfield:train:950 | farfield:train:1010,салют надо сделать немного светлее
+within_split,farfield,train,сбер какие координаты у тихомиров илья юрьевич,2,farfield:train:989 | farfield:train:6279,сбер какие координаты у тихомиров илья юрьевич
+within_split,farfield,train,сбер какие дурацкий мат ты знаешь,2,farfield:train:1000 | farfield:train:1489,сбер какие дурацкий мат ты знаешь
+within_split,farfield,train,сбер как зовут лучшего друга базарова,2,farfield:train:1008 | farfield:train:3687,сбер как зовут лучшего друга базарова
+within_split,farfield,train,афина условия кредитования,2,farfield:train:1017 | farfield:train:7798,афина условия кредитования
+within_split,farfield,train,салют найди буба,2,farfield:train:1038 | farfield:train:5329,салют найди буба
+within_split,farfield,train,сбер черные копатели,2,farfield:train:1052 | farfield:train:1522,сбер черные копатели
+within_split,farfield,train,что делать если забыл код карточки,2,farfield:train:1059 | farfield:train:5364,что делать если забыл код карточки
+within_split,farfield,train,джой какой город столица болгарии,2,farfield:train:1092 | farfield:train:3055,джой какой город столица болгарии
+within_split,farfield,train,сбер банкомат в пяти минутах езды от меня,2,farfield:train:1111 | farfield:train:9303,сбер банкомат в пяти минутах езды от меня
+within_split,farfield,train,сбер отвечай на вопрос,2,farfield:train:1145 | farfield:train:5325,сбер отвечай на вопрос
+within_split,farfield,train,салют,11,farfield:train:1179 | farfield:train:1309 | farfield:train:1537 | farfield:train:2022 | farfield:train:2624 | farfield:train:2693 | farfield:train:3206 | farfield:train:3536 | farfield:train:4161 | farfield:train:6932,салют
+within_split,farfield,train,джой последняя работа иствуда,2,farfield:train:1213 | farfield:train:7805,джой последняя работа иствуда
+within_split,farfield,train,афина включи,3,farfield:train:1233 | farfield:train:3194 | farfield:train:6766,афина включи
+within_split,farfield,train,сбер узнай курс евро центрального банка на сегодня,2,farfield:train:1250 | farfield:train:7828,сбер узнай курс евро центрального банка на сегодня
+within_split,farfield,train,джой продолжи воспроизведение,2,farfield:train:1267 | farfield:train:7520,джой продолжи воспроизведение
+within_split,farfield,train,нужно заменить покрытие запиши меня на маникюр,2,farfield:train:1272 | farfield:train:4242,нужно заменить покрытие запиши меня на маникюр
+within_split,farfield,train,каналы малыш тв,2,farfield:train:1332 | farfield:train:8446,каналы малыш тв
+within_split,farfield,train,афина какова комиссия при внесении денег,3,farfield:train:1409 | farfield:train:5381 | farfield:train:8469,афина какова комиссия при внесении денег
+within_split,farfield,train,сбер чем платить в иордании,2,farfield:train:1430 | farfield:train:9457,сбер чем платить в иордании
+within_split,farfield,train,салют мне нравится учить испанский язык,2,farfield:train:1444 | farfield:train:3728,салют мне нравится учить испанский язык
+within_split,farfield,train,салют уменьши яркость в ванной комнате,2,farfield:train:1459 | farfield:train:3618,салют уменьши яркость в ванной комнате
+within_split,farfield,train,джой какие виды,3,farfield:train:1461 | farfield:train:6704 | farfield:train:9348,джой какие виды
+within_split,farfield,train,гравити фолз,2,farfield:train:1470 | farfield:train:9540,гравити фолз
+within_split,farfield,train,афина какую валюту используют в австралии,2,farfield:train:1503 | farfield:train:7302,афина какую валюту используют в австралии
+within_split,farfield,train,скажи пожалуйста сколько сейчас времени в тюмени и сколько в москве,2,farfield:train:1511 | farfield:train:6747,скажи пожалуйста сколько сейчас времени в тюмени и сколько в москве
+within_split,farfield,train,сбер какая валюта в южном судане,2,farfield:train:1544 | farfield:train:6058,сбер какая валюта в южном судане
+within_split,farfield,train,джой,4,farfield:train:1552 | farfield:train:7092 | farfield:train:7740 | farfield:train:8391,джой
+within_split,farfield,train,сбер какая глубина марианской впадины,2,farfield:train:1556 | farfield:train:7436,сбер какая глубина марианской впадины
+within_split,farfield,train,афина найди фильм андерсен,2,farfield:train:1594 | farfield:train:2108,афина найди фильм андерсен
+within_split,farfield,train,салют существует ли рейтинг порочности смертных грехов если человек делает в трудную минуту в угоду своей алчности он менее грешен чем просто ленивый человек,2,farfield:train:1610 | farfield:train:2058,салют существует ли рейтинг порочности смертных грехов если человек делает в трудную минуту в угоду своей алчности он менее грешен чем просто ленивый человек
+within_split,farfield,train,афина добрый день как стать участником бонусной программы спасибо,2,farfield:train:1641 | farfield:train:2872,афина добрый день как стать участником бонусной программы спасибо
+within_split,farfield,train,салют завьялова татьяна экстраверт,2,farfield:train:1662 | farfield:train:9343,салют завьялова татьяна экстраверт
+within_split,farfield,train,салют ромео и джульетта смотреть онлайн,2,farfield:train:1684 | farfield:train:4515,салют ромео и джульетта смотреть онлайн
+within_split,farfield,train,джой в кабинете сделай освещение поярче,2,farfield:train:1685 | farfield:train:2155,джой в кабинете сделай освещение поярче
+within_split,farfield,train,сбер верни пожалуйста последний перевод денег,2,farfield:train:1692 | farfield:train:7930,сбер верни пожалуйста последний перевод денег
+within_split,farfield,train,афина узнай название песни,2,farfield:train:1714 | farfield:train:6744,афина узнай название песни
+within_split,farfield,train,сбер кто живет в манитоба,2,farfield:train:1739 | farfield:train:9207,сбер кто живет в манитоба
+within_split,farfield,train,какие координаты мыса доброй надежды,2,farfield:train:1826 | farfield:train:2190,какие координаты мыса доброй надежды
+within_split,farfield,train,сбер зарубежная валюта стоимость в химках продажа,2,farfield:train:1875 | farfield:train:7020,сбер зарубежная валюта стоимость в химках продажа
+within_split,farfield,train,сбер найди фильм морозко,2,farfield:train:1877 | farfield:train:4009,сбер найди фильм морозко
+within_split,farfield,train,часовой пояс нахабино,2,farfield:train:1881 | farfield:train:5233,часовой пояс нахабино
+within_split,farfield,train,сбер где и когда получить новую карту тинькофф,2,farfield:train:1910 | farfield:train:3595,сбер где и когда получить новую карту тинькофф
+within_split,farfield,train,салют посмотреть каналы центральное телевидение,2,farfield:train:1915 | farfield:train:2914,салют посмотреть каналы центральное телевидение
+within_split,farfield,train,сбер подготовь мне выписку за прошлый месяц,2,farfield:train:1956 | farfield:train:4149,сбер подготовь мне выписку за прошлый месяц
+within_split,farfield,train,джой как пополнить счет другого номера телефона,2,farfield:train:1967 | farfield:train:2634,джой как пополнить счет другого номера телефона
+within_split,farfield,train,афина чем платят,2,farfield:train:1971 | farfield:train:8225,афина чем платят
+within_split,farfield,train,сбер здравствуйте можно закрыть карту через вас,2,farfield:train:1993 | farfield:train:9281,сбер здравствуйте можно закрыть карту через вас
+within_split,farfield,train,афина какая валюта у панамцев,3,farfield:train:2033 | farfield:train:6758 | farfield:train:9071,афина какая валюта у панамцев
+within_split,farfield,train,сбер лайкни трек,2,farfield:train:2041 | farfield:train:2940,сбер лайкни трек
+within_split,farfield,train,афина это для тебя,2,farfield:train:2054 | farfield:train:6953,афина это для тебя
+within_split,farfield,train,салют как перевести карту на другой номер телефона,2,farfield:train:2069 | farfield:train:2728,салют как перевести карту на другой номер телефона
+within_split,farfield,train,джой когда пришел в сбербанк хасис,2,farfield:train:2072 | farfield:train:5356,джой когда пришел в сбербанк хасис
+within_split,farfield,train,салют какие виды географии армении ты знаешь,2,farfield:train:2084 | farfield:train:6715,салют какие виды географии армении ты знаешь
+within_split,farfield,train,салют подскажи мне какой сегодня день недели,2,farfield:train:2098 | farfield:train:9006,салют подскажи мне какой сегодня день недели
+within_split,farfield,train,джой запусти музыку для тренировки,2,farfield:train:2116 | farfield:train:7495,джой запусти музыку для тренировки
+within_split,farfield,train,сбер как поменять номер который привязан к карте,2,farfield:train:2121 | farfield:train:3937,сбер как поменять номер который привязан к карте
+within_split,farfield,train,салют хочешь знать что я думаю,2,farfield:train:2129 | farfield:train:8407,салют хочешь знать что я думаю
+within_split,farfield,train,салют сколько натикало часиков,2,farfield:train:2182 | farfield:train:9058,салют сколько натикало часиков
+within_split,farfield,train,джой ми ми мишки,2,farfield:train:2196 | farfield:train:5755,джой ми ми мишки
+within_split,farfield,train,когда будет теплая и жаркая погода в москве,2,farfield:train:2201 | farfield:train:7720,когда будет теплая и жаркая погода в москве
+within_split,farfield,train,сбер включи пожалуйста терминатор,2,farfield:train:2293 | farfield:train:4072,сбер включи пожалуйста терминатор
+within_split,farfield,train,сбер официальный сайт всемирная универсиада,2,farfield:train:2305 | farfield:train:5470,сбер официальный сайт всемирная универсиада
+within_split,farfield,train,ты знаешь,9,farfield:train:2309 | farfield:train:2564 | farfield:train:2709 | farfield:train:4501 | farfield:train:5038 | farfield:train:5900 | farfield:train:7406 | farfield:train:8651 | farfield:train:9002,ты знаешь
+within_split,farfield,train,сбер поставь музыку жанра рок,2,farfield:train:2359 | farfield:train:8180,сбер поставь музыку жанра рок
+within_split,farfield,train,афина чувствуешь запах,2,farfield:train:2372 | farfield:train:9528,афина чувствуешь запах
+within_split,farfield,train,салют а можно узнать остаток на счете,2,farfield:train:2474 | farfield:train:7867,салют а можно узнать остаток на счете
+within_split,farfield,train,джой какой домен в интернете у республика индонезия,2,farfield:train:2485 | farfield:train:8383,джой какой домен в интернете у республика индонезия
+within_split,farfield,train,джой сегодня будет что нибудь интересное,2,farfield:train:2486 | farfield:train:8816,джой сегодня будет что нибудь интересное
+within_split,farfield,train,джой какой баланс на второй карте,2,farfield:train:2497 | farfield:train:7448,джой какой баланс на второй карте
+within_split,farfield,train,сбер какая валюта у панамцев,2,farfield:train:2517 | farfield:train:8363,сбер какая валюта у панамцев
+within_split,farfield,train,джой как отключить оповещения,2,farfield:train:2552 | farfield:train:2673,джой как отключить оповещения
+within_split,farfield,train,сбер валюта центробанка,2,farfield:train:2553 | farfield:train:8691,сбер валюта центробанка
+within_split,farfield,train,джой кто создает законы в андалусия,2,farfield:train:2594 | farfield:train:3725,джой кто создает законы в андалусия
+within_split,farfield,train,ольга юрьевна любит спорт,2,farfield:train:2610 | farfield:train:4043,ольга юрьевна любит спорт
+within_split,farfield,train,сбер для чего используется румынский алфавит,2,farfield:train:2650 | farfield:train:3760,сбер для чего используется румынский алфавит
+within_split,farfield,train,джой алиса открой мне баланс моих карт,2,farfield:train:2662 | farfield:train:7338,джой алиса открой мне баланс моих карт
+within_split,farfield,train,что любит делать герман оскарович в свободное время,2,farfield:train:2681 | farfield:train:8714,что любит делать герман оскарович в свободное время
+within_split,farfield,train,джой хочу стать баскетболистом,2,farfield:train:2701 | farfield:train:9556,джой хочу стать баскетболистом
+within_split,farfield,train,джой столица королевства вандалов и аланов,2,farfield:train:2739 | farfield:train:7741,джой столица королевства вандалов и аланов
+within_split,farfield,train,какая погода в среду в анжеро судженске,2,farfield:train:2744 | farfield:train:4938,какая погода в среду в анжеро судженске
+within_split,farfield,train,салют какая мечта у завьяловой,2,farfield:train:2780 | farfield:train:7074,салют какая мечта у завьяловой
+within_split,farfield,train,джой покажи тайную жизнь домашних животных часть вторая,2,farfield:train:2781 | farfield:train:5753,джой покажи тайную жизнь домашних животных часть вторая
+within_split,farfield,train,джой подключи сбера пожалуйста,2,farfield:train:2794 | farfield:train:4466,джой подключи сбера пожалуйста
+within_split,farfield,train,как можно получить справку о платеже,2,farfield:train:2814 | farfield:train:8289,как можно получить справку о платеже
+within_split,farfield,train,дора дора помидора,2,farfield:train:2835 | farfield:train:9401,дора дора помидора
+within_split,farfield,train,салют олег владимирович где проживает,2,farfield:train:2875 | farfield:train:4425,салют олег владимирович где проживает
+within_split,farfield,train,салют как расплачиваться,2,farfield:train:2881 | farfield:train:4847,салют как расплачиваться
+within_split,farfield,train,салют какие виды конфуцианства ты знаешь,2,farfield:train:2886 | farfield:train:6802,салют какие виды конфуцианства ты знаешь
+within_split,farfield,train,салют пополни счет николаю,2,farfield:train:2902 | farfield:train:7458,салют пополни счет николаю
+within_split,farfield,train,джой перемотай вперед на пять минут,2,farfield:train:2915 | farfield:train:3764,джой перемотай вперед на пять минут
+within_split,farfield,train,сбер где упоминается трафарет,2,farfield:train:2916 | farfield:train:5049,сбер где упоминается трафарет
+within_split,farfield,train,джой расскажи пожалуйста интересные факты,2,farfield:train:2982 | farfield:train:3381,джой расскажи пожалуйста интересные факты
+within_split,farfield,train,джой какие пожары на останкинской телебашне ты знаешь,2,farfield:train:3024 | farfield:train:9059,джой какие пожары на останкинской телебашне ты знаешь
+within_split,farfield,train,джой почему ель круглый год одним цветом,2,farfield:train:3066 | farfield:train:7818,джой почему ель круглый год одним цветом
+within_split,farfield,train,увеличат ли мне лимит по кредитной карте,3,farfield:train:3132 | farfield:train:6247 | farfield:train:7706,увеличат ли мне лимит по кредитной карте
+within_split,farfield,train,афина какие деньги в монако,3,farfield:train:3167 | farfield:train:6264 | farfield:train:9492,афина какие деньги в монако
+within_split,farfield,train,джой пополни баланс сотового брата,2,farfield:train:3168 | farfield:train:4547,джой пополни баланс сотового брата
+within_split,farfield,train,афина как изменить номер телефона в кабинете,2,farfield:train:3172 | farfield:train:6091,афина как изменить номер телефона в кабинете
+within_split,farfield,train,афина педикюр запись сегодня на одиннадцать ноль ноль,2,farfield:train:3192 | farfield:train:4266,афина педикюр запись сегодня на одиннадцать ноль ноль
+within_split,farfield,train,салют когда можно забрать карту которая перевыпускается,2,farfield:train:3235 | farfield:train:8448,салют когда можно забрать карту которая перевыпускается
+within_split,farfield,train,какие унции ты знаешь,2,farfield:train:3279 | farfield:train:8583,какие унции ты знаешь
+within_split,farfield,train,афина большая просьба включи свет пожалуйста,2,farfield:train:3349 | farfield:train:5176,афина большая просьба включи свет пожалуйста
+within_split,farfield,train,афина широта иудейское царство,2,farfield:train:3358 | farfield:train:4511,афина широта иудейское царство
+within_split,farfield,train,афина фильмы двухтысячного года,2,farfield:train:3362 | farfield:train:5018,афина фильмы двухтысячного года
+within_split,farfield,train,салют запиши на коррекцию в студию маникюра,2,farfield:train:3392 | farfield:train:7531,салют запиши на коррекцию в студию маникюра
+within_split,farfield,train,сколько оборотов за год делает земля,2,farfield:train:3407 | farfield:train:8066,сколько оборотов за год делает земля
+within_split,farfield,train,салют включить каналы вопросы и ответы,2,farfield:train:3409 | farfield:train:6496,салют включить каналы вопросы и ответы
+within_split,farfield,train,в честь кого назвали,2,farfield:train:3442 | farfield:train:9542,в честь кого назвали
+within_split,farfield,train,сбер найти телеканал футбол,2,farfield:train:3461 | farfield:train:6278,сбер найти телеканал футбол
+within_split,farfield,train,джой включи,2,farfield:train:3466 | farfield:train:6093,джой включи
+within_split,farfield,train,сбер помощник перекинь девяносто рублей на номер восемьсот девятьсот,2,farfield:train:3469 | farfield:train:8082,сбер помощник перекинь девяносто рублей на номер восемьсот девятьсот
+within_split,farfield,train,джой оплати пожалуйста мой мобильный номер,2,farfield:train:3489 | farfield:train:6284,джой оплати пожалуйста мой мобильный номер
+within_split,farfield,train,сбер уилл смит,2,farfield:train:3621 | farfield:train:9189,сбер уилл смит
+within_split,farfield,train,джой какую музыку любит светлана кирсанова,2,farfield:train:3650 | farfield:train:3717,джой какую музыку любит светлана кирсанова
+within_split,farfield,train,сбер как расшифровывается пиф,2,farfield:train:3668 | farfield:train:5968,сбер как расшифровывается пиф
+within_split,farfield,train,сбер какими деньгами расплачиваются в сша,2,farfield:train:3685 | farfield:train:5539,сбер какими деньгами расплачиваются в сша
+within_split,farfield,train,афина коломна территориальный банк,2,farfield:train:3718 | farfield:train:5072,афина коломна территориальный банк
+within_split,farfield,train,салют сколько лет джангиру джангирову,2,farfield:train:3726 | farfield:train:9537,салют сколько лет джангиру джангирову
+within_split,farfield,train,джой состоите ли вы в отношениях,2,farfield:train:3766 | farfield:train:5972,джой состоите ли вы в отношениях
+within_split,farfield,train,джой твоя пара проводит с тобой время,2,farfield:train:3792 | farfield:train:7654,джой твоя пара проводит с тобой время
+within_split,farfield,train,джой мне звонят мошенники,2,farfield:train:3803 | farfield:train:4838,джой мне звонят мошенники
+within_split,farfield,train,афина здравствуйте утеряна карта какие мои действия,2,farfield:train:3810 | farfield:train:9125,афина здравствуйте утеряна карта какие мои действия
+within_split,farfield,train,афина дай мне посмотреть деточки,2,farfield:train:3818 | farfield:train:8324,афина дай мне посмотреть деточки
+within_split,farfield,train,афина ну все досвидули разговор окончен,2,farfield:train:3819 | farfield:train:4193,афина ну все досвидули разговор окончен
+within_split,farfield,train,фильм с участием анджелины джоли и брэда питта,2,farfield:train:3835 | farfield:train:4131,фильм с участием анджелины джоли и брэда питта
+within_split,farfield,train,джой какой трек воспроизводится,2,farfield:train:3866 | farfield:train:5832,джой какой трек воспроизводится
+within_split,farfield,train,джой банкомат поблизости,2,farfield:train:3941 | farfield:train:6009,джой банкомат поблизости
+within_split,farfield,train,какая погода на следующей неделе в кемерово,2,farfield:train:3966 | farfield:train:7921,какая погода на следующей неделе в кемерово
+within_split,farfield,train,сбер найди малышарики,2,farfield:train:3994 | farfield:train:6909,сбер найди малышарики
+within_split,farfield,train,джой какие виды павлодарской области ты знаешь,2,farfield:train:4004 | farfield:train:7411,джой какие виды павлодарской области ты знаешь
+within_split,farfield,train,джой определение банковской карты,2,farfield:train:4078 | farfield:train:7330,джой определение банковской карты
+within_split,farfield,train,нужно подравнять челку,2,farfield:train:4080 | farfield:train:5791,нужно подравнять челку
+within_split,farfield,train,сбер что является валютой в египте,2,farfield:train:4128 | farfield:train:8432,сбер что является валютой в египте
+within_split,farfield,train,афина какой размер может иметь теплообменник,2,farfield:train:4166 | farfield:train:7580,афина какой размер может иметь теплообменник
+within_split,farfield,train,афина я хочу быть котиком,2,farfield:train:4209 | farfield:train:9158,афина я хочу быть котиком
+within_split,farfield,train,афина включите канал телевидения еда,2,farfield:train:4247 | farfield:train:5497,афина включите канал телевидения еда
+within_split,farfield,train,джой сбер подключи пожалуйста еву,2,farfield:train:4293 | farfield:train:7627,джой сбер подключи пожалуйста еву
+within_split,farfield,train,комиссия за перевод в другой банк,2,farfield:train:4295 | farfield:train:8405,комиссия за перевод в другой банк
+within_split,farfield,train,салют как оформить заявку на кредит,2,farfield:train:4355 | farfield:train:5671,салют как оформить заявку на кредит
+within_split,farfield,train,афина выключи будильник после трех сигналов,2,farfield:train:4368 | farfield:train:8381,афина выключи будильник после трех сигналов
+within_split,farfield,train,афина я знаю что у тебя есть будильник покажи мне его возможности на экране,2,farfield:train:4410 | farfield:train:5211,афина я знаю что у тебя есть будильник покажи мне его возможности на экране
+within_split,farfield,train,сбер как перевести бонусы спасибо на рубли,2,farfield:train:4450 | farfield:train:5410,сбер как перевести бонусы спасибо на рубли
+within_split,farfield,train,сбер чем платят у нигерцев,2,farfield:train:4461 | farfield:train:7035,сбер чем платят у нигерцев
+within_split,farfield,train,салют найди спирит,2,farfield:train:4549 | farfield:train:6131,салют найди спирит
+within_split,farfield,train,афина как называется когда продукты становятся дешевле,2,farfield:train:4586 | farfield:train:4651,афина как называется когда продукты становятся дешевле
+within_split,farfield,train,где нибудь отделение банка недалеко есть,2,farfield:train:4613 | farfield:train:7919,где нибудь отделение банка недалеко есть
+within_split,farfield,train,джой как называется валюта в абхазии,2,farfield:train:4681 | farfield:train:7718,джой как называется валюта в абхазии
+within_split,farfield,train,салют сбербанк рядом со мной,2,farfield:train:4693 | farfield:train:9198,салют сбербанк рядом со мной
+within_split,farfield,train,средняя продолжительность жизни в нигер,2,farfield:train:4709 | farfield:train:8305,средняя продолжительность жизни в нигер
+within_split,farfield,train,джой как сохранить свои деньги,2,farfield:train:4718 | farfield:train:8020,джой как сохранить свои деньги
+within_split,farfield,train,упрощенное название хорватии,2,farfield:train:4734 | farfield:train:8426,упрощенное название хорватии
+within_split,farfield,train,джой когда станислав кузнецов пришел в сбербанк,2,farfield:train:4745 | farfield:train:6238,джой когда станислав кузнецов пришел в сбербанк
+within_split,farfield,train,джой повторите пожалуйста,2,farfield:train:4856 | farfield:train:7323,джой повторите пожалуйста
+within_split,farfield,train,кто возглавляет рк,2,farfield:train:4884 | farfield:train:6844,кто возглавляет рк
+within_split,farfield,train,салют никогда больше не включай эту песню,2,farfield:train:4896 | farfield:train:5154,салют никогда больше не включай эту песню
+within_split,farfield,train,салют что использует экономика азербайджана,2,farfield:train:4919 | farfield:train:6777,салют что использует экономика азербайджана
+within_split,farfield,train,афина в каком году была издана философия зоологии,2,farfield:train:4953 | farfield:train:8414,афина в каком году была издана философия зоологии
+within_split,farfield,train,салют сколько у меня денег на карте двадцать один двадцать два,2,farfield:train:4962 | farfield:train:7319,салют сколько у меня денег на карте двадцать один двадцать два
+within_split,farfield,train,афина здравствуйте что за арест на карте,2,farfield:train:4995 | farfield:train:8676,афина здравствуйте что за арест на карте
+within_split,farfield,train,сбер прими заказ на бронь столика в ресторане,2,farfield:train:5014 | farfield:train:9341,сбер прими заказ на бронь столика в ресторане
+within_split,farfield,train,джой включи живи легко,2,farfield:train:5031 | farfield:train:9286,джой включи живи легко
+within_split,farfield,train,джой что такое ставка по кредиту,2,farfield:train:5060 | farfield:train:7132,джой что такое ставка по кредиту
+within_split,farfield,train,салют здравствуйте как можно узнать бонусы от сбербанка,2,farfield:train:5074 | farfield:train:6623,салют здравствуйте как можно узнать бонусы от сбербанка
+within_split,farfield,train,взрывная блондинка две тысячи семнадцатый год,2,farfield:train:5115 | farfield:train:9438,взрывная блондинка две тысячи семнадцатый год
+within_split,farfield,train,афина перемотай на минуту вперед,2,farfield:train:5210 | farfield:train:9467,афина перемотай на минуту вперед
+within_split,farfield,train,джой найди аналог фильма начало,2,farfield:train:5418 | farfield:train:8818,джой найди аналог фильма начало
+within_split,farfield,train,территориальный банк,2,farfield:train:5426 | farfield:train:7381,территориальный банк
+within_split,farfield,train,сбер скажи ка мне ассистент в пекине какая валюта,2,farfield:train:5456 | farfield:train:7579,сбер скажи ка мне ассистент в пекине какая валюта
+within_split,farfield,train,афина включить музыку в жанре эстрада,2,farfield:train:5504 | farfield:train:7274,афина включить музыку в жанре эстрада
+within_split,farfield,train,салют какая погода на следующей неделе в кемерово,2,farfield:train:5566 | farfield:train:6850,салют какая погода на следующей неделе в кемерово
+within_split,farfield,train,джой где ближайший ко мне банкомат,2,farfield:train:5567 | farfield:train:7859,джой где ближайший ко мне банкомат
+within_split,farfield,train,салют какая валюта в доминикане,2,farfield:train:5596 | farfield:train:8271,салют какая валюта в доминикане
+within_split,farfield,train,сбер какие пост номер один ты знаешь,2,farfield:train:5605 | farfield:train:5646,сбер какие пост номер один ты знаешь
+within_split,farfield,train,джой какое сегодня число месяца,2,farfield:train:5631 | farfield:train:6898,джой какое сегодня число месяца
+within_split,farfield,train,афина какие деньги в северной ирландии,2,farfield:train:5834 | farfield:train:6720,афина какие деньги в северной ирландии
+within_split,farfield,train,какие поколения мобильной телефонии ты знаешь,2,farfield:train:5867 | farfield:train:8722,какие поколения мобильной телефонии ты знаешь
+within_split,farfield,train,салют как называется тонкая часть монеты,2,farfield:train:5907 | farfield:train:6456,салют как называется тонкая часть монеты
+within_split,farfield,train,сбер поставь таймер на срок двадцать,2,farfield:train:5960 | farfield:train:7312,сбер поставь таймер на срок двадцать
+within_split,farfield,train,джой какие интересные факты тебе знакомы,2,farfield:train:6014 | farfield:train:6360,джой какие интересные факты тебе знакомы
+within_split,farfield,train,сбер по какому адресу находится ближайший банкомат,2,farfield:train:6077 | farfield:train:8796,сбер по какому адресу находится ближайший банкомат
+within_split,farfield,train,афина на что еще нацелен данный способ,2,farfield:train:6086 | farfield:train:7959,афина на что еще нацелен данный способ
+within_split,farfield,train,афина сири где мои деньги,2,farfield:train:6139 | farfield:train:9561,афина сири где мои деньги
+within_split,farfield,train,джой страна бруклин есть,2,farfield:train:6174 | farfield:train:6753,джой страна бруклин есть
+within_split,farfield,train,джой откуда происходит румынский язык,2,farfield:train:6217 | farfield:train:8513,джой откуда происходит румынский язык
+within_split,farfield,train,джой пожалуйста поставь будильник на завтра на четыре часа,2,farfield:train:6240 | farfield:train:9498,джой пожалуйста поставь будильник на завтра на четыре часа
+within_split,farfield,train,салют разблокируйте мне кредитную карту,2,farfield:train:6250 | farfield:train:6402,салют разблокируйте мне кредитную карту
+within_split,farfield,train,сбер с какого ты года,2,farfield:train:6306 | farfield:train:7634,сбер с какого ты года
+within_split,farfield,train,зачем нужен индекс доу джонса,2,farfield:train:6457 | farfield:train:9307,зачем нужен индекс доу джонса
+within_split,farfield,train,афина алиса в австралии сейчас зима или лето,2,farfield:train:6471 | farfield:train:6780,афина алиса в австралии сейчас зима или лето
+within_split,farfield,train,щенячий патруль самая первая серия,2,farfield:train:6472 | farfield:train:8629,щенячий патруль самая первая серия
+within_split,farfield,train,салют подскажите номер телефона банка,2,farfield:train:6476 | farfield:train:7888,салют подскажите номер телефона банка
+within_split,farfield,train,сбер помоги разбудить в восемь часов утра,2,farfield:train:6522 | farfield:train:7357,сбер помоги разбудить в восемь часов утра
+within_split,farfield,train,джой сколько будет если от пятнадцати тысяч отнять двенадцать процентов,2,farfield:train:6524 | farfield:train:7280,джой сколько будет если от пятнадцати тысяч отнять двенадцать процентов
+within_split,farfield,train,афина расскажи стишок с интонацией,2,farfield:train:6568 | farfield:train:6864,афина расскажи стишок с интонацией
+within_split,farfield,train,сбер добрый вечер где можно посмотреть бонусы спасибо,2,farfield:train:6601 | farfield:train:8699,сбер добрый вечер где можно посмотреть бонусы спасибо
+within_split,farfield,train,почему у меня не копятся баллы спасибо,2,farfield:train:6609 | farfield:train:8858,почему у меня не копятся баллы спасибо
+within_split,farfield,train,джой любимая я так давно хотел признаться в этом,2,farfield:train:6673 | farfield:train:6959,джой любимая я так давно хотел признаться в этом
+within_split,farfield,train,афина будьте добры точное время,3,farfield:train:6714 | farfield:train:8663 | farfield:train:8788,афина будьте добры точное время
+within_split,farfield,train,сбер какая страна сняла фильм терминатор,2,farfield:train:6795 | farfield:train:8906,сбер какая страна сняла фильм терминатор
+within_split,farfield,train,сбер оформи мне кредитную карту пожалуйста,2,farfield:train:6807 | farfield:train:7358,сбер оформи мне кредитную карту пожалуйста
+within_split,farfield,train,афина включи музыку жанра электроника,2,farfield:train:6820 | farfield:train:7003,афина включи музыку жанра электроника
+within_split,farfield,train,афина источники духовые музыкальные инструменты,2,farfield:train:6829 | farfield:train:7516,афина источники духовые музыкальные инструменты
+within_split,farfield,train,в каком веке был построен мост святого мартина,2,farfield:train:6915 | farfield:train:9190,в каком веке был построен мост святого мартина
+within_split,farfield,train,сбер какие фильмы снял и сыграл в них стив бушеми,2,farfield:train:6923 | farfield:train:8662,сбер какие фильмы снял и сыграл в них стив бушеми
+within_split,farfield,train,джой убрать мобильный банк,2,farfield:train:6937 | farfield:train:8571,джой убрать мобильный банк
+within_split,farfield,train,джой давай продолжим слушать музыку,2,farfield:train:6978 | farfield:train:8357,джой давай продолжим слушать музыку
+within_split,farfield,train,джой что она там делает,2,farfield:train:7210 | farfield:train:7907,джой что она там делает
+within_split,farfield,train,какая погода будет завтра в сочи,2,farfield:train:7511 | farfield:train:7534,какая погода будет завтра в сочи
+within_split,farfield,train,джой есть ли дети у александра александровича,3,farfield:train:7518 | farfield:train:8924 | farfield:train:9075,джой есть ли дети у александра александровича
+within_split,farfield,train,салют будильник на пятнадцать пятнадцать в среду,2,farfield:train:7598 | farfield:train:8277,салют будильник на пятнадцать пятнадцать в среду
+within_split,farfield,train,непоседа зу,2,farfield:train:7607 | farfield:train:8075,непоседа зу
+within_split,farfield,train,джой сколько зарабатывал толстой,2,farfield:train:7916 | farfield:train:8866,джой сколько зарабатывал толстой
+within_split,farfield,train,салют какое образование у сергея мальцева,2,farfield:train:8172 | farfield:train:9440,салют какое образование у сергея мальцева
+within_split,farfield,train,каналы пятница,2,farfield:train:8616 | farfield:train:8905,каналы пятница
+within_split,farfield,train,салют включи свет везде,2,farfield:train:9074 | farfield:train:9118,салют включи свет везде
+within_split,farfield,train,джой чат бот не работает мне кто нибудь сможет помочь,2,farfield:train:9250 | farfield:train:9297,джой чат бот не работает мне кто нибудь сможет помочь
+within_split,farfield,validation,джой добрый день я хотел бы взять кредит можете мне с этим помочь,2,farfield:validation:128 | farfield:validation:891,джой добрый день я хотел бы взять кредит можете мне с этим помочь
+within_split,farfield,validation,салют какая валюта в бенине,2,farfield:validation:228 | farfield:validation:544,салют какая валюта в бенине
+within_split,farfield,validation,ты сейчас занят,2,farfield:validation:244 | farfield:validation:591,ты сейчас занят
+within_split,farfield,validation,афина что такое гражданская война в испании,2,farfield:validation:523 | farfield:validation:764,афина что такое гражданская война в испании
+within_split,farfield,validation,сбер включи фиксиков,2,farfield:validation:856 | farfield:validation:925,сбер включи фиксиков
+cross_split,crowd,test | train,повтори,6,crowd:train:15 | crowd:train:1186 | crowd:train:5047 | crowd:test:3255 | crowd:test:4237 | crowd:test:6607,повтори
+cross_split,crowd,test | train,москва доверие на смотрешке,2,crowd:train:26 | crowd:test:6775,москва доверие на смотрешке
+cross_split,crowd,test | train,включи группу у два,7,crowd:train:27 | crowd:train:1079 | crowd:train:2163 | crowd:train:3886 | crowd:train:5604 | crowd:test:2817 | crowd:test:5674,включи группу у два
+cross_split,crowd,test | train,четыре ка,3,crowd:train:32 | crowd:test:6617 | crowd:test:7632,четыре ка
+cross_split,crowd,test | train,гильермо дель торо,2,crowd:train:83 | crowd:test:7907,гильермо дель торо
+cross_split,crowd,test | train,три кота,2,crowd:train:91 | crowd:test:5721,три кота
+cross_split,crowd,test | train,сериалы,2,crowd:train:111 | crowd:test:1936,сериалы
+cross_split,crowd,test | train | validation,бра,9,crowd:train:159 | crowd:train:2167 | crowd:train:6092 | crowd:train:6635 | crowd:train:6999 | crowd:validation:347 | crowd:test:1390 | crowd:test:5241 | crowd:test:9792,бра
+cross_split,crowd,test | train,найди первая серия майя рождение легенды,2,crowd:train:164 | crowd:test:3777,найди первая серия майя рождение легенды
+cross_split,crowd,test | train,включи мне на смотрешке канал здоровое тв,2,crowd:train:190 | crowd:test:4652,включи мне на смотрешке канал здоровое тв
+cross_split,crowd,test | train,покажи текст песни,4,crowd:train:197 | crowd:train:4774 | crowd:test:2567 | crowd:test:7661,покажи текст песни
+cross_split,crowd,test | train,предыдущий трек,5,crowd:train:198 | crowd:train:7981 | crowd:test:4504 | crowd:test:5777 | crowd:test:8191,предыдущий трек
+cross_split,crowd,test | train,лен тв,5,crowd:train:216 | crowd:train:4446 | crowd:train:5140 | crowd:test:323 | crowd:test:7376,лен тв
+cross_split,crowd,test | train | validation,подключи,14,crowd:train:219 | crowd:train:856 | crowd:train:1266 | crowd:train:3127 | crowd:train:3537 | crowd:validation:133 | crowd:test:2233 | crowd:test:2424 | crowd:test:3218 | crowd:test:3261,подключи
+cross_split,crowd,test | train,найти лучшие фильмы жанра боевик,2,crowd:train:233 | crowd:test:6948,найти лучшие фильмы жанра боевик
+cross_split,crowd,test | train,включи канал стс,3,crowd:train:243 | crowd:test:6142 | crowd:test:7739,включи канал стс
+cross_split,crowd,test | train,закачай триллер,2,crowd:train:270 | crowd:test:1055,закачай триллер
+cross_split,crowd,train | validation,брюс уиллис,2,crowd:train:297 | crowd:validation:300,брюс уиллис
+cross_split,crowd,test | train,афта двадцать четыре на смотрешке,3,crowd:train:308 | crowd:train:466 | crowd:test:4017,афта двадцать четыре на смотрешке
+cross_split,crowd,test | train,заводоуковску,2,crowd:train:390 | crowd:test:5664,заводоуковску
+cross_split,crowd,test | train,запусти на смотрешке передачу рбк тв,3,crowd:train:409 | crowd:test:7261 | crowd:test:9363,запусти на смотрешке передачу рбк тв
+cross_split,crowd,test | train,подключи на смотрешке телеканал кино тв,2,crowd:train:433 | crowd:test:6083,подключи на смотрешке телеканал кино тв
+cross_split,crowd,test | train,юту,3,crowd:train:458 | crowd:test:6280 | crowd:test:7183,юту
+cross_split,crowd,test | train,мир на смотрешке,4,crowd:train:495 | crowd:train:3363 | crowd:train:4542 | crowd:test:4861,мир на смотрешке
+cross_split,crowd,test | train,покажи мне на смотрешке канал рбк тв,2,crowd:train:627 | crowd:test:4819,покажи мне на смотрешке канал рбк тв
+cross_split,crowd,test | train | validation,включи бра,10,crowd:train:650 | crowd:train:2111 | crowd:train:3281 | crowd:train:3793 | crowd:validation:386 | crowd:test:516 | crowd:test:3254 | crowd:test:5709 | crowd:test:6412 | crowd:test:9657,включи бра
+cross_split,crowd,train | validation,эвертон арсенал,2,crowd:train:662 | crowd:validation:779,эвертон арсенал
+cross_split,crowd,test | train,лайк,2,crowd:train:674 | crowd:test:726,лайк
+cross_split,crowd,test | train | validation,отключи,8,crowd:train:693 | crowd:train:5285 | crowd:train:6035 | crowd:validation:385 | crowd:test:197 | crowd:test:2560 | crowd:test:5725 | crowd:test:6300,отключи
+cross_split,crowd,test | train,пополни телефон,2,crowd:train:731 | crowd:test:4883,пополни телефон
+cross_split,crowd,test | train,да не,10,crowd:train:754 | crowd:train:2132 | crowd:train:4394 | crowd:train:7406 | crowd:train:7690 | crowd:train:7812 | crowd:test:965 | crowd:test:3426 | crowd:test:4469 | crowd:test:9786,да не
+cross_split,crowd,test | train,а тебе,9,crowd:train:757 | crowd:train:953 | crowd:train:4682 | crowd:train:5255 | crowd:test:3558 | crowd:test:4395 | crowd:test:5077 | crowd:test:7797 | crowd:test:8584,а тебе
+cross_split,crowd,test | train,найти лучшие фильмы жанра мелодрама,2,crowd:train:758 | crowd:test:6929,найти лучшие фильмы жанра мелодрама
+cross_split,crowd,test | train | validation,инн,10,crowd:train:825 | crowd:train:3566 | crowd:train:4953 | crowd:validation:628 | crowd:test:3913 | crowd:test:4603 | crowd:test:5897 | crowd:test:6705 | crowd:test:7047 | crowd:test:9591,инн
+cross_split,crowd,test | train,найти лучшие фильмы жанра путешествия,2,crowd:train:827 | crowd:test:4186,найти лучшие фильмы жанра путешествия
+cross_split,crowd,test | train,нью эйдж,2,crowd:train:831 | crowd:test:5861,нью эйдж
+cross_split,crowd,test | train,как тебя зовут,2,crowd:train:838 | crowd:test:8570,как тебя зовут
+cross_split,crowd,test | train,ультра эйч ди,3,crowd:train:848 | crowd:train:7289 | crowd:test:3186,ультра эйч ди
+cross_split,crowd,test | train,фэшен ван на смотрешке,3,crowd:train:862 | crowd:test:7133 | crowd:test:9032,фэшен ван на смотрешке
+cross_split,crowd,test | train,фильм,10,crowd:train:871 | crowd:train:2905 | crowd:train:4587 | crowd:test:584 | crowd:test:5976 | crowd:test:7097 | crowd:test:7191 | crowd:test:8675 | crowd:test:8894 | crowd:test:9142,фильм
+cross_split,crowd,test | train,шоу,5,crowd:train:900 | crowd:train:1927 | crowd:train:2202 | crowd:train:5076 | crowd:test:9631,шоу
+cross_split,crowd,test | train,живи на смотрешке,2,crowd:train:904 | crowd:test:8269,живи на смотрешке
+cross_split,crowd,test | train,караоке,4,crowd:train:917 | crowd:train:1195 | crowd:train:4965 | crowd:test:2177,караоке
+cross_split,crowd,test | train,манчестер сити против сити,2,crowd:train:932 | crowd:test:676,манчестер сити против сити
+cross_split,crowd,test | train | validation,окей,9,crowd:train:941 | crowd:train:1590 | crowd:train:2745 | crowd:train:5591 | crowd:validation:775 | crowd:test:3284 | crowd:test:5809 | crowd:test:7534 | crowd:test:8265,окей
+cross_split,crowd,test | train,назад,3,crowd:train:978 | crowd:train:5147 | crowd:test:2221,назад
+cross_split,crowd,test | train,покажи на смотрешке телеканал лдпр тв,3,crowd:train:987 | crowd:test:2777 | crowd:test:5840,покажи на смотрешке телеканал лдпр тв
+cross_split,crowd,test | train,сколько футов в метре,7,crowd:train:989 | crowd:train:1558 | crowd:train:6169 | crowd:test:3827 | crowd:test:3869 | crowd:test:4954 | crowd:test:9238,сколько футов в метре
+cross_split,crowd,test | train,агат,12,crowd:train:997 | crowd:train:4999 | crowd:train:6463 | crowd:train:6989 | crowd:train:7712 | crowd:test:3562 | crowd:test:3849 | crowd:test:5384 | crowd:test:5916 | crowd:test:5948,агат
+cross_split,crowd,test | train,ок ок,11,crowd:train:1005 | crowd:train:2062 | crowd:train:2180 | crowd:test:1133 | crowd:test:3128 | crowd:test:4549 | crowd:test:5409 | crowd:test:5485 | crowd:test:6870 | crowd:test:8726,ок ок
+cross_split,crowd,test | train,документальный,2,crowd:train:1014 | crowd:test:7682,документальный
+cross_split,crowd,test | train,предыдущая,4,crowd:train:1054 | crowd:train:3903 | crowd:test:808 | crowd:test:7946,предыдущая
+cross_split,crowd,test | train,найти фильм титаник,2,crowd:train:1087 | crowd:test:4273,найти фильм титаник
+cross_split,crowd,test | train,супер эйч ди на смотрешке,2,crowd:train:1148 | crowd:test:6015,супер эйч ди на смотрешке
+cross_split,crowd,test | train,выключи бра,4,crowd:train:1169 | crowd:test:3446 | crowd:test:5542 | crowd:test:5616,выключи бра
+cross_split,crowd,test | train,найди на смотрешке телеканал рбк тв,2,crowd:train:1206 | crowd:test:3130,найди на смотрешке телеканал рбк тв
+cross_split,crowd,test | train,окко кино,3,crowd:train:1260 | crowd:train:3970 | crowd:test:4378,окко кино
+cross_split,crowd,test | train,поищи на смотрешке телеканал наше тв,2,crowd:train:1267 | crowd:test:4725,поищи на смотрешке телеканал наше тв
+cross_split,crowd,test | train,включи на смотрешке телеканал рбк тв,2,crowd:train:1284 | crowd:test:7489,включи на смотрешке телеканал рбк тв
+cross_split,crowd,test | train,мьюзик бокс на смотрешке,2,crowd:train:1330 | crowd:test:6971,мьюзик бокс на смотрешке
+cross_split,crowd,test | train,следующая,7,crowd:train:1345 | crowd:train:5661 | crowd:train:6385 | crowd:train:6585 | crowd:test:3292 | crowd:test:7021 | crowd:test:7290,следующая
+cross_split,crowd,test | train,выключи,21,crowd:train:1445 | crowd:train:2673 | crowd:train:2818 | crowd:train:3605 | crowd:train:3942 | crowd:train:4880 | crowd:train:6025 | crowd:train:6162 | crowd:train:7786 | crowd:test:956,выключи
+cross_split,crowd,test | train,громче,4,crowd:train:1479 | crowd:test:528 | crowd:test:5905 | crowd:test:6143,громче
+cross_split,crowd,test | train,кинематографический фильм на окко,3,crowd:train:1520 | crowd:test:5581 | crowd:test:6294,кинематографический фильм на окко
+cross_split,crowd,test | train,на окко кино,3,crowd:train:1530 | crowd:train:3652 | crowd:test:427,на окко кино
+cross_split,crowd,test | train,фильм окко,3,crowd:train:1582 | crowd:train:3755 | crowd:test:5022,фильм окко
+cross_split,crowd,test | train,киношка,2,crowd:train:1585 | crowd:test:6825,киношка
+cross_split,crowd,test | train,вместе рф на смотрешке,2,crowd:train:1658 | crowd:test:1061,вместе рф на смотрешке
+cross_split,crowd,test | train,найти фильм в жанре драма,2,crowd:train:1662 | crowd:test:7409,найти фильм в жанре драма
+cross_split,crowd,test | train,покажи на смотрешке канал фэшен тв,2,crowd:train:1693 | crowd:test:9114,покажи на смотрешке канал фэшен тв
+cross_split,crowd,test | train,запусти на смотрешке канал малыш тв,2,crowd:train:1725 | crowd:test:368,запусти на смотрешке канал малыш тв
+cross_split,crowd,test | train,русский роман на смотрешке,2,crowd:train:1768 | crowd:test:233,русский роман на смотрешке
+cross_split,crowd,test | train,включи на смотрешке лдпр тв,3,crowd:train:1778 | crowd:train:2299 | crowd:test:9060,включи на смотрешке лдпр тв
+cross_split,crowd,test | train | validation,икра,7,crowd:train:1788 | crowd:train:5891 | crowd:validation:134 | crowd:test:1165 | crowd:test:2260 | crowd:test:7572 | crowd:test:8789,икра
+cross_split,crowd,test | train,первый образовательный на смотрешке,2,crowd:train:1804 | crowd:test:6599,первый образовательный на смотрешке
+cross_split,crowd,test | train,поставь на смотрешке канал бридж тв,2,crowd:train:1828 | crowd:test:4178,поставь на смотрешке канал бридж тв
+cross_split,crowd,test | train,рубль на смотрешке,2,crowd:train:1833 | crowd:test:8790,рубль на смотрешке
+cross_split,crowd,train | validation,эйч ди на окко,2,crowd:train:1847 | crowd:validation:396,эйч ди на окко
+cross_split,crowd,test | train,криминал,2,crowd:train:1853 | crowd:test:2013,криминал
+cross_split,crowd,test | train | validation,остановить,4,crowd:train:1869 | crowd:train:4562 | crowd:validation:543 | crowd:test:3962,остановить
+cross_split,crowd,test | train,открытый мир на смотрешке,4,crowd:train:2055 | crowd:train:2091 | crowd:test:6597 | crowd:test:7746,открытый мир на смотрешке
+cross_split,crowd,test | train,про рок,3,crowd:train:2112 | crowd:test:1048 | crowd:test:6384,про рок
+cross_split,crowd,test | train,карусель на смотрешке,5,crowd:train:2123 | crowd:train:2459 | crowd:train:5670 | crowd:test:6103 | crowd:test:9220,карусель на смотрешке
+cross_split,crowd,test | train,шлиссельбург,2,crowd:train:2179 | crowd:test:3767,шлиссельбург
+cross_split,crowd,test | train | validation,стоп,5,crowd:train:2182 | crowd:train:7224 | crowd:train:7876 | crowd:validation:458 | crowd:test:2566,стоп
+cross_split,crowd,test | train,тнт на смотрешке,4,crowd:train:2193 | crowd:train:2387 | crowd:train:6051 | crowd:test:7076,тнт на смотрешке
+cross_split,crowd,test | train,можешь включить эпизод двадцать шесть романовых,2,crowd:train:2196 | crowd:test:2997,можешь включить эпизод двадцать шесть романовых
+cross_split,crowd,test | train,короткометражный,5,crowd:train:2243 | crowd:train:3487 | crowd:test:3990 | crowd:test:6187 | crowd:test:9338,короткометражный
+cross_split,crowd,test | train | validation,продолжить,8,crowd:train:2245 | crowd:train:5756 | crowd:validation:791 | crowd:test:4387 | crowd:test:4782 | crowd:test:6633 | crowd:test:8333 | crowd:test:9748,продолжить
+cross_split,crowd,test | train,встреча ньюкасла против манчестер сити,2,crowd:train:2260 | crowd:test:6487,встреча ньюкасла против манчестер сити
+cross_split,crowd,test | train,загородная жизнь на смотрешке,2,crowd:train:2262 | crowd:test:2860,загородная жизнь на смотрешке
+cross_split,crowd,test | train | validation,из панка,11,crowd:train:2272 | crowd:train:4697 | crowd:train:4754 | crowd:train:7529 | crowd:validation:256 | crowd:test:1519 | crowd:test:1896 | crowd:test:4661 | crowd:test:5955 | crowd:test:8523,из панка
+cross_split,crowd,train | validation,трансляция матча арсенал против вест хэм,2,crowd:train:2290 | crowd:validation:520,трансляция матча арсенал против вест хэм
+cross_split,crowd,test | train,камеди клаб,2,crowd:train:2346 | crowd:test:1029,камеди клаб
+cross_split,crowd,test | train,новомосковске,2,crowd:train:2379 | crowd:test:1512,новомосковске
+cross_split,crowd,test | train,хочу посмотреть на смотрешке канал синергия тв,2,crowd:train:2389 | crowd:test:2590,хочу посмотреть на смотрешке канал синергия тв
+cross_split,crowd,test | train,индийское кино на смотрешке,3,crowd:train:2401 | crowd:train:5182 | crowd:test:2288,индийское кино на смотрешке
+cross_split,crowd,test | train,конный мир на смотрешке,3,crowd:train:2487 | crowd:train:4740 | crowd:test:3439,конный мир на смотрешке
+cross_split,crowd,test | train,включи мне на смотрешке телеканал малыш тв,2,crowd:train:2506 | crowd:test:1049,включи мне на смотрешке телеканал малыш тв
+cross_split,crowd,test | train,бокс тв плюс на смотрешке,3,crowd:train:2515 | crowd:train:5956 | crowd:test:3023,бокс тв плюс на смотрешке
+cross_split,crowd,test | train,дудь,2,crowd:train:2524 | crowd:test:3252,дудь
+cross_split,crowd,test | train,четыре кей,4,crowd:train:2536 | crowd:train:2816 | crowd:train:3123 | crowd:test:1626,четыре кей
+cross_split,crowd,test | train,твм на смотрешке,5,crowd:train:2551 | crowd:train:3095 | crowd:test:1457 | crowd:test:3712 | crowd:test:9227,твм на смотрешке
+cross_split,crowd,test | train,калуге,2,crowd:train:2587 | crowd:test:3319,калуге
+cross_split,crowd,test | train | validation,розеткед,8,crowd:train:2602 | crowd:train:2648 | crowd:train:7061 | crowd:train:7912 | crowd:validation:119 | crowd:test:2075 | crowd:test:2666 | crowd:test:6059,розеткед
+cross_split,crowd,test | train,включи мне майдан на смотрешке,2,crowd:train:2617 | crowd:test:4427,включи мне майдан на смотрешке
+cross_split,crowd,test | train,пополнить телефон коллеги,3,crowd:train:2636 | crowd:test:2785 | crowd:test:4792,пополнить телефон коллеги
+cross_split,crowd,test | train,дальше,4,crowd:train:2662 | crowd:train:5487 | crowd:test:2584 | crowd:test:4124,дальше
+cross_split,crowd,test | train,у два,4,crowd:train:2686 | crowd:test:5119 | crowd:test:7199 | crowd:test:7405,у два
+cross_split,crowd,test | train,брайтон против эвертона,2,crowd:train:2694 | crowd:test:3541,брайтон против эвертона
+cross_split,crowd,test | train,аш ди окко,3,crowd:train:2699 | crowd:train:7020 | crowd:test:8658,аш ди окко
+cross_split,crowd,train | validation,зубцов,2,crowd:train:2702 | crowd:validation:240,зубцов
+cross_split,crowd,test | train,восьмой на смотрешке,3,crowd:train:2712 | crowd:train:6108 | crowd:test:5254,восьмой на смотрешке
+cross_split,crowd,test | train,выведи мне муз тв на смотрешке,2,crowd:train:2773 | crowd:test:5488,выведи мне муз тв на смотрешке
+cross_split,crowd,test | train,покажи на смотрешке передачу кухня тв,2,crowd:train:2819 | crowd:test:1144,покажи на смотрешке передачу кухня тв
+cross_split,crowd,test | train,аватар,2,crowd:train:2854 | crowd:test:1904,аватар
+cross_split,crowd,test | train,эйч ди,2,crowd:train:2862 | crowd:test:2713,эйч ди
+cross_split,crowd,test | train,включи на смотрешке передачу рбк тв,2,crowd:train:2872 | crowd:test:5403,включи на смотрешке передачу рбк тв
+cross_split,crowd,test | train,окадзаки,2,crowd:train:3002 | crowd:test:204,окадзаки
+cross_split,crowd,test | train,играть сначала,2,crowd:train:3014 | crowd:test:8844,играть сначала
+cross_split,crowd,test | train,покажи мне на смотрешке телеканал кино тв,2,crowd:train:3176 | crowd:test:3749,покажи мне на смотрешке телеканал кино тв
+cross_split,crowd,test | train,показывай приличную киноху жанра драма,2,crowd:train:3190 | crowd:test:8139,показывай приличную киноху жанра драма
+cross_split,crowd,train | validation,азия эмейзин на смотрешке,2,crowd:train:3198 | crowd:validation:392,азия эмейзин на смотрешке
+cross_split,crowd,test | train,доктор на смотрешке,2,crowd:train:3212 | crowd:test:8537,доктор на смотрешке
+cross_split,crowd,train | validation,покажи обзор видео,2,crowd:train:3221 | crowd:validation:517,покажи обзор видео
+cross_split,crowd,test | train,кино,8,crowd:train:3254 | crowd:train:6512 | crowd:train:7717 | crowd:test:2374 | crowd:test:3087 | crowd:test:6706 | crowd:test:6993 | crowd:test:8325,кино
+cross_split,crowd,test | train,пополнить баланс телефона,2,crowd:train:3297 | crowd:test:5523,пополнить баланс телефона
+cross_split,crowd,test | train,кодинск,2,crowd:train:3331 | crowd:test:9236,кодинск
+cross_split,crowd,test | train,случайный трек,6,crowd:train:3360 | crowd:train:3387 | crowd:train:3881 | crowd:train:7730 | crowd:test:8382 | crowd:test:9538,случайный трек
+cross_split,crowd,test | train,морской на смотрешке,2,crowd:train:3378 | crowd:test:6237,морской на смотрешке
+cross_split,crowd,test | train,популярные фильмы в жанре шоу,3,crowd:train:3397 | crowd:test:7341 | crowd:test:8922,популярные фильмы в жанре шоу
+cross_split,crowd,test | train,на окко видео,3,crowd:train:3423 | crowd:train:5095 | crowd:test:5652,на окко видео
+cross_split,crowd,test | train,урус мартан,2,crowd:train:3471 | crowd:test:5979,урус мартан
+cross_split,crowd,test | train,матч страна на смотрешке,3,crowd:train:3483 | crowd:train:7182 | crowd:test:655,матч страна на смотрешке
+cross_split,crowd,train | validation,фильм в жанре биография,2,crowd:train:3491 | crowd:validation:645,фильм в жанре биография
+cross_split,crowd,test | train | validation,посоветуй мне на смотрешке муз тв,3,crowd:train:3530 | crowd:validation:71 | crowd:test:5625,посоветуй мне на смотрешке муз тв
+cross_split,crowd,test | train | validation,сарафан на смотрешке,3,crowd:train:3541 | crowd:validation:20 | crowd:test:5582,сарафан на смотрешке
+cross_split,crowd,test | train,последний фильм квентина тарантино,2,crowd:train:3593 | crowd:test:2780,последний фильм квентина тарантино
+cross_split,crowd,test | train,можешь показать комедию,2,crowd:train:3606 | crowd:test:3375,можешь показать комедию
+cross_split,crowd,test | train,часть четыре сезон один германия восемьдесят шесть,2,crowd:train:3645 | crowd:test:4613,часть четыре сезон один германия восемьдесят шесть
+cross_split,crowd,test | train,гомель,2,crowd:train:3674 | crowd:test:6081,гомель
+cross_split,crowd,test | train,кто есть кто на смотрешке,2,crowd:train:3680 | crowd:test:2788,кто есть кто на смотрешке
+cross_split,crowd,test | train,федор бондарчук,2,crowd:train:3707 | crowd:test:3773,федор бондарчук
+cross_split,crowd,test | train,вологдой,2,crowd:train:3716 | crowd:test:3893,вологдой
+cross_split,crowd,test | train,найди теле ток шоу,2,crowd:train:3722 | crowd:test:1585,найди теле ток шоу
+cross_split,crowd,train | validation,том и джерри,2,crowd:train:3754 | crowd:validation:434,том и джерри
+cross_split,crowd,test | train | validation,включи фильм нимани,9,crowd:train:3774 | crowd:train:4724 | crowd:validation:403 | crowd:test:476 | crowd:test:944 | crowd:test:1931 | crowd:test:8071 | crowd:test:8944 | crowd:test:9196,включи фильм нимани
+cross_split,crowd,test | train,мама на смотрешке,2,crowd:train:3819 | crowd:test:3968,мама на смотрешке
+cross_split,crowd,test | train,покажи фильм в стилистике черной комедии,2,crowd:train:3882 | crowd:test:2039,покажи фильм в стилистике черной комедии
+cross_split,crowd,test | train,включи на смотрешке передачу бокс тв плюс,2,crowd:train:3901 | crowd:test:1353,включи на смотрешке передачу бокс тв плюс
+cross_split,crowd,test | train,покажи на смотрешке телеканал нано тв,2,crowd:train:3990 | crowd:test:576,покажи на смотрешке телеканал нано тв
+cross_split,crowd,test | train,пранк на смотрешке,2,crowd:train:4059 | crowd:test:4496,пранк на смотрешке
+cross_split,crowd,test | train,найти лучшие фильмы жанра драма,2,crowd:train:4095 | crowd:test:3902,найти лучшие фильмы жанра драма
+cross_split,crowd,test | train,кольчугино,3,crowd:train:4115 | crowd:test:1420 | crowd:test:6592,кольчугино
+cross_split,crowd,test | train,электрогорск,2,crowd:train:4177 | crowd:test:5635,электрогорск
+cross_split,crowd,test | train,включай на смотрешке телеканал лдпр тв,2,crowd:train:4215 | crowd:test:743,включай на смотрешке телеканал лдпр тв
+cross_split,crowd,test | train,фильм титаник смотреть онлайн,2,crowd:train:4248 | crowd:test:6844,фильм титаник смотреть онлайн
+cross_split,crowd,test | train,можешь показать на смотрешке канал его тв,2,crowd:train:4300 | crowd:test:2758,можешь показать на смотрешке канал его тв
+cross_split,crowd,test | train,прекрати,7,crowd:train:4314 | crowd:train:4335 | crowd:train:4488 | crowd:test:1598 | crowd:test:3770 | crowd:test:3855 | crowd:test:4585,прекрати
+cross_split,crowd,test | train,квн высшая лига,2,crowd:train:4319 | crowd:test:8369,квн высшая лига
+cross_split,crowd,test | train,включи на смотрешке телеканал нано тв,2,crowd:train:4384 | crowd:test:2867,включи на смотрешке телеканал нано тв
+cross_split,crowd,test | train,первый сезон сериала до смерти красива,2,crowd:train:4408 | crowd:test:6679,первый сезон сериала до смерти красива
+cross_split,crowd,test | train,фильм американская семейка третий сезон часть один,2,crowd:train:4433 | crowd:test:9494,фильм американская семейка третий сезон часть один
+cross_split,crowd,test | train,эврика на смотрешке,2,crowd:train:4442 | crowd:test:8591,эврика на смотрешке
+cross_split,crowd,test | train,фильм аш ди на окко,3,crowd:train:4450 | crowd:train:6603 | crowd:test:5170,фильм аш ди на окко
+cross_split,crowd,test | train,доверие на смотрешке,3,crowd:train:4459 | crowd:test:6023 | crowd:test:7403,доверие на смотрешке
+cross_split,crowd,test | train,включи на смотрешке передачу тв центр,2,crowd:train:4489 | crowd:test:7429,включи на смотрешке передачу тв центр
+cross_split,crowd,test | train,на окко кинематографический фильм,2,crowd:train:4502 | crowd:test:5430,на окко кинематографический фильм
+cross_split,crowd,test | train,вруби катастрофу,2,crowd:train:4546 | crowd:test:4770,вруби катастрофу
+cross_split,crowd,test | train,фул эйч ди,2,crowd:train:4631 | crowd:test:4080,фул эйч ди
+cross_split,crowd,test | train,открой на смотрешке кухня тв,2,crowd:train:4677 | crowd:test:6942,открой на смотрешке кухня тв
+cross_split,crowd,test | train | validation,окко фильм,4,crowd:train:4741 | crowd:validation:469 | crowd:test:7068 | crowd:test:8188,окко фильм
+cross_split,crowd,test | train,включи мне на смотрешке передачу кухня тв,4,crowd:train:4823 | crowd:train:7453 | crowd:test:3532 | crowd:test:8087,включи мне на смотрешке передачу кухня тв
+cross_split,crowd,test | train,картина на окко,3,crowd:train:4829 | crowd:test:2238 | crowd:test:9854,картина на окко
+cross_split,crowd,test | train,у тебя найдется японская мультипликация,2,crowd:train:4855 | crowd:test:217,у тебя найдется японская мультипликация
+cross_split,crowd,test | train | validation,покажи мне на смотрешке канал кино тв,3,crowd:train:4857 | crowd:validation:352 | crowd:test:1795,покажи мне на смотрешке канал кино тв
+cross_split,crowd,test | train,сосновом боре,2,crowd:train:4947 | crowd:test:5768,сосновом боре
+cross_split,crowd,test | train,ижевск,2,crowd:train:4948 | crowd:test:7288,ижевск
+cross_split,crowd,test | train,включи у два,2,crowd:train:4967 | crowd:test:3884,включи у два
+cross_split,crowd,test | train,у тебя в загашнике есть сериал формула жизни,2,crowd:train:4986 | crowd:test:5431,у тебя в загашнике есть сериал формула жизни
+cross_split,crowd,test | train,фэнтези,2,crowd:train:5069 | crowd:test:2166,фэнтези
+cross_split,crowd,test | train,навашино,2,crowd:train:5092 | crowd:test:3366,навашино
+cross_split,crowd,test | train,матч арена на смотрешке,2,crowd:train:5121 | crowd:test:688,матч арена на смотрешке
+cross_split,crowd,test | train,ищи на смотрешке канал кухня тв,2,crowd:train:5149 | crowd:test:8329,ищи на смотрешке канал кухня тв
+cross_split,crowd,test | train,премьер на смотрешке,2,crowd:train:5199 | crowd:test:7019,премьер на смотрешке
+cross_split,crowd,test | train,матч манчестер сити против манчестер сити,2,crowd:train:5212 | crowd:test:916,матч манчестер сити против манчестер сити
+cross_split,crowd,test | train,запусти фильмик в стилистике комедии,2,crowd:train:5238 | crowd:test:5710,запусти фильмик в стилистике комедии
+cross_split,crowd,test | train | validation,лилль,6,crowd:train:5286 | crowd:train:6761 | crowd:train:7343 | crowd:validation:250 | crowd:test:2635 | crowd:test:5991,лилль
+cross_split,crowd,test | train,домашние животные на смотрешке,2,crowd:train:5302 | crowd:test:7384,домашние животные на смотрешке
+cross_split,crowd,test | train,белрос на смотрешке,2,crowd:train:5378 | crowd:test:2237,белрос на смотрешке
+cross_split,crowd,test | train,нюхач серия один,2,crowd:train:5389 | crowd:test:251,нюхач серия один
+cross_split,crowd,test | train,прнк на смотрешке,2,crowd:train:5462 | crowd:test:2918,прнк на смотрешке
+cross_split,crowd,test | train | validation,запусти драму,3,crowd:train:5520 | crowd:validation:30 | crowd:test:8873,запусти драму
+cross_split,crowd,test | train | validation,на окко фильм,4,crowd:train:5526 | crowd:validation:419 | crowd:test:2476 | crowd:test:8100,на окко фильм
+cross_split,crowd,test | train,русский бестселлер на смотрешке,2,crowd:train:5532 | crowd:test:2683,русский бестселлер на смотрешке
+cross_split,crowd,test | train,на окко картина,2,crowd:train:5556 | crowd:test:5544,на окко картина
+cross_split,crowd,test | train,пополнить номер телефона билайн,2,crowd:train:5623 | crowd:test:3603,пополнить номер телефона билайн
+cross_split,crowd,train | validation,отр на смотрешке,3,crowd:train:5824 | crowd:train:7166 | crowd:validation:453,отр на смотрешке
+cross_split,crowd,test | train | validation,пополнить телефон,3,crowd:train:5886 | crowd:validation:375 | crowd:test:3985,пополнить телефон
+cross_split,crowd,test | train,у тебя найдется я папа и собака,2,crowd:train:5887 | crowd:test:5745,у тебя найдется я папа и собака
+cross_split,crowd,test | train,включи на смотрешке телеканал тв три эйч ди,2,crowd:train:5892 | crowd:test:6813,включи на смотрешке телеканал тв три эйч ди
+cross_split,crowd,test | train,оленегорске,2,crowd:train:5936 | crowd:test:3939,оленегорске
+cross_split,crowd,test | train,седьмой сезон сериал черные паруса,2,crowd:train:5944 | crowd:test:7137,седьмой сезон сериал черные паруса
+cross_split,crowd,test | train,киноработа,2,crowd:train:5968 | crowd:test:4284,киноработа
+cross_split,crowd,test | train,посоветуй мне киноху жанра туристические маршруты,2,crowd:train:6006 | crowd:test:6728,посоветуй мне киноху жанра туристические маршруты
+cross_split,crowd,test | train,найти лучшие фильмы жанра детский,2,crowd:train:6039 | crowd:test:933,найти лучшие фильмы жанра детский
+cross_split,crowd,test | train,мир увлечений на смотрешке,5,crowd:train:6124 | crowd:test:7427 | crowd:test:8702 | crowd:test:8964 | crowd:test:9640,мир увлечений на смотрешке
+cross_split,crowd,test | train,красноярск,2,crowd:train:6145 | crowd:test:4159,красноярск
+cross_split,crowd,test | train,поставь молокососы,2,crowd:train:6157 | crowd:test:8462,поставь молокососы
+cross_split,crowd,test | train,шахунья,2,crowd:train:6160 | crowd:test:2901,шахунья
+cross_split,crowd,test | train,включи стс,3,crowd:train:6174 | crowd:test:5203 | crowd:test:6916,включи стс
+cross_split,crowd,train | validation,михалков,2,crowd:train:6201 | crowd:validation:617,михалков
+cross_split,crowd,test | train,включи канал тнт,5,crowd:train:6244 | crowd:test:451 | crowd:test:2993 | crowd:test:4220 | crowd:test:5804,включи канал тнт
+cross_split,crowd,test | train,прощай любимая сезон три часть двадцать девять,2,crowd:train:6287 | crowd:test:7520,прощай любимая сезон три часть двадцать девять
+cross_split,crowd,test | train,повтор,6,crowd:train:6356 | crowd:train:7794 | crowd:test:6184 | crowd:test:7125 | crowd:test:8771 | crowd:test:9357,повтор
+cross_split,crowd,test | train,кинолента,5,crowd:train:6484 | crowd:test:1970 | crowd:test:2253 | crowd:test:3484 | crowd:test:8047,кинолента
+cross_split,crowd,test | train,окко смарт бокс,2,crowd:train:6489 | crowd:test:2995,окко смарт бокс
+cross_split,crowd,test | train,можешь включить кино с кирстен данст,2,crowd:train:6554 | crowd:test:4477,можешь включить кино с кирстен данст
+cross_split,crowd,test | train,ты найдешь у себя новый сериальчик в стиле мульта,2,crowd:train:6567 | crowd:test:9058,ты найдешь у себя новый сериальчик в стиле мульта
+cross_split,crowd,test | train,включи ютуб,2,crowd:train:6615 | crowd:test:7827,включи ютуб
+cross_split,crowd,test | train,квн тиви на смотрешке,2,crowd:train:6620 | crowd:test:663,квн тиви на смотрешке
+cross_split,crowd,test | train,посоветуй мне фильмас в жанре драма,2,crowd:train:6690 | crowd:test:7882,посоветуй мне фильмас в жанре драма
+cross_split,crowd,test | train,оханском,2,crowd:train:6695 | crowd:test:7442,оханском
+cross_split,crowd,test | train,дизлайк,5,crowd:train:6712 | crowd:test:1901 | crowd:test:3920 | crowd:test:6522 | crowd:test:9701,дизлайк
+cross_split,crowd,test | train,включи пятый канал,2,crowd:train:6807 | crowd:test:5229,включи пятый канал
+cross_split,crowd,train | validation,эг тиви на смотрешке,2,crowd:train:6992 | crowd:validation:407,эг тиви на смотрешке
+cross_split,crowd,test | train,мурманск,2,crowd:train:6994 | crowd:test:5998,мурманск
+cross_split,crowd,test | train | validation,фильм на окко,3,crowd:train:7022 | crowd:validation:160 | crowd:test:6846,фильм на окко
+cross_split,crowd,test | train,пополнить свой телефон,2,crowd:train:7046 | crowd:test:3611,пополнить свой телефон
+cross_split,crowd,test | train,холодное сердце мультфильм,2,crowd:train:7077 | crowd:test:3077,холодное сердце мультфильм
+cross_split,crowd,test | train,включи мне на смотрешке телеканал кухня тв,3,crowd:train:7095 | crowd:test:1183 | crowd:test:8858,включи мне на смотрешке телеканал кухня тв
+cross_split,crowd,test | train,розеткид,2,crowd:train:7114 | crowd:test:2241,розеткид
+cross_split,crowd,test | train,включи на тв первый образовательный,2,crowd:train:7139 | crowd:test:2205,включи на тв первый образовательный
+cross_split,crowd,test | train,лучшие спортивные фильмы,3,crowd:train:7181 | crowd:test:3411 | crowd:test:3461,лучшие спортивные фильмы
+cross_split,crowd,test | train,найти лучшие фильмы жанра советский,2,crowd:train:7196 | crowd:test:2913,найти лучшие фильмы жанра советский
+cross_split,crowd,train | validation,реанимация эпизод двадцать шесть,2,crowd:train:7328 | crowd:validation:143,реанимация эпизод двадцать шесть
+cross_split,crowd,test | train | validation,ок,8,crowd:train:7391 | crowd:validation:230 | crowd:test:211 | crowd:test:437 | crowd:test:3599 | crowd:test:6418 | crowd:test:7925 | crowd:test:9154,ок
+cross_split,crowd,test | train,включи юту,2,crowd:train:7419 | crowd:test:1198,включи юту
+cross_split,crowd,test | train,есть ли у тебя сериал жан клод ван дамм гримм,3,crowd:train:7459 | crowd:test:5059 | crowd:test:8555,есть ли у тебя сериал жан клод ван дамм гримм
+cross_split,crowd,test | train,можешь показать драму,2,crowd:train:7538 | crowd:test:6227,можешь показать драму
+cross_split,crowd,test | train,гвардейске,2,crowd:train:7630 | crowd:test:4796,гвардейске
+cross_split,crowd,test | train,в мире животных на смотрешке,2,crowd:train:7681 | crowd:test:7380,в мире животных на смотрешке
+cross_split,crowd,test | train,дневник памяти,2,crowd:train:7731 | crowd:test:839,дневник памяти
+cross_split,crowd,test | train,нового уренгоя,2,crowd:train:7768 | crowd:test:2465,нового уренгоя
+cross_split,crowd,test | train,у тебя в каталоге есть фильм оранжевый хит сезона,2,crowd:train:7783 | crowd:test:2162,у тебя в каталоге есть фильм оранжевый хит сезона
+cross_split,crowd,test | train,где находится банкомат,2,crowd:train:7815 | crowd:test:5048,где находится банкомат
+cross_split,crowd,test | train,покажи на смотрешке фэшен тв четыре к,2,crowd:train:7821 | crowd:test:5915,покажи на смотрешке фэшен тв четыре к
+cross_split,crowd,test | train,белорусь двадцать четыре на смотрешке,2,crowd:train:7836 | crowd:test:4426,белорусь двадцать четыре на смотрешке
+cross_split,crowd,test | train,успех на смотрешке,2,crowd:train:7907 | crowd:test:4326,успех на смотрешке
+cross_split,crowd,test | train,включи мне паприка с актрисой джессикой альба,2,crowd:train:7962 | crowd:test:4903,включи мне паприка с актрисой джессикой альба
+cross_split,crowd,test | validation,гулли гел на смотрешке,2,crowd:validation:62 | crowd:test:4978,гулли гел на смотрешке
+cross_split,crowd,test | validation,тимашевск,2,crowd:validation:95 | crowd:test:5774,тимашевск
+cross_split,crowd,test | validation,включи мне фильмик николас кейдж призрак,2,crowd:validation:177 | crowd:test:2414,включи мне фильмик николас кейдж призрак
+cross_split,crowd,test | validation,точка на смотрешке,3,crowd:validation:209 | crowd:test:3083 | crowd:test:3338,точка на смотрешке
+cross_split,crowd,test | validation,лихославле,2,crowd:validation:244 | crowd:test:7781,лихославле
+cross_split,crowd,test | validation,капитан на смотрешке,2,crowd:validation:316 | crowd:test:8073,капитан на смотрешке
+cross_split,crowd,test | validation,включи на смотрешке канал бридж тв,2,crowd:validation:382 | crowd:test:948,включи на смотрешке канал бридж тв
+cross_split,crowd,test | validation,ты можешь включить драму,2,crowd:validation:503 | crowd:test:3389,ты можешь включить драму
+cross_split,crowd,test | validation,включи группу юту,2,crowd:validation:605 | crowd:test:2668,включи группу юту
+cross_split,crowd,test | validation,прямой эфир шеффилда и юнайтед,2,crowd:validation:620 | crowd:test:4550,прямой эфир шеффилда и юнайтед
+cross_split,crowd,test | validation,энимал плэнет на смотрешке,3,crowd:validation:689 | crowd:test:1047 | crowd:test:8518,энимал плэнет на смотрешке
+cross_split,crowd,test | validation,включи вестерн,2,crowd:validation:701 | crowd:test:1289,включи вестерн
+cross_split,crowd,test | validation,пополнить баланс,2,crowd:validation:703 | crowd:test:7283,пополнить баланс
+cross_split,crowd,test | validation,моргенштерн,2,crowd:validation:711 | crowd:test:9732,моргенштерн
+cross_split,farfield,train | validation,афина включи джека питера,2,farfield:train:83 | farfield:validation:744,афина включи джека питера
+cross_split,farfield,train | validation,сбер что такое спаржа какая она на вкус,2,farfield:train:120 | farfield:validation:640,сбер что такое спаржа какая она на вкус
+cross_split,farfield,train | validation,сбер,13,farfield:train:203 | farfield:train:330 | farfield:train:1886 | farfield:train:2233 | farfield:train:2811 | farfield:train:3737 | farfield:train:4521 | farfield:train:4929 | farfield:train:5375 | farfield:train:5676,сбер
+cross_split,farfield,train | validation,афина это справедливо,2,farfield:train:326 | farfield:validation:520,афина это справедливо
+cross_split,farfield,train | validation,сбер какая погода в понедельник в уфе,2,farfield:train:599 | farfield:validation:654,сбер какая погода в понедельник в уфе
+cross_split,farfield,train | validation,включи дора дора помидора,2,farfield:train:888 | farfield:validation:164,включи дора дора помидора
+cross_split,farfield,test | train,гравити фолз,3,farfield:train:1470 | farfield:train:9540 | farfield:test:1317,гравити фолз
+cross_split,farfield,train | validation,афина потеряна карта что делать,2,farfield:train:1758 | farfield:validation:805,афина потеряна карта что делать
+cross_split,farfield,train | validation,сбер хочу чипсов к сериальчику,2,farfield:train:1804 | farfield:validation:12,сбер хочу чипсов к сериальчику
+cross_split,farfield,test | train,салют заплати на рт но иркутск,2,farfield:train:1857 | farfield:test:1755,салют заплати на рт но иркутск
+cross_split,farfield,train | validation,сбер переведи быстро семьдесят рублей,2,farfield:train:1930 | farfield:validation:158,сбер переведи быстро семьдесят рублей
+cross_split,farfield,test | train,джой жихарка,3,farfield:train:1949 | farfield:test:412 | farfield:test:1808,джой жихарка
+cross_split,farfield,train | validation,салют какие виды,2,farfield:train:2097 | farfield:validation:597,салют какие виды
+cross_split,farfield,train | validation,ты знаешь,10,farfield:train:2309 | farfield:train:2564 | farfield:train:2709 | farfield:train:4501 | farfield:train:5038 | farfield:train:5900 | farfield:train:7406 | farfield:train:8651 | farfield:train:9002 | farfield:validation:40,ты знаешь
+cross_split,farfield,train | validation,джой каким днем недели было девятнадцатое января две тысячи семнадцатого года,2,farfield:train:2472 | farfield:validation:276,джой каким днем недели было девятнадцатое января две тысячи семнадцатого года
+cross_split,farfield,train | validation,афина здравствуйте как бонусами спасибо оплатить мобильную связь мтс,2,farfield:train:2592 | farfield:validation:609,афина здравствуйте как бонусами спасибо оплатить мобильную связь мтс
+cross_split,farfield,train | validation,джой отключи пожалуйста все мои будильники,2,farfield:train:2676 | farfield:validation:35,джой отключи пожалуйста все мои будильники
+cross_split,farfield,train | validation,афина кем является екатерина латыпова в сбербанке,2,farfield:train:2708 | farfield:validation:587,афина кем является екатерина латыпова в сбербанке
+cross_split,farfield,test | train,сбер здравствуйте как подключить услугу бонусы спасибо,2,farfield:train:2724 | farfield:test:932,сбер здравствуйте как подключить услугу бонусы спасибо
+cross_split,farfield,train | validation,джой мы вместе,2,farfield:train:2808 | farfield:validation:260,джой мы вместе
+cross_split,farfield,train | validation,джой прошу прощения,2,farfield:train:2951 | farfield:validation:909,джой прошу прощения
+cross_split,farfield,train | validation,джой кто руководит мок,2,farfield:train:3069 | farfield:validation:22,джой кто руководит мок
+cross_split,farfield,train | validation,сбер предоставь справку о переводе два ноль три,2,farfield:train:3129 | farfield:validation:175,сбер предоставь справку о переводе два ноль три
+cross_split,farfield,train | validation,джой какие виды рампов ты знаешь,2,farfield:train:3298 | farfield:validation:917,джой какие виды рампов ты знаешь
+cross_split,farfield,train | validation,афина включи телеканал россию,2,farfield:train:3355 | farfield:validation:137,афина включи телеканал россию
+cross_split,farfield,train | validation,джой включи хлебоутки,2,farfield:train:3420 | farfield:validation:37,джой включи хлебоутки
+cross_split,farfield,train | validation,салют в какой войне участвовала группа вагнера,2,farfield:train:3873 | farfield:validation:404,салют в какой войне участвовала группа вагнера
+cross_split,farfield,train | validation,джой банкомат поблизости,3,farfield:train:3941 | farfield:train:6009 | farfield:validation:803,джой банкомат поблизости
+cross_split,farfield,train | validation,афина это значит нет,2,farfield:train:3976 | farfield:validation:773,афина это значит нет
+cross_split,farfield,train | validation,афина я хочу получить реквизиты своего счета для проведения платежа как мне это сделать,2,farfield:train:3979 | farfield:validation:719,афина я хочу получить реквизиты своего счета для проведения платежа как мне это сделать
+cross_split,farfield,train | validation,джой выключайся,2,farfield:train:3980 | farfield:validation:95,джой выключайся
+cross_split,farfield,train | validation,сбер сбавь пожалуйста громкость,2,farfield:train:4118 | farfield:validation:253,сбер сбавь пожалуйста громкость
+cross_split,farfield,train | validation,афин какая валюта на мартинике,2,farfield:train:4445 | farfield:validation:532,афин какая валюта на мартинике
+cross_split,farfield,test | train,джой найди турбозавры,2,farfield:train:4493 | farfield:test:741,джой найди турбозавры
+cross_split,farfield,train | validation,сбер рассчитай сто процентов от трехсот,2,farfield:train:4545 | farfield:validation:28,сбер рассчитай сто процентов от трехсот
+cross_split,farfield,train | validation,салют где юлия германовна отдыхает,2,farfield:train:4655 | farfield:validation:111,салют где юлия германовна отдыхает
+cross_split,farfield,train | validation,джой в каком виде углерод поступает в окружающую среду,2,farfield:train:5214 | farfield:validation:491,джой в каком виде углерод поступает в окружающую среду
+cross_split,farfield,train | validation,фильмы похожие на след,2,farfield:train:5395 | farfield:validation:465,фильмы похожие на след
+cross_split,farfield,test | train,джой найди египтус,3,farfield:train:5475 | farfield:test:675 | farfield:test:756,джой найди египтус
+cross_split,farfield,train | validation,перемешай плейлист и поставь новое произведение,2,farfield:train:5574 | farfield:validation:712,перемешай плейлист и поставь новое произведение
+cross_split,farfield,test | train,салют смотреть кладбище домашних животных,3,farfield:train:5606 | farfield:test:238 | farfield:test:1789,салют смотреть кладбище домашних животных
+cross_split,farfield,train | validation,джой какая валюта у дубайцев,2,farfield:train:5659 | farfield:validation:871,джой какая валюта у дубайцев
+cross_split,farfield,train | validation,это какой день недели,2,farfield:train:5740 | farfield:validation:134,это какой день недели
+cross_split,farfield,train | validation,завьялова имеет хобби,2,farfield:train:5775 | farfield:validation:709,завьялова имеет хобби
+cross_split,farfield,train | validation,джой как называется валюта в сша,2,farfield:train:5780 | farfield:validation:143,джой как называется валюта в сша
+cross_split,farfield,train | validation,почему не списывают остаток по кредиту три тысячи,2,farfield:train:6069 | farfield:validation:589,почему не списывают остаток по кредиту три тысячи
+cross_split,farfield,train | validation,сбер сколько времени сейчас в астрахани,2,farfield:train:6094 | farfield:validation:833,сбер сколько времени сейчас в астрахани
+cross_split,farfield,train | validation,афина столица мьянма,2,farfield:train:6122 | farfield:validation:624,афина столица мьянма
+cross_split,farfield,test | train,сбер мне нужен столик в пабе,2,farfield:train:6146 | farfield:test:1298,сбер мне нужен столик в пабе
+cross_split,farfield,train | validation,сбер давно я не была на дне рождения когда ты меня пригласишь,2,farfield:train:6239 | farfield:validation:292,сбер давно я не была на дне рождения когда ты меня пригласишь
+cross_split,farfield,train | validation,салют где поблизости находится банкомат,2,farfield:train:6616 | farfield:validation:301,салют где поблизости находится банкомат
+cross_split,farfield,test | train,афина увеличь громкость звука немного,2,farfield:train:7114 | farfield:test:1824,афина увеличь громкость звука немного
+cross_split,farfield,train | validation,джой матрица все части,2,farfield:train:7223 | farfield:validation:224,джой матрица все части
+cross_split,farfield,train | validation,сбер найди пожалуйста мой любимый фильм с арнольдом шварценеггером в главной роли,2,farfield:train:7796 | farfield:validation:759,сбер найди пожалуйста мой любимый фильм с арнольдом шварценеггером в главной роли
+cross_split,farfield,test | train | validation,олли веселый грузовичок,3,farfield:train:7942 | farfield:validation:109 | farfield:test:1228,олли веселый грузовичок
+cross_split,farfield,train | validation,сбер какого цвета флаг казахстана,2,farfield:train:7993 | farfield:validation:866,сбер какого цвета флаг казахстана
+cross_split,farfield,train | validation,афина перемотай вперед,2,farfield:train:8246 | farfield:validation:11,афина перемотай вперед
+cross_split,farfield,train | validation,сбер интересно а есть то что я не знаю,2,farfield:train:8438 | farfield:validation:802,сбер интересно а есть то что я не знаю
+cross_split,farfield,train | validation,джой прошу вас совершить перевод коллеге,2,farfield:train:8548 | farfield:validation:20,джой прошу вас совершить перевод коллеге
+cross_split,farfield,train | validation,сколько времени дома,2,farfield:train:8777 | farfield:validation:26,сколько времени дома
+cross_split,farfield,train | validation,аналогичный фильм фильму мстители,2,farfield:train:8951 | farfield:validation:671,аналогичный фильм фильму мстители
+cross_split,farfield,train | validation,сбер что такое индийский национальный конгресс,2,farfield:train:9009 | farfield:validation:576,сбер что такое индийский национальный конгресс
+cross_split,farfield,test | train,сбер бинг,3,farfield:train:9068 | farfield:test:833 | farfield:test:1341,сбер бинг
+cross_split,farfield,train | validation,банкомат в шаговой доступности снять наличные,2,farfield:train:9073 | farfield:validation:516,банкомат в шаговой доступности снять наличные
+cross_split,farfield,test | train,салют фильм сваты,2,farfield:train:9293 | farfield:test:136,салют фильм сваты
+cross_split,farfield,train | validation,кто такой леонардо ди каприо,2,farfield:train:9395 | farfield:validation:723,кто такой леонардо ди каприо
+cross_split,farfield,test | validation,афина буба,2,farfield:validation:415 | farfield:test:1482,афина буба

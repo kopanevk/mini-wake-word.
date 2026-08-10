@@ -1,0 +1,145 @@
+token,count,domain,split,examples,reason_for_candidate
+афина,447,crowd,test,афина чем платят у китайцев | афина переведи пожалуйста маме триста тысячи | афина какие принципы у германа грефа,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+джой,401,crowd,test,джой как работает досрочное погашение кредита | джой когда перестало существовать хеттское царство | джой посмотреть восток тв,other assistant/name token observed in corpus
+сбер,395,crowd,test,сбер какое твое самое ненавистное занятие | сбер мне нужен педикюр забей мне место | сбер включи алина орлова,other assistant/name token observed in corpus
+салют,369,crowd,test,салют самый популярный фильм люка бессона | салют оплати пожалуйста мой телефонный номер | салют в каких источниках описывается университет в праге,other assistant/name token observed in corpus
+сири,13,crowd,test,привет сири закажи молоко вкусвилл три и два процента | сири включи ани | афина сири на днях буду в соединенных штатах америки какая валюта используется,other assistant/name token observed in corpus
+алексей,11,crowd,test,джой алексей горшенев черный человек на ютуб | алексей коротков | алексей николаевич,requested lexical candidate
+альфа,8,crowd,test,салют закажи в альфа банк карту мир | люди альфа сезон три двенадцатый эпизод | нужно пополнить баланс друга на пятьсот рублей через приложение альфа банк,spelling Levenshtein distance=2; acoustic similarity not established
+гугл,6,crowd,test,окей гугл найти популярные фильмы в жанре научная фантастика | окей гугл самый лучший фильм две тысячи восемнадцатого года | окей гугл я заставляю тебя включить мне третий канал на телевизоре,other assistant/name token observed in corpus
+алена,4,crowd,test,алена афанасьева | алена пащенко | алена щебелева,spelling Levenshtein distance=2; acoustic similarity not established
+галина,4,crowd,test,галина валерьевна гусева | галина эдуардовна | галина анатольевна сахно,spelling Levenshtein distance=2; acoustic similarity not established
+лига,4,crowd,test,лига справедливости смотреть онлайн | шеффилд юнайтед арсенал матч английская премьер лига | квн высшая лига,spelling Levenshtein distance=2; acoustic similarity not established
+криса,3,crowd,test,включи пятнадцатый эпизод все ненавидят криса | фильм криса эванса | самый кассовый фильм криса коламбуса,spelling Levenshtein distance=2; acoustic similarity not established
+лариса,3,crowd,test,лариса аксенова | шика лариса ютуб | лариса павловна даванидзе,requested lexical candidate; spelling Levenshtein distance=2; acoustic similarity not established
+лина,3,crowd,test,в ютьюбе лина вин | лина запись | лина,spelling Levenshtein distance=2; acoustic similarity not established
+али,2,crowd,test,как потратить баллы с яндекс денег на али экспресс | ты можешь включить фильм меня зовут мохаммед али,spelling Levenshtein distance=2; acoustic similarity not established
+алина,2,crowd,test,сбер включи алина орлова | алина ивановна,spelling Levenshtein distance=1; acoustic similarity not established
+калина,2,crowd,test,поставь виктор калина | калина красная вика цыганова,spelling Levenshtein distance=2; acoustic similarity not established
+олива,2,crowd,test,открой на телевизоре олива | посоветуй мне олива на смотрешке,spelling Levenshtein distance=2; acoustic similarity not established
+офиса,2,crowd,test,салют смена офиса для получения карты | джой можно ли забрать карту после смены офиса,spelling Levenshtein distance=2; acoustic similarity not established
+раиса,2,crowd,test,раиса николаевна матюшкова | раиса сергеевна салтыганова,spelling Levenshtein distance=2; acoustic similarity not established
+улица,2,crowd,test,пять килограммов банана по адресу улица мира дом двадцать один | шахтаумская улица семьдесят два в квартира четыреста одиннадцать,spelling Levenshtein distance=2; acoustic similarity not established
+аида,1,crowd,test,сбер длительность аида,spelling Levenshtein distance=2; acoustic similarity not established
+аист,1,crowd,test,у тебя найдется фильм халиф аист,spelling Levenshtein distance=2; acoustic similarity not established
+акита,1,crowd,test,акита,spelling Levenshtein distance=2; acoustic similarity not established
+алекса,1,crowd,test,вруби пранки алекса муви,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+алиби,1,crowd,test,включай картину алиби,spelling Levenshtein distance=2; acoustic similarity not established
+алине,1,crowd,test,афина набери алине по видеосвязи,spelling Levenshtein distance=2; acoustic similarity not established
+алис,1,crowd,test,алис закажи пожалуйста зеленый чай гринфилд,spelling Levenshtein distance=1; acoustic similarity not established
+алисе,1,crowd,test,отправить сотку алисе,requested lexical candidate; spelling Levenshtein distance=1; acoustic similarity not established
+алла,1,crowd,test,алла петровна никитина,spelling Levenshtein distance=2; acoustic similarity not established
+альба,1,crowd,test,включи мне паприка с актрисой джессикой альба,spelling Levenshtein distance=2; acoustic similarity not established
+амита,1,crowd,test,ооо амита,spelling Levenshtein distance=2; acoustic similarity not established
+блида,1,crowd,test,сбер какая площадь у города блида,spelling Levenshtein distance=2; acoustic similarity not established
+лис,1,crowd,test,искать картину лис и пес,spelling Levenshtein distance=2; acoustic similarity not established
+лисма,1,crowd,test,чай лисма крепкий индийский черный чай сто двойных пакетиков,spelling Levenshtein distance=2; acoustic similarity not established
+лист,1,crowd,test,афина воспроизведи плей лист в свободном порядке,spelling Levenshtein distance=2; acoustic similarity not established
+лица,1,crowd,test,включи мне серию семь без лица,spelling Levenshtein distance=2; acoustic similarity not established
+малика,1,crowd,test,нарой кинчик терренса малика люди в черном,spelling Levenshtein distance=2; acoustic similarity not established
+риса,1,crowd,test,мне нужно пачку пакистанского риса и килограмм моркови,spelling Levenshtein distance=2; acoustic similarity not established
+улида,1,crowd,test,кто родился в улида,spelling Levenshtein distance=2; acoustic similarity not established
+фаниса,1,crowd,test,фаниса башлыкова,spelling Levenshtein distance=2; acoustic similarity not established
+элис,1,crowd,test,афина включи элис мертон,spelling Levenshtein distance=2; acoustic similarity not established
+афина,192,crowd,train,афина здравствуйте я забыл пароль от карты подскажите какой | афина нужно записать меня на среду на коррекцию бровей | афина часовой пояс город петра,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+салют,186,crowd,train,салют включи степанову | салют я же сказала | салют поставь лю нмилова,other assistant/name token observed in corpus
+сбер,184,crowd,train,сбер где поблизости можно воспользоваться банкоматом чтобы оплатить услуги | сбер морион фараон | сбер блэссед,other assistant/name token observed in corpus
+джой,161,crowd,train,джой заказать попкорн к сериальчику | джой включи благо вайт за малчик | джой включи свет на втором этаже,other assistant/name token observed in corpus
+алексей,10,crowd,train,алексей иванович вишняков | алексей николаевич шишацкий | алексей чернышев,requested lexical candidate
+сири,8,crowd,train,сири ты осведомлена информацией о подробностях про квадроциклы у нас в отеле | сири положи сто рублей на телефон галюсик | сири отправь насте двенадцать рублей,other assistant/name token observed in corpus
+галина,6,crowd,train,галина алексеевна хвостова | галина анатольевна алексеева | галина викторовна ашурбекова,spelling Levenshtein distance=2; acoustic similarity not established
+альфа,4,crowd,train,джой ближайший банкомат альфа банк | панорама альфа запись | обмен казахских тенге в альфа банке,spelling Levenshtein distance=2; acoustic similarity not established
+гугл,3,crowd,train,окей гугл пополнить пожалуйста телефон на номер восемь девятьсот шестьдесят один триста шестьдесят один четырнадцать двадцать девять на сумму двести рублей | окей гугл | окей гугл найди фильм в жанре документальный,other assistant/name token observed in corpus
+лига,3,crowd,train,английская премьер лига ливерпуль | квн высшая лига | у тебя есть фильм лига справедливости,spelling Levenshtein distance=2; acoustic similarity not established
+лица,3,crowd,train,каменные лица | каменные лица сатанист и пельмень | физкультура для лица,spelling Levenshtein distance=2; acoustic similarity not established
+улица,3,crowd,train,закажи печень свиная килограмм с доставкой на дом улица горбунова одиннадцать два сорок два | можешь включить сериал улица потрошителя серия двадцать два | улица первый сезон,spelling Levenshtein distance=2; acoustic similarity not established
+алекса,2,crowd,train,рецепт алекса паклина в ютьюбе | найди алекса флеша,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+алена,2,crowd,train,алена викторовна щербань | алена свиридова,spelling Levenshtein distance=2; acoustic similarity not established
+криса,2,crowd,train,часть один сезон четыре все ненавидят криса | найди мультфильм все ненавидят криса первый сезон,spelling Levenshtein distance=2; acoustic similarity not established
+олива,2,crowd,train,покажи мне олива на смотрешке | олива на смотрешке,spelling Levenshtein distance=2; acoustic similarity not established
+аида,1,crowd,train,аида геннадьевна,spelling Levenshtein distance=2; acoustic similarity not established
+алеша,1,crowd,train,алеша кошкарев,spelling Levenshtein distance=2; acoustic similarity not established
+али,1,crowd,train,али александрова князева,spelling Levenshtein distance=2; acoustic similarity not established
+алиев,1,crowd,train,гайдар алиев,spelling Levenshtein distance=2; acoustic similarity not established
+алины,1,crowd,train,невероятные приключения алины,spelling Levenshtein distance=2; acoustic similarity not established
+алис,1,crowd,train,алис переведи сто рублей на телефон любимая,spelling Levenshtein distance=1; acoustic similarity not established
+алию,1,crowd,train,афина включи алию авзалову,spelling Levenshtein distance=2; acoustic similarity not established
+алла,1,crowd,train,алла кассирова,spelling Levenshtein distance=2; acoustic similarity not established
+альба,1,crowd,train,включи мне паприка с актрисой джессикой альба,spelling Levenshtein distance=2; acoustic similarity not established
+атика,1,crowd,train,афина включи атикапатум атика патум,spelling Levenshtein distance=2; acoustic similarity not established
+калина,1,crowd,train,в ютюбе евген калина,spelling Levenshtein distance=2; acoustic similarity not established
+лариса,1,crowd,train,на ютубе шика лариса,requested lexical candidate; spelling Levenshtein distance=2; acoustic similarity not established
+лила,1,crowd,train,лила и ева,spelling Levenshtein distance=2; acoustic similarity not established
+лира,1,crowd,train,сколько стоит в баксах двадцать одна турецкая лира,spelling Levenshtein distance=2; acoustic similarity not established
+лисма,1,crowd,train,закажи чай лисма,spelling Levenshtein distance=2; acoustic similarity not established
+маруся,1,crowd,train,фильм маруся можешь показать,other assistant/name token observed in corpus
+раиса,1,crowd,train,раиса гамзатовна бородина,spelling Levenshtein distance=2; acoustic similarity not established
+флика,1,crowd,train,загрузи кино работу по типу чик флика,spelling Levenshtein distance=2; acoustic similarity not established
+хасиса,1,crowd,train,сбер какое образование у льва хасиса,spelling Levenshtein distance=2; acoustic similarity not established
+шалиха,1,crowd,train,включи шалиха,spelling Levenshtein distance=2; acoustic similarity not established
+элис,1,crowd,train,дай мне посмотреть в гостях у элис фо кей,spelling Levenshtein distance=2; acoustic similarity not established
+элита,1,crowd,train,элита эпизод тридцать девять,spelling Levenshtein distance=2; acoustic similarity not established
+салют,22,crowd,validation,салют макс пояснит | салют найди транс | салют пополни карту маме,other assistant/name token observed in corpus
+афина,21,crowd,validation,афина что с ними | афина включи вместе далеко | афина что называют кардингом,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+джой,16,crowd,validation,джой да можно | джой найди фильм дом дом с паранормальными явлениями | джой кирсанова светлана имеет дачу,other assistant/name token observed in corpus
+сбер,16,crowd,validation,сбер не хочешь выйти на улицу и покурить | сбер где расположен армянская апостольская церковь | сбер какие виды панда ты знаешь,other assistant/name token observed in corpus
+гугл,4,crowd,validation,окей гугл включи мне пятый канал | окей гугл найти популярные фильмы в жанре фэнтези | окей гугл найди новые фильмы про любовь две тысячи двадцатого года,other assistant/name token observed in corpus
+али,2,crowd,validation,главный бой мухаммеда али | али,spelling Levenshtein distance=2; acoustic similarity not established
+алена,1,crowd,validation,алена львовна,spelling Levenshtein distance=2; acoustic similarity not established
+алла,1,crowd,validation,алла малева,spelling Levenshtein distance=2; acoustic similarity not established
+альфа,1,crowd,validation,адрес ооо альфа инвест,spelling Levenshtein distance=2; acoustic similarity not established
+лариса,1,crowd,validation,лариса васильевна,requested lexical candidate; spelling Levenshtein distance=2; acoustic similarity not established
+лис,1,crowd,validation,лис и пес,spelling Levenshtein distance=2; acoustic similarity not established
+улица,1,crowd,validation,улица молодежная дом семнадцать в,spelling Levenshtein distance=2; acoustic similarity not established
+сбер,471,farfield,test,сбер выйти из приложения | сбер привет переведи маме тысячу рублей | сбер скрой приложение,other assistant/name token observed in corpus
+джой,467,farfield,test,джой надоел | джой что продолжалось между лидерами команд формулы один и лидерами федерации | джой домой,other assistant/name token observed in corpus
+салют,457,farfield,test,салют сколько предприятий являются клиентами сбера | салют скажи время московское и местное | салют позвони владимиру петровичу,other assistant/name token observed in corpus
+афина,430,farfield,test,афина я не хочу чтобы сегодня звонил будильник | афина вызов дмитрию юрьевичу | афина прекрати,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+сири,3,farfield,test,кто такая сири | джой сири найди мне фильмы с актером джонни деппом | сбер кто такая сири,other assistant/name token observed in corpus
+альфа,2,farfield,test,салют скажи баланс по альфа банк | салют уточни баланс моей карты альфа банк,spelling Levenshtein distance=2; acoustic similarity not established
+алеша,1,farfield,test,салют какие мурманский алеша ты знаешь,spelling Levenshtein distance=2; acoustic similarity not established
+алину,1,farfield,test,сбер набери алину,spelling Levenshtein distance=2; acoustic similarity not established
+аса,1,farfield,test,джой набери аса,spelling Levenshtein distance=2; acoustic similarity not established
+илира,1,farfield,test,сбер илира,spelling Levenshtein distance=2; acoustic similarity not established
+лица,1,farfield,test,афина что такое банкротство физического лица,spelling Levenshtein distance=2; acoustic similarity not established
+джой,1934,farfield,train,джой источники истории турции | джой могут ли соседи вызвать полицию | джой играй музыку в жанре панк рок,other assistant/name token observed in corpus
+афина,1843,farfield,train,афина выруби освещение | афина октябрьская революция в честь кого назвали | афина пополни баланс моего мобильного пятьсот рублей,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+сбер,1818,farfield,train,сбер когда начался московская паника тысяча девятьсот сорок первого года | сбер какой сегодня день недели | сбер закинь на мобилу три сотки,other assistant/name token observed in corpus
+салют,1477,farfield,train,салют средняя продолжительность жизни в новой зеландии | салют как называется столица германии | салют включи музыку в жанре лаундж,other assistant/name token observed in corpus
+сири,7,farfield,train,сбер сири не отображается уведомление о совершении покупки | афина сири подскажи баланс моей сбербанковской карты | джой сири подключить смс уведомление с привязкой к моей карте,other assistant/name token observed in corpus
+хасиса,7,farfield,train,салют какая любимая книга у льва хасиса | афина какая должность у льва хасиса | сбер шутки про льва хасиса,spelling Levenshtein distance=2; acoustic similarity not established
+альфа,6,farfield,train,сбер показать баланс моих карт в банке альфа | джой какой у меня баланс на альфа банк | альфа банк приложение перевод по номеру телефона,spelling Levenshtein distance=2; acoustic similarity not established
+гугл,4,farfield,train,сбер окей гугл узнать баланс всех моих банковских карт | сбер окей гугл найди популярные фильмы в жанре триллер | салют гугл ассистент настоящий,other assistant/name token observed in corpus
+алис,2,farfield,train,джой алис поставь будильник на завтра девять тридцать | салют алис я хочу послушать группу металлика все хиты,spelling Levenshtein distance=1; acoustic similarity not established
+алисе,2,farfield,train,джой переведи алисе с назначением платежа на подарок | салют переведи пять пятьсот рублей алисе,requested lexical candidate; spelling Levenshtein distance=1; acoustic similarity not established
+длина,2,farfield,train,салют длина уолл стрит | джой как могла измениться длина участка змейки,spelling Levenshtein distance=2; acoustic similarity not established
+лида,2,farfield,train,сбер лида столица какой страны | какие координаты у лида,spelling Levenshtein distance=2; acoustic similarity not established
+малина,2,farfield,train,золотая малина за худшую женскую роль | афина когда возникла золотая малина за худшую женскую роль,spelling Levenshtein distance=2; acoustic similarity not established
+маруся,2,farfield,train,салют кто умнее ты или маруся | салют по какому принципу работает маруся,other assistant/name token observed in corpus
+улица,2,farfield,train,джой нижегородская улица в честь кого назвали | афина банкомат сбербанк улица гагарина,spelling Levenshtein distance=2; acoustic similarity not established
+аида,1,farfield,train,джой оригинальное название аида,spelling Levenshtein distance=2; acoustic similarity not established
+алакса,1,farfield,train,джой официальное название алмазжит алакса,spelling Levenshtein distance=2; acoustic similarity not established
+алексей,1,farfield,train,кто такой алексей анатольевич навальный,requested lexical candidate
+алена,1,farfield,train,джой алена и коди лайф,spelling Levenshtein distance=2; acoustic similarity not established
+алжира,1,farfield,train,афина денежная валюта алжира,spelling Levenshtein distance=2; acoustic similarity not established
+алису,1,farfield,train,найди мне алису в стране чудес,requested lexical candidate; spelling Levenshtein distance=1; acoustic similarity not established
+алла,1,farfield,train,джой алла пугачева избранное найти,spelling Levenshtein distance=2; acoustic similarity not established
+альба,1,farfield,train,сбер фильм где джессика альба была слепая,spelling Levenshtein distance=2; acoustic similarity not established
+афида,1,farfield,train,афида последний перевод на пятьсот рублей можно узнать данные карты,spelling Levenshtein distance=2; acoustic similarity not established
+залива,1,farfield,train,салют название залива между швецией и финляндией,spelling Levenshtein distance=2; acoustic similarity not established
+лига,1,farfield,train,в какой вселенной темная лига справедливости,spelling Levenshtein distance=2; acoustic similarity not established
+лист,1,farfield,train,сбер когда была опубликована лист,spelling Levenshtein distance=2; acoustic similarity not established
+лица,1,farfield,train,сбер какие физ лица ты знаешь,spelling Levenshtein distance=2; acoustic similarity not established
+офиса,1,farfield,train,джой можно ли забрать карту в другом отделении офиса,spelling Levenshtein distance=2; acoustic similarity not established
+талица,1,farfield,train,сбер назови точное время в городе талица,spelling Levenshtein distance=2; acoustic similarity not established
+элиста,1,farfield,train,афина оплатить газпром газораспределение город элиста,spelling Levenshtein distance=2; acoustic similarity not established
+джой,212,farfield,validation,джой здравствуйте как мне сменить номер телефона к которому привязана карта | джой прошу вас совершить перевод коллеге | джой кто руководит мок,other assistant/name token observed in corpus
+сбер,178,farfield,validation,сбер облачность вечером | сбер подключи киноужас | сбер хочу чипсов к сериальчику,other assistant/name token observed in corpus
+афина,176,farfield,validation,афина почему не списывают остаток по кредиту три тысячи | афина какая площадь у города вытегра | афина хочу знать какой валютой расплачиваются в париже,spelling Levenshtein distance=2; acoustic similarity not established; other assistant/name token observed in corpus
+салют,132,farfield,validation,салют ну погоди первый выпуск | салют выключи телевизор в двадцать четыре ноль ноль | салют какие виды звуковой дорожки ты знаешь,other assistant/name token observed in corpus
+хасиса,3,farfield,validation,салют любимый вид спорта льва хасиса | салют любимая книга у льва хасиса | что считает главным в жизни александр владимирович джой чья фотография стоит на рабочем столе льва хасиса,spelling Levenshtein distance=2; acoustic similarity not established
+галина,1,farfield,validation,сбер галина кухня,spelling Levenshtein distance=2; acoustic similarity not established
+леса,1,farfield,validation,сбер почему тропические леса важны,spelling Levenshtein distance=2; acoustic similarity not established
+лиза,1,farfield,validation,когда был сделан обнаженная мона лиза,spelling Levenshtein distance=2; acoustic similarity not established
+офиса,1,farfield,validation,без посещения офиса сбербанк,spelling Levenshtein distance=2; acoustic similarity not established
+сири,1,farfield,validation,сбер сири подскажи какое сегодня атмосферное давление,other assistant/name token observed in corpus

@@ -1,0 +1,8 @@
+# Remote metadata/cache rebuilt by scripts/data_audit.py
+cache/
+
+# Local tooling
+__pycache__/
+*.py[cod]
+.DS_Store
+.artifact-verify/

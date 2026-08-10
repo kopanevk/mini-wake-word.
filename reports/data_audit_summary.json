@@ -1,0 +1,757 @@
+{
+  "verdict": "GO WITH LIMITATIONS",
+  "audit_date": "2026-08-10",
+  "target": "алиса",
+  "normalization": {
+    "unicode": "NFKC",
+    "case": "lowercase",
+    "punctuation": "all Unicode P* categories replaced by separator",
+    "whitespace": "collapsed",
+    "token_rule": "exact word token only; no stemming or lemmatization"
+  },
+  "golos": {
+    "audited_rows": 31199,
+    "exact_target_utterances": 293,
+    "exact_target_occurrences": 293,
+    "positive_hours": 0.44046697916666666,
+    "positive_counts_by_domain": {
+      "crowd": 190,
+      "farfield": 103
+    },
+    "negative_hours_by_domain_conservative": {
+      "crowd": 20.657800260416664,
+      "farfield": 12.583595069444446
+    },
+    "inventory": [
+      {
+        "source": "bond005/sberdevices_golos_100h_farfield",
+        "revision": "c93949f7140beef4adc404e7b54841e957f81c54",
+        "domain": "farfield",
+        "config": "default",
+        "split": "test",
+        "utterances": 1916,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 1,
+        "metadata_examples": [
+          {
+            "utterance_id": "farfield:test:0",
+            "transcription": "салют сколько предприятий являются клиентами сбера",
+            "duration": 4.4455,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=test&offset=0&length=1"
+          },
+          {
+            "utterance_id": "farfield:test:1",
+            "transcription": "джой надоел",
+            "duration": 1.298938,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=test&offset=1&length=1"
+          },
+          {
+            "utterance_id": "farfield:test:2",
+            "transcription": "салют скажи время московское и местное",
+            "duration": 2.55775,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=test&offset=2&length=1"
+          }
+        ]
+      },
+      {
+        "source": "bond005/sberdevices_golos_100h_farfield",
+        "revision": "c93949f7140beef4adc404e7b54841e957f81c54",
+        "domain": "farfield",
+        "config": "default",
+        "split": "train",
+        "utterances": 9570,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 0,
+        "metadata_examples": [
+          {
+            "utterance_id": "farfield:train:0",
+            "transcription": "джой источники истории турции",
+            "duration": 3.931375,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=train&offset=0&length=1"
+          },
+          {
+            "utterance_id": "farfield:train:1",
+            "transcription": "сбер когда начался московская паника тысяча девятьсот сорок первого года",
+            "duration": 5.375813,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=train&offset=1&length=1"
+          },
+          {
+            "utterance_id": "farfield:train:2",
+            "transcription": "сколько денег осталось на сбербанке",
+            "duration": 2.925813,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=train&offset=2&length=1"
+          }
+        ]
+      },
+      {
+        "source": "bond005/sberdevices_golos_100h_farfield",
+        "revision": "c93949f7140beef4adc404e7b54841e957f81c54",
+        "domain": "farfield",
+        "config": "default",
+        "split": "validation",
+        "utterances": 933,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 0,
+        "metadata_examples": [
+          {
+            "utterance_id": "farfield:validation:0",
+            "transcription": "афина почему не списывают остаток по кредиту три тысячи",
+            "duration": 3.393625,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=validation&offset=0&length=1"
+          },
+          {
+            "utterance_id": "farfield:validation:1",
+            "transcription": "сбер облачность вечером",
+            "duration": 2.8435,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=validation&offset=1&length=1"
+          },
+          {
+            "utterance_id": "farfield:validation:2",
+            "transcription": "вруби канал матч арена",
+            "duration": 2.51575,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_100h_farfield&config=default&split=validation&offset=2&length=1"
+          }
+        ]
+      },
+      {
+        "source": "bond005/sberdevices_golos_10h_crowd",
+        "revision": "e634b6b810e4d30c81b4c6d8262379fe8b9f708c",
+        "domain": "crowd",
+        "config": "default",
+        "split": "test",
+        "utterances": 9994,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 98,
+        "metadata_examples": [
+          {
+            "utterance_id": "crowd:test:0",
+            "transcription": "шестьдесят тысяч тенге сколько будет стоить",
+            "duration": 4.0,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=test&offset=0&length=1"
+          },
+          {
+            "utterance_id": "crowd:test:1",
+            "transcription": "покажи мне на смотрешке телеканал синергия тв",
+            "duration": 3.43,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=test&offset=1&length=1"
+          },
+          {
+            "utterance_id": "crowd:test:2",
+            "transcription": "заказать яблоки зеленые",
+            "duration": 3.06,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=test&offset=2&length=1"
+          }
+        ]
+      },
+      {
+        "source": "bond005/sberdevices_golos_10h_crowd",
+        "revision": "e634b6b810e4d30c81b4c6d8262379fe8b9f708c",
+        "domain": "crowd",
+        "config": "default",
+        "split": "train",
+        "utterances": 7993,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 0,
+        "metadata_examples": [
+          {
+            "utterance_id": "crowd:train:0",
+            "transcription": "шестнадцатая часть сезона пять сериала лемони сникет тридцать три несчастья",
+            "duration": 5.16,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=train&offset=0&length=1"
+          },
+          {
+            "utterance_id": "crowd:train:1",
+            "transcription": "три ангела на смотрешке",
+            "duration": 1.82,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=train&offset=1&length=1"
+          },
+          {
+            "utterance_id": "crowd:train:2",
+            "transcription": "цветущая парочка цветущие влюбленные восьмой сезон",
+            "duration": 4.64,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=train&offset=2&length=1"
+          }
+        ]
+      },
+      {
+        "source": "bond005/sberdevices_golos_10h_crowd",
+        "revision": "e634b6b810e4d30c81b4c6d8262379fe8b9f708c",
+        "domain": "crowd",
+        "config": "default",
+        "split": "validation",
+        "utterances": 793,
+        "columns_schema": "audio: Audio(16000 Hz mono); transcription: string",
+        "transcription_field": "transcription",
+        "duration_availability": "derived exactly from RIFF fmt/data headers via HTTP Range",
+        "sample_rates": "16000",
+        "speaker_id_available": false,
+        "session_id_available": false,
+        "device_channel_metadata_available": false,
+        "access_method": "Hugging Face Dataset Viewer /rows + 512-byte WAV header ranges",
+        "missing_transcriptions": 0,
+        "metadata_examples": [
+          {
+            "utterance_id": "crowd:validation:0",
+            "transcription": "можешь включить сериал теория большого взрыва",
+            "duration": 3.645125,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=validation&offset=0&length=1"
+          },
+          {
+            "utterance_id": "crowd:validation:1",
+            "transcription": "секретная миссия санты показывай",
+            "duration": 3.482625,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=validation&offset=1&length=1"
+          },
+          {
+            "utterance_id": "crowd:validation:2",
+            "transcription": "салют макс пояснит",
+            "duration": 2.251937,
+            "audio_reference": "https://datasets-server.huggingface.co/rows?dataset=bond005%2Fsberdevices_golos_10h_crowd&config=default&split=validation&offset=2&length=1"
+          }
+        ]
+      }
+    ],
+    "target_metrics": [
+      {
+        "domain": "crowd",
+        "split": "test",
+        "total_utterances": 9994,
+        "missing_transcriptions": 98,
+        "positive_utterances": 101,
+        "exact_occurrences": 101,
+        "positive_share": 0.01010606363818291,
+        "first_token_utterances": 77,
+        "middle_token_utterances": 24,
+        "last_token_utterances": 0,
+        "multiple_occurrence_utterances": 0,
+        "count": 101,
+        "total_seconds": 617.5754375,
+        "total_hours": 0.1715487326388889,
+        "mean_seconds": 6.114608292079208,
+        "median_seconds": 6.1,
+        "p5_seconds": 3.32,
+        "p25_seconds": 4.54,
+        "p75_seconds": 6.98,
+        "p95_seconds": 9.4
+      },
+      {
+        "domain": "crowd",
+        "split": "train",
+        "total_utterances": 7993,
+        "missing_transcriptions": 0,
+        "positive_utterances": 84,
+        "exact_occurrences": 84,
+        "positive_share": 0.01050919554610284,
+        "first_token_utterances": 65,
+        "middle_token_utterances": 17,
+        "last_token_utterances": 2,
+        "multiple_occurrence_utterances": 0,
+        "count": 84,
+        "total_seconds": 457.2515625,
+        "total_hours": 0.12701432291666667,
+        "mean_seconds": 5.443470982142857,
+        "median_seconds": 4.91,
+        "p5_seconds": 2.923,
+        "p25_seconds": 3.7285000000000004,
+        "p75_seconds": 6.145,
+        "p95_seconds": 8.377999999999997
+      },
+      {
+        "domain": "crowd",
+        "split": "validation",
+        "total_utterances": 793,
+        "missing_transcriptions": 0,
+        "positive_utterances": 5,
+        "exact_occurrences": 5,
+        "positive_share": 0.006305170239596469,
+        "first_token_utterances": 5,
+        "middle_token_utterances": 0,
+        "last_token_utterances": 0,
+        "multiple_occurrence_utterances": 0,
+        "count": 5,
+        "total_seconds": 38.2,
+        "total_hours": 0.010611111111111111,
+        "mean_seconds": 7.640000000000001,
+        "median_seconds": 8.1,
+        "p5_seconds": 5.148,
+        "p25_seconds": 7.1,
+        "p75_seconds": 8.62,
+        "p95_seconds": 9.5
+      },
+      {
+        "domain": "farfield",
+        "split": "test",
+        "total_utterances": 1916,
+        "missing_transcriptions": 1,
+        "positive_utterances": 8,
+        "exact_occurrences": 8,
+        "positive_share": 0.0041753653444676405,
+        "first_token_utterances": 0,
+        "middle_token_utterances": 8,
+        "last_token_utterances": 0,
+        "multiple_occurrence_utterances": 0,
+        "count": 8,
+        "total_seconds": 38.839625,
+        "total_hours": 0.010788784722222222,
+        "mean_seconds": 4.854953125,
+        "median_seconds": 4.3745625,
+        "p5_seconds": 3.14890625,
+        "p25_seconds": 3.7569375000000003,
+        "p75_seconds": 5.88996875,
+        "p95_seconds": 7.178865624999999
+      },
+      {
+        "domain": "farfield",
+        "split": "train",
+        "total_utterances": 9570,
+        "missing_transcriptions": 0,
+        "positive_utterances": 87,
+        "exact_occurrences": 87,
+        "positive_share": 0.00909090909090909,
+        "first_token_utterances": 19,
+        "middle_token_utterances": 67,
+        "last_token_utterances": 1,
+        "multiple_occurrence_utterances": 0,
+        "count": 87,
+        "total_seconds": 396.3334375,
+        "total_hours": 0.11009262152777778,
+        "mean_seconds": 4.555556752873564,
+        "median_seconds": 4.09725,
+        "p5_seconds": 2.9671624999999997,
+        "p25_seconds": 3.4122500000000002,
+        "p75_seconds": 5.33246875,
+        "p95_seconds": 7.460487500000001
+      },
+      {
+        "domain": "farfield",
+        "split": "validation",
+        "total_utterances": 933,
+        "missing_transcriptions": 0,
+        "positive_utterances": 8,
+        "exact_occurrences": 8,
+        "positive_share": 0.00857449088960343,
+        "first_token_utterances": 3,
+        "middle_token_utterances": 5,
+        "last_token_utterances": 0,
+        "multiple_occurrence_utterances": 0,
+        "count": 8,
+        "total_seconds": 37.4810625,
+        "total_hours": 0.01041140625,
+        "mean_seconds": 4.6851328125,
+        "median_seconds": 4.71925,
+        "p5_seconds": 2.73896875,
+        "p25_seconds": 3.1020937500000003,
+        "p75_seconds": 5.3116875,
+        "p95_seconds": 7.475612499999999
+      }
+    ],
+    "negative_metrics": [
+      {
+        "domain": "crowd",
+        "split": "test",
+        "negative_utterances_rule": 9893,
+        "missing_transcription_negatives": 98,
+        "usable_text_verified_negatives": 9795,
+        "negative_hours_rule": 11.028782899305556,
+        "negative_hours": 10.942316597222222,
+        "mean_seconds": 4.021678381827463,
+        "median_seconds": 3.66,
+        "p5_seconds": 1.903625,
+        "p95_seconds": 7.261856249999995,
+        "zero_fa_95pct_upper_bound_per_hour": 0.27416497899188635
+      },
+      {
+        "domain": "crowd",
+        "split": "train",
+        "negative_utterances_rule": 7909,
+        "missing_transcription_negatives": 0,
+        "usable_text_verified_negatives": 7909,
+        "negative_hours_rule": 8.82359140625,
+        "negative_hours": 8.82359140625,
+        "mean_seconds": 4.0163015630926795,
+        "median_seconds": 3.668375,
+        "p5_seconds": 1.834,
+        "p95_seconds": 7.308324999999993,
+        "zero_fa_95pct_upper_bound_per_hour": 0.33999761116261745
+      },
+      {
+        "domain": "crowd",
+        "split": "validation",
+        "negative_utterances_rule": 788,
+        "missing_transcription_negatives": 0,
+        "usable_text_verified_negatives": 788,
+        "negative_hours_rule": 0.8918922569444444,
+        "negative_hours": 0.8918922569444444,
+        "mean_seconds": 4.074634676395939,
+        "median_seconds": 3.718,
+        "p5_seconds": 1.953540625,
+        "p95_seconds": 7.531999999999998,
+        "zero_fa_95pct_upper_bound_per_hour": 3.3636349868960336
+      },
+      {
+        "domain": "farfield",
+        "split": "test",
+        "negative_utterances_rule": 1908,
+        "missing_transcription_negatives": 1,
+        "usable_text_verified_negatives": 1907,
+        "negative_hours_rule": 1.397194826388889,
+        "negative_hours": 1.3971670486111112,
+        "mean_seconds": 2.637546604614578,
+        "median_seconds": 2.3539375,
+        "p5_seconds": 1.25893125,
+        "p95_seconds": 4.947912499999999,
+        "zero_fa_95pct_upper_bound_per_hour": 2.1472020850922764
+      },
+      {
+        "domain": "farfield",
+        "split": "train",
+        "negative_utterances_rule": 9483,
+        "missing_transcription_negatives": 0,
+        "usable_text_verified_negatives": 9483,
+        "negative_hours_rule": 10.179407517361112,
+        "negative_hours": 10.179407517361112,
+        "mean_seconds": 3.8643748879573976,
+        "median_seconds": 3.495375,
+        "p5_seconds": 2.2453187499999996,
+        "p95_seconds": 6.68936875,
+        "zero_fa_95pct_upper_bound_per_hour": 0.2947126338034371
+      },
+      {
+        "domain": "farfield",
+        "split": "validation",
+        "negative_utterances_rule": 925,
+        "missing_transcription_negatives": 0,
+        "usable_text_verified_negatives": 925,
+        "negative_hours_rule": 1.0070205034722222,
+        "negative_hours": 1.0070205034722222,
+        "mean_seconds": 3.9192149324324324,
+        "median_seconds": 3.553625,
+        "p5_seconds": 2.223025,
+        "p95_seconds": 6.972175,
+        "zero_fa_95pct_upper_bound_per_hour": 2.9790853211587587
+      }
+    ],
+    "fa_hour_resolution": [
+      {
+        "corpus_domain_split": "Golos HF/crowd/test",
+        "domain": "crowd",
+        "split": "test",
+        "negative_hours": 10.942316597222222,
+        "three_over_t": 0.27416497899188635,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/crowd/train",
+        "domain": "crowd",
+        "split": "train",
+        "negative_hours": 8.82359140625,
+        "three_over_t": 0.33999761116261745,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/crowd/validation",
+        "domain": "crowd",
+        "split": "validation",
+        "negative_hours": 0.8918922569444444,
+        "three_over_t": 3.3636349868960336,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/farfield/test",
+        "domain": "farfield",
+        "split": "test",
+        "negative_hours": 1.3971670486111112,
+        "three_over_t": 2.1472020850922764,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/farfield/train",
+        "domain": "farfield",
+        "split": "train",
+        "negative_hours": 10.179407517361112,
+        "three_over_t": 0.2947126338034371,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/farfield/validation",
+        "domain": "farfield",
+        "split": "validation",
+        "negative_hours": 1.0070205034722222,
+        "three_over_t": 2.9790853211587587,
+        "interpretation": "0 observed FA implies only an approximate 95% upper bound of 3/T"
+      },
+      {
+        "corpus_domain_split": "Golos HF/crowd/all audited splits",
+        "domain": "crowd",
+        "split": "all",
+        "negative_hours": 20.657800260416664,
+        "three_over_t": 0.14522359409914687,
+        "interpretation": "capacity only; train/validation rows must not be reused as final evaluation"
+      },
+      {
+        "corpus_domain_split": "Golos HF/farfield/all audited splits",
+        "domain": "farfield",
+        "split": "all",
+        "negative_hours": 12.583595069444446,
+        "three_over_t": 0.23840563713660942,
+        "interpretation": "capacity only; train/validation rows must not be reused as final evaluation"
+      }
+    ],
+    "missing_transcriptions": 99,
+    "audio_header_schema_counts": [
+      {
+        "sample_rate": 16000,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "audio_format": 1,
+        "data_offset": 78,
+        "rows": 31199
+      }
+    ],
+    "duplicates": {
+      "within_split": {
+        "crowd/test": {
+          "duplicate_transcript_groups": 155,
+          "utterances_in_duplicate_groups": 415,
+          "extra_rows_beyond_first": 260
+        },
+        "crowd/train": {
+          "duplicate_transcript_groups": 128,
+          "utterances_in_duplicate_groups": 321,
+          "extra_rows_beyond_first": 193
+        },
+        "crowd/validation": {
+          "duplicate_transcript_groups": 1,
+          "utterances_in_duplicate_groups": 2,
+          "extra_rows_beyond_first": 1
+        },
+        "farfield/test": {
+          "duplicate_transcript_groups": 266,
+          "utterances_in_duplicate_groups": 778,
+          "extra_rows_beyond_first": 512
+        },
+        "farfield/train": {
+          "duplicate_transcript_groups": 259,
+          "utterances_in_duplicate_groups": 560,
+          "extra_rows_beyond_first": 301
+        },
+        "farfield/validation": {
+          "duplicate_transcript_groups": 5,
+          "utterances_in_duplicate_groups": 10,
+          "extra_rows_beyond_first": 5
+        }
+      },
+      "cross_split": {
+        "crowd": {
+          "transcript_groups_present_in_multiple_splits": 264,
+          "utterances_in_cross_split_groups": 822
+        },
+        "farfield": {
+          "transcript_groups_present_in_multiple_splits": 67,
+          "utterances_in_cross_split_groups": 160
+        }
+      },
+      "recording_references": {
+        "total_rows": 31199,
+        "unique_synthetic_utterance_ids": 31199,
+        "unique_stable_row_references": 31199,
+        "full_corpus_audio_hashes_available": false,
+        "conclusion": "same-recording duplication cannot be verified without full waveforms/original recording IDs"
+      }
+    },
+    "speaker_id_available": false,
+    "session_id_available": false,
+    "device_metadata_available": false,
+    "published_full_official_inventory_not_text_audited": {
+      "crowd_train_utterances": 979796,
+      "crowd_train_hours": 1095.0,
+      "crowd_test_utterances": 9994,
+      "crowd_test_hours": 11.2,
+      "farfield_train_utterances": 124003,
+      "farfield_train_hours": 132.4,
+      "farfield_test_utterances": 1916,
+      "farfield_test_hours": 1.4,
+      "source": "https://www.openslr.org/114/"
+    }
+  },
+  "mswc": {
+    "language_id": "ru",
+    "language": "Russian",
+    "number_of_keywords": 15900,
+    "metadata_keyword_count": 15900,
+    "target_exists": false,
+    "target_clip_count": 0,
+    "download_russian_audio": "NO",
+    "split_diagnostics": {
+      "total_rows": 484363,
+      "invalid_rows": 0,
+      "speaker_counts": {
+        "test": 833,
+        "dev": 827,
+        "train": 829
+      },
+      "speaker_overlap_counts": {
+        "dev__test": 811,
+        "dev__train": 778,
+        "test__train": 786
+      }
+    },
+    "metadata_url": "https://mswc.mlcommons-storage.org/metadata.json.gz",
+    "metadata_size_bytes": 107754307,
+    "metadata_sha256": "9aeed163514f5a6bfbf2b5c88187be6a8c82af025bafa48af2a4ef30fdf52a1b",
+    "splits_url": "https://mswc.mlcommons-storage.org/splits/ru.tar.gz",
+    "splits_size_bytes": 26170935,
+    "splits_sha256": "f076d6e56a18709814ec859bcbc2fdc1f97a580ea6dd641cd45b80c035ddbf76"
+  },
+  "audio_spotcheck": {
+    "prepared_samples": 24,
+    "downloaded_samples": 24,
+    "manually_reviewed_samples": 24,
+    "status_counts": {
+      "PRESENT": 24,
+      "ABSENT": 0,
+      "UNCERTAIN": 0,
+      "TRUNCATED": 0
+    },
+    "verification_status": "PRESENT_24_OF_24",
+    "waveform_target_presence_confirmed": true,
+    "scope": "representative samples only; remaining 269 transcript-positive utterances were not manually reviewed",
+    "manual_review_artifact": "reports/alisa_audio_manual_review.csv"
+  },
+  "keyword_decision": {
+    "target": "алиса",
+    "target_retained": true,
+    "fallback_keyword_required": false,
+    "mswc_russian_target_clips": 0,
+    "download_mswc_russian_audio": "NO"
+  },
+  "phase1a_dataset_design": {
+    "domain": "farfield",
+    "source": "bond005/sberdevices_golos_100h_farfield",
+    "seed": "miniwakeword-phase1a-v1",
+    "positive_split_seed": "miniwakeword-phase1a-positive-v2",
+    "source_positive_counts": {
+      "train": 87,
+      "validation": 8,
+      "test": 8
+    },
+    "manifests": {
+      "train": {
+        "path": "data/splits/train_ids.txt",
+        "utterances": 4770,
+        "positive_utterances": 65,
+        "negative_utterances": 4705,
+        "hours": 5.114482604166667,
+        "positive_hours": 0.08074637152777778,
+        "negative_hours": 5.033736232638889,
+        "positive_origin_counts": {
+          "train": 57,
+          "validation": 8
+        }
+      },
+      "validation": {
+        "path": "data/splits/val_ids.txt",
+        "utterances": 944,
+        "positive_utterances": 19,
+        "negative_utterances": 925,
+        "hours": 1.031362204861111,
+        "positive_hours": 0.024341701388888887,
+        "negative_hours": 1.0070205034722222,
+        "positive_origin_counts": {
+          "train": 19
+        },
+        "frr_step": 0.05263157894736842,
+        "wilson_95pct_zero_false_rejects": [
+          0.0,
+          0.16817922405261626
+        ]
+      },
+      "positive_test": {
+        "path": "data/splits/test_positive_ids.txt",
+        "utterances": 19,
+        "positive_utterances": 19,
+        "negative_utterances": 0,
+        "hours": 0.026204739583333334,
+        "positive_origin_counts": {
+          "train": 11,
+          "test": 8
+        },
+        "frr_step": 0.05263157894736842,
+        "wilson_95pct_zero_false_rejects": [
+          0.0,
+          0.16817922405261626
+        ]
+      },
+      "fa_negative_holdout": {
+        "path": "data/splits/fa_negative_ids.txt",
+        "utterances": 6543,
+        "positive_utterances": 0,
+        "negative_utterances": 6543,
+        "hours": 6.396365520833333,
+        "upstream_train_utterances": 4638,
+        "upstream_train_hours": 5.000113263888888,
+        "official_test_utterances": 1905,
+        "official_test_hours": 1.3962522569444444,
+        "zero_event_95pct_upper_bound_fa_per_hour": 0.46901634846051654
+      },
+      "confusable": {
+        "path": "data/splits/confusable_ids.txt",
+        "utterances": 53,
+        "positive_utterances": 0,
+        "negative_utterances": 53,
+        "hours": 0.06164097222222222,
+        "acoustic_confusability_established": false
+      }
+    },
+    "cross_manifest_utterance_overlap": 0,
+    "cross_manifest_normalized_transcript_overlap": 0,
+    "transcript_disjointness_required": false,
+    "recording_disjoint_verified_beyond_unique_source_rows": false,
+    "speaker_disjoint_verified": false,
+    "speaker_session_metadata_available": false
+  },
+  "invariants": [
+    "one source utterance belongs to exactly one Phase 1A manifest",
+    "split assignment happens before slicing or augmentation",
+    "all derived clips and augmentations inherit the source utterance split",
+    "synthetic/augmented positives must never enter validation, test, or FA/hour evaluation",
+    "model and threshold selection use validation only",
+    "positive test, FA holdout, and confusable set are not used for model or threshold selection",
+    "same transcript is not treated as proof of same recording"
+  ]
+}

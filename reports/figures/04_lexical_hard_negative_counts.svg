@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#172033}.title{font-size:24px;font-weight:700}.axis{font-size:12px;fill:#536078}.value{font-size:12px;font-weight:600}.grid{stroke:#dfe5ec;stroke-width:1}.axisline{stroke:#7d899d;stroke-width:1.2}</style>
+<text x="60" y="38" class="title">Lexical/spelling hard-negative candidate counts</text>
+<line x1="80" y1="435.0" x2="1070" y2="435.0" class="grid"/>
+<text x="70" y="439.0" text-anchor="end" class="axis">0</text>
+<line x1="80" y1="363.0" x2="1070" y2="363.0" class="grid"/>
+<text x="70" y="367.0" text-anchor="end" class="axis">4</text>
+<line x1="80" y1="291.0" x2="1070" y2="291.0" class="grid"/>
+<text x="70" y="295.0" text-anchor="end" class="axis">9</text>
+<line x1="80" y1="219.0" x2="1070" y2="219.0" class="grid"/>
+<text x="70" y="223.0" text-anchor="end" class="axis">13</text>
+<line x1="80" y1="147.0" x2="1070" y2="147.0" class="grid"/>
+<text x="70" y="151.0" text-anchor="end" class="axis">18</text>
+<line x1="80" y1="75.0" x2="1070" y2="75.0" class="grid"/>
+<text x="70" y="79.0" text-anchor="end" class="axis">22</text>
+<rect x="94.8" y="75.0" width="52.8" height="360.0" rx="3" fill="#7a5195"/>
+<text x="121.2" y="87.0" text-anchor="middle" class="value">22</text>
+<text x="121.2" y="453" text-anchor="end" transform="rotate(-35 121.2 453)" class="axis">алексей</text>
+<rect x="177.3" y="91.4" width="52.8" height="343.6" rx="3" fill="#7a5195"/>
+<text x="203.8" y="87.0" text-anchor="middle" class="value">21</text>
+<text x="203.8" y="453" text-anchor="end" transform="rotate(-35 203.8 453)" class="axis">альфа</text>
+<rect x="259.9" y="255.0" width="52.8" height="180.0" rx="3" fill="#7a5195"/>
+<text x="286.2" y="248.0" text-anchor="middle" class="value">11</text>
+<text x="286.2" y="453" text-anchor="end" transform="rotate(-35 286.2 453)" class="axis">галина</text>
+<rect x="342.4" y="255.0" width="52.8" height="180.0" rx="3" fill="#7a5195"/>
+<text x="368.8" y="248.0" text-anchor="middle" class="value">11</text>
+<text x="368.8" y="453" text-anchor="end" transform="rotate(-35 368.8 453)" class="axis">хасиса</text>
+<rect x="424.9" y="304.1" width="52.8" height="130.9" rx="3" fill="#7a5195"/>
+<text x="451.2" y="297.1" text-anchor="middle" class="value">8</text>
+<text x="451.2" y="453" text-anchor="end" transform="rotate(-35 451.2 453)" class="axis">алена</text>
+<rect x="507.4" y="304.1" width="52.8" height="130.9" rx="3" fill="#7a5195"/>
+<text x="533.8" y="297.1" text-anchor="middle" class="value">8</text>
+<text x="533.8" y="453" text-anchor="end" transform="rotate(-35 533.8 453)" class="axis">лига</text>
+<rect x="589.9" y="304.1" width="52.8" height="130.9" rx="3" fill="#7a5195"/>
+<text x="616.2" y="297.1" text-anchor="middle" class="value">8</text>
+<text x="616.2" y="453" text-anchor="end" transform="rotate(-35 616.2 453)" class="axis">улица</text>
+<rect x="672.4" y="336.8" width="52.8" height="98.2" rx="3" fill="#7a5195"/>
+<text x="698.8" y="329.8" text-anchor="middle" class="value">6</text>
+<text x="698.8" y="453" text-anchor="end" transform="rotate(-35 698.8 453)" class="axis">лица</text>
+<rect x="754.9" y="353.2" width="52.8" height="81.8" rx="3" fill="#7a5195"/>
+<text x="781.2" y="346.2" text-anchor="middle" class="value">5</text>
+<text x="781.2" y="453" text-anchor="end" transform="rotate(-35 781.2 453)" class="axis">криса</text>
+<rect x="837.4" y="353.2" width="52.8" height="81.8" rx="3" fill="#7a5195"/>
+<text x="863.8" y="346.2" text-anchor="middle" class="value">5</text>
+<text x="863.8" y="453" text-anchor="end" transform="rotate(-35 863.8 453)" class="axis">лариса</text>
+<rect x="919.9" y="353.2" width="52.8" height="81.8" rx="3" fill="#7a5195"/>
+<text x="946.2" y="346.2" text-anchor="middle" class="value">5</text>
+<text x="946.2" y="453" text-anchor="end" transform="rotate(-35 946.2 453)" class="axis">али</text>
+<rect x="1002.4" y="369.5" width="52.8" height="65.5" rx="3" fill="#7a5195"/>
+<text x="1028.8" y="362.5" text-anchor="middle" class="value">4</text>
+<text x="1028.8" y="453" text-anchor="end" transform="rotate(-35 1028.8 453)" class="axis">олива</text>
+<line x1="80" y1="435" x2="1070" y2="435" class="axisline"/>
+<text x="20" y="255.0" transform="rotate(-90 20 255.0)" text-anchor="middle" class="axis">token occurrences in target-free utterances</text>
+</svg>
