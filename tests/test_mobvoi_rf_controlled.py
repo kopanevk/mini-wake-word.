@@ -1,8 +1,14 @@
 from __future__ import annotations
 
-import unittest
+import argparse
+import copy
+from contextlib import redirect_stdout
+import io
+import json
 from pathlib import Path
 import tempfile
+import unittest
+from unittest import mock
 import wave
 
 import torch
@@ -10,7 +16,7 @@ import numpy as np
 
 from miniwakeword.evaluation import PostprocessConfig
 from miniwakeword.frontend import FrontendConfig, FrontendStats
-from miniwakeword.kanal_controlled import write_jsonl
+from miniwakeword.kanal_controlled import write_json, write_jsonl
 from miniwakeword.mobvoi_cache import (
     FeatureCache,
     RepresentationConfig,
@@ -31,12 +37,21 @@ from miniwakeword.mobvoi_metrics import (
 )
 from miniwakeword.mobvoi_rf_controlled import (
     BoundaryAuditConfig,
+    EXPERIMENT_ID,
     MobvoiModelConfig,
     MobvoiTrainingConfig,
     NoValidRFSchedule,
     ORIGINAL_DILATIONS,
+    PREVIOUS_EXPERIMENT_ID,
+    PREVIOUS_PROTOCOL_STATUS,
+    PROTOCOL_VERSION,
     RFControlledCausalKWS,
     RF_MENU,
+    TRAINING_SEEDS,
+    V1_RF_MENU,
+    V1_TRAIN_ACTIVE_P90_SECONDS,
+    V2_RF_MENU_EXTENSION,
+    amend_v1_protocol,
     analytical_input_frames,
     causal_perturbation_checks,
     duration_diagnostic_partition,
@@ -44,11 +59,13 @@ from miniwakeword.mobvoi_rf_controlled import (
     fixed_window_ms_from_train_positive_durations,
     input_lag_support,
     model_arm_summary,
+    protocol_amendment_metadata,
     schedule_is_gap_free,
     select_long_rf_schedule,
     waveform_span_ms,
 )
 from miniwakeword.mobvoi_training import FixedBalancedSampler, classify_run_health
+from scripts import prepare_mobvoi_rf_controlled as prepare_mobvoi
 
 
 class MobvoiRFControlledTests(unittest.TestCase):
@@ -69,6 +86,64 @@ class MobvoiRFControlledTests(unittest.TestCase):
             temporal_logits=np.asarray(logits, dtype=np.float32),
         )
 
+    @staticmethod
+    def _stopped_v1_protocol() -> dict[str, object]:
+        training = MobvoiTrainingConfig()
+        v2_decision = select_long_rf_schedule(V1_TRAIN_ACTIVE_P90_SECONDS)
+        decision = {
+            key: value
+            for key, value in v2_decision.items()
+            if key not in {"candidate_menu", "chosen_dilations", "chosen_waveform_span_ms"}
+        }
+        decision["candidate_menu"] = [
+            {
+                "dilations": list(dilations),
+                "waveform_span_ms": waveform_span_ms(dilations),
+                "gap_free": schedule_is_gap_free(dilations),
+                "passes_bounds": False,
+            }
+            for dilations, _ in V1_RF_MENU
+        ]
+        decision["chosen_dilations"] = None
+        decision["chosen_waveform_span_ms"] = None
+        return {
+            "experiment_id": PREVIOUS_EXPERIMENT_ID,
+            "status": PREVIOUS_PROTOCOL_STATUS,
+            "training": {
+                **training.as_dict(),
+                "optimizer": "AdamW",
+                "seeds": list(TRAINING_SEEDS),
+                "exact_runs": 6,
+                "run_order": [
+                    {"arm": arm, "seed": seed}
+                    for arm in ("ORIGINAL_RF", "LONG_RF")
+                    for seed in TRAINING_SEEDS
+                ],
+            },
+            "arms": {
+                "ORIGINAL_RF": model_arm_summary(ORIGINAL_DILATIONS),
+                "LONG_RF": None,
+            },
+            "train_only_design_inputs": {
+                "representation_decision": {
+                    "kind": "natural_clips",
+                    "fixed_window_ms": None,
+                },
+                "rf_design": {
+                    "status": "STOP_NO_VALID_LONG_RF_SCHEDULE",
+                    "error": "no pre-registered v1 candidate",
+                    **decision,
+                },
+            },
+            "test_policy": {
+                "sealed": True,
+                "metadata_used_for_integrity_only": True,
+                "audio_materialized": False,
+                "model_evaluation": False,
+            },
+            "data_marker": "must-survive-byte-for-byte-in-memory",
+        }
+
     def test_arm_architecture_and_compute_are_exactly_equal(self) -> None:
         original = model_arm_summary(ORIGINAL_DILATIONS)
         for dilations, _ in RF_MENU:
@@ -83,8 +158,25 @@ class MobvoiRFControlledTests(unittest.TestCase):
     def test_declared_rf_menu_matches_programmatic_rf(self) -> None:
         self.assertEqual(analytical_input_frames(ORIGINAL_DILATIONS), 59)
         self.assertEqual(waveform_span_ms(ORIGINAL_DILATIONS), 605.0)
-        for dilations, declared_ms in RF_MENU:
-            self.assertEqual(waveform_span_ms(dilations), declared_ms)
+        expected_spans = {
+            (1, 2, 8): 925.0,
+            (1, 3, 8): 1_005.0,
+            (1, 3, 9): 1_085.0,
+            (1, 3, 10): 1_165.0,
+            (1, 4, 10): 1_245.0,
+            (1, 4, 11): 1_325.0,
+            (1, 4, 12): 1_405.0,
+            (1, 4, 13): 1_485.0,
+            (1, 5, 13): 1_565.0,
+            (1, 5, 14): 1_645.0,
+            (1, 5, 15): 1_725.0,
+            (1, 5, 16): 1_805.0,
+        }
+        self.assertEqual(dict(RF_MENU), expected_spans)
+        self.assertEqual(
+            {dilations: waveform_span_ms(dilations) for dilations, _ in RF_MENU},
+            expected_spans,
+        )
 
     def test_every_registered_schedule_is_gap_free(self) -> None:
         for dilations in (ORIGINAL_DILATIONS, *(item[0] for item in RF_MENU)):
@@ -139,7 +231,7 @@ class MobvoiRFControlledTests(unittest.TestCase):
         self.assertEqual(selected["chosen_dilations"], [1, 3, 9])
         self.assertEqual(selected["lower_bound_ms"], 1_070.0)
         with self.assertRaises(NoValidRFSchedule) as stopped:
-            select_long_rf_schedule(1.350)
+            select_long_rf_schedule(1.636)
         self.assertEqual(len(stopped.exception.decision["candidate_menu"]), len(RF_MENU))
         self.assertFalse(
             any(
@@ -147,6 +239,197 @@ class MobvoiRFControlledTests(unittest.TestCase):
                 for candidate in stopped.exception.decision["candidate_menu"]
             )
         )
+
+    def test_v2_extension_is_exact_gap_free_and_v1_is_unchanged(self) -> None:
+        self.assertEqual(
+            V1_RF_MENU,
+            (
+                ((1, 2, 8), 925.0),
+                ((1, 3, 8), 1_005.0),
+                ((1, 3, 9), 1_085.0),
+                ((1, 3, 10), 1_165.0),
+                ((1, 4, 10), 1_245.0),
+                ((1, 4, 11), 1_325.0),
+                ((1, 4, 12), 1_405.0),
+            ),
+        )
+        self.assertEqual(
+            V2_RF_MENU_EXTENSION,
+            (
+                ((1, 4, 13), 1_485.0),
+                ((1, 5, 13), 1_565.0),
+                ((1, 5, 14), 1_645.0),
+                ((1, 5, 15), 1_725.0),
+                ((1, 5, 16), 1_805.0),
+            ),
+        )
+        self.assertEqual(RF_MENU, V1_RF_MENU + V2_RF_MENU_EXTENSION)
+        for dilations, declared_span_ms in V2_RF_MENU_EXTENSION:
+            self.assertEqual(dilations[0], 1)
+            self.assertEqual(waveform_span_ms(dilations), declared_span_ms)
+            self.assertTrue(schedule_is_gap_free(dilations))
+            self.assertEqual(
+                input_lag_support(dilations),
+                frozenset(range(analytical_input_frames(dilations))),
+            )
+
+    def test_v2_amended_bounds_and_expected_selection(self) -> None:
+        selected = select_long_rf_schedule(V1_TRAIN_ACTIVE_P90_SECONDS)
+        self.assertEqual(selected["lower_bound_ms"], 1_542.0)
+        self.assertEqual(selected["upper_bound_ms"], 1_772.0)
+        self.assertEqual(selected["chosen_dilations"], [1, 5, 13])
+        self.assertEqual(selected["chosen_waveform_span_ms"], 1_565.0)
+        passing = [
+            candidate
+            for candidate in selected["candidate_menu"]
+            if candidate["passes_bounds"]
+        ]
+        self.assertEqual(passing[0]["dilations"], [1, 5, 13])
+        self.assertEqual(
+            selected["chosen_waveform_span_ms"],
+            min(float(candidate["waveform_span_ms"]) for candidate in passing),
+        )
+
+    def test_long_rf_bounds_are_inclusive(self) -> None:
+        lower_boundary = select_long_rf_schedule(1.395)
+        self.assertEqual(lower_boundary["lower_bound_ms"], 1_565.0)
+        self.assertEqual(lower_boundary["chosen_dilations"], [1, 5, 13])
+
+        upper_boundary = select_long_rf_schedule(0.525)
+        self.assertEqual(upper_boundary["upper_bound_ms"], 925.0)
+        self.assertEqual(upper_boundary["chosen_dilations"], [1, 2, 8])
+
+        just_above_lower = select_long_rf_schedule(1.395001)
+        self.assertEqual(just_above_lower["chosen_dilations"], [1, 5, 14])
+        with self.assertRaises(NoValidRFSchedule):
+            select_long_rf_schedule(1.635001)
+
+    def test_v2_amendment_metadata_records_pre_gradient_stop_and_scope(self) -> None:
+        amendment = protocol_amendment_metadata()
+        self.assertEqual(EXPERIMENT_ID, "mobvoi-rf-controlled-v2")
+        self.assertEqual(PROTOCOL_VERSION, "v2")
+        self.assertEqual(amendment["from_status"], PREVIOUS_PROTOCOL_STATUS)
+        self.assertEqual(PREVIOUS_PROTOCOL_STATUS, "STOPPED_BEFORE_GRADIENTS")
+        self.assertFalse(amendment["v1_gradients_started"])
+        self.assertFalse(amendment["dev_read_for_amendment"])
+        self.assertFalse(amendment["test_read_for_amendment"])
+        self.assertTrue(amendment["test_remains_sealed"])
+        self.assertEqual(amendment["v1_allowed_long_rf_ms"], [1_542.0, 1_772.0])
+        self.assertEqual(amendment["v1_menu_max"]["waveform_span_ms"], 1_405.0)
+        self.assertEqual(
+            amendment["v2_resolution_of_v1_train_audit"],
+            {
+                "selection_rule": "shortest gap-free candidate inside inclusive bounds",
+                "chosen_dilations": [1, 5, 13],
+                "chosen_waveform_span_ms": 1_565.0,
+            },
+        )
+        self.assertEqual(
+            [item["dilations"] for item in amendment["added_long_rf_candidates"]],
+            [list(dilations) for dilations, _ in V2_RF_MENU_EXTENSION],
+        )
+
+    def test_v1_protocol_amendment_changes_only_registered_protocol_fields(self) -> None:
+        v1 = self._stopped_v1_protocol()
+        before = copy.deepcopy(v1)
+        amended = amend_v1_protocol(v1, v1_protocol_sha256="a" * 64)
+
+        self.assertEqual(v1, before)
+        self.assertEqual(amended["experiment_id"], EXPERIMENT_ID)
+        self.assertEqual(amended["version"], PROTOCOL_VERSION)
+        self.assertEqual(amended["status"], "FROZEN_AWAITING_CACHE_AND_COMPUTE_BENCHMARK")
+        self.assertEqual(amended["training"], before["training"])
+        self.assertEqual(amended["test_policy"], before["test_policy"])
+        self.assertEqual(amended["data_marker"], before["data_marker"])
+        self.assertEqual(amended["arms"]["ORIGINAL_RF"], before["arms"]["ORIGINAL_RF"])
+        self.assertEqual(amended["arms"]["LONG_RF"]["dilations"], [1, 5, 13])
+        self.assertEqual(
+            amended["arms"]["LONG_RF"]["receptive_field"]["waveform_span_ms"],
+            1_565.0,
+        )
+        rf = amended["train_only_design_inputs"]["rf_design"]
+        self.assertEqual(
+            rf["selection_rule"],
+            "shortest gap-free candidate inside inclusive bounds",
+        )
+        self.assertEqual(rf["chosen_dilations"], [1, 5, 13])
+        self.assertEqual(amended["amendment"]["v1_protocol_sha256"], "a" * 64)
+
+    def test_v1_protocol_amendment_rejects_non_frozen_or_unsealed_input(self) -> None:
+        for mutation in ("status", "p90", "menu", "training", "test"):
+            with self.subTest(mutation=mutation):
+                v1 = self._stopped_v1_protocol()
+                if mutation == "status":
+                    v1["status"] = "READY_FOR_EXACTLY_SIX_RUNS"
+                elif mutation == "p90":
+                    v1["train_only_design_inputs"]["rf_design"][
+                        "combined_train_active_p90_seconds"
+                    ] = 1.371
+                elif mutation == "menu":
+                    v1["train_only_design_inputs"]["rf_design"]["candidate_menu"].pop()
+                elif mutation == "training":
+                    v1["training"]["optimizer_steps"] = 19_999
+                else:
+                    v1["test_policy"]["sealed"] = False
+                with self.assertRaises(ValueError):
+                    amend_v1_protocol(v1, v1_protocol_sha256="b" * 64)
+
+        with self.assertRaises(ValueError):
+            amend_v1_protocol(self._stopped_v1_protocol(), v1_protocol_sha256="NOT-A-HASH")
+
+    def test_amend_v2_cli_round_trip_reads_only_v1_protocol(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "mobvoi_rf_controlled"
+            v1_path = output / "protocol.json"
+            v1 = self._stopped_v1_protocol()
+            v1["source_sha256"] = prepare_mobvoi._current_source_sha256()
+            write_json(v1_path, v1)
+            v1_bytes = v1_path.read_bytes()
+
+            forbidden = (
+                "load_official_metadata",
+                "audit_metadata",
+                "audit_train_audio",
+                "development_manifest_rows",
+            )
+            patches = [
+                mock.patch.object(
+                    prepare_mobvoi,
+                    name,
+                    side_effect=AssertionError(f"amend-v2 called forbidden data reader {name}"),
+                )
+                for name in forbidden
+            ]
+            for patcher in patches:
+                patcher.start()
+            try:
+                with redirect_stdout(io.StringIO()):
+                    prepare_mobvoi.command_amend_v2(
+                        argparse.Namespace(output=output, v1_protocol=v1_path)
+                    )
+            finally:
+                for patcher in reversed(patches):
+                    patcher.stop()
+
+            snapshot = output / "integrity" / "protocol_v1_stopped_before_gradients.json"
+            self.assertEqual(snapshot.read_bytes(), v1_bytes)
+            amended = json.loads(v1_path.read_text(encoding="utf-8"))
+            self.assertEqual(amended["version"], "v2")
+            self.assertEqual(amended["arms"]["LONG_RF"]["dilations"], [1, 5, 13])
+            self.assertEqual(
+                amended["amendment"]["v1_protocol_snapshot_sha256"],
+                amended["amendment"]["v1_protocol_sha256"],
+            )
+            self.assertTrue(amended["test_policy"]["sealed"])
+
+    def test_v2_train_audit_is_disabled_before_any_data_read(self) -> None:
+        with mock.patch.object(
+            prepare_mobvoi,
+            "load_official_metadata",
+            side_effect=AssertionError("TRAIN/DEV/TEST metadata must not be read"),
+        ):
+            with self.assertRaisesRegex(RuntimeError, "amendment-only"):
+                prepare_mobvoi.command_train_audit(argparse.Namespace())
 
     def test_boundary_decisions_are_deterministic_and_frozen(self) -> None:
         self.assertEqual(MobvoiTrainingConfig().warmup_steps, 750)

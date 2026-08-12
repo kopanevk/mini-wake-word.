@@ -1,8 +1,8 @@
-"""Frozen components for the pre-registered ``mobvoi-rf-controlled-v1`` track.
+"""Frozen components for the amended ``mobvoi-rf-controlled-v2`` track.
 
 The module deliberately separates TRAIN-only design decisions from DEV model
 selection.  It reuses the existing causal Conv1D implementation and changes
-only the three block dilations in the LONG_RF arm.
+only the pre-gradient LONG_RF candidate menu relative to v1.
 """
 
 from __future__ import annotations
@@ -21,9 +21,12 @@ import torch
 from .models.baseline import CausalKWSBaseline, compute_receptive_field
 
 
-EXPERIMENT_ID = "mobvoi-rf-controlled-v1"
+EXPERIMENT_ID = "mobvoi-rf-controlled-v2"
+PROTOCOL_VERSION = "v2"
+PREVIOUS_EXPERIMENT_ID = "mobvoi-rf-controlled-v1"
+PREVIOUS_PROTOCOL_STATUS = "STOPPED_BEFORE_GRADIENTS"
 ORIGINAL_DILATIONS = (1, 2, 4)
-RF_MENU: tuple[tuple[tuple[int, int, int], float], ...] = (
+V1_RF_MENU: tuple[tuple[tuple[int, int, int], float], ...] = (
     ((1, 2, 8), 925.0),
     ((1, 3, 8), 1_005.0),
     ((1, 3, 9), 1_085.0),
@@ -32,9 +35,18 @@ RF_MENU: tuple[tuple[tuple[int, int, int], float], ...] = (
     ((1, 4, 11), 1_325.0),
     ((1, 4, 12), 1_405.0),
 )
+V2_RF_MENU_EXTENSION: tuple[tuple[tuple[int, int, int], float], ...] = (
+    ((1, 4, 13), 1_485.0),
+    ((1, 5, 13), 1_565.0),
+    ((1, 5, 14), 1_645.0),
+    ((1, 5, 15), 1_725.0),
+    ((1, 5, 16), 1_805.0),
+)
+RF_MENU = V1_RF_MENU + V2_RF_MENU_EXTENSION
 ALLOWED_DILATIONS = frozenset({ORIGINAL_DILATIONS, *(item[0] for item in RF_MENU)})
 TRAINING_SEEDS = (17, 29, 43)
 DET_FA_PER_HOUR = (0.1, 0.5, 1.0, 2.0, 5.0)
+V1_TRAIN_ACTIVE_P90_SECONDS = 1.372
 
 
 class NoValidRFSchedule(RuntimeError):
@@ -193,24 +205,33 @@ def select_long_rf_schedule(active_p90_seconds: float) -> dict[str, object]:
     lower_ms = p90_ms + 150.0 + 20.0
     upper_ms = p90_ms + 400.0
     considered: list[dict[str, object]] = []
-    chosen: tuple[int, int, int] | None = None
     for dilations, declared_span_ms in RF_MENU:
         computed_span_ms = waveform_span_ms(dilations)
         if not math.isclose(computed_span_ms, declared_span_ms, rel_tol=0.0, abs_tol=1e-9):
             raise RuntimeError(f"RF menu declaration is wrong for {dilations}")
         gap_free = schedule_is_gap_free(dilations)
-        passes = gap_free and declared_span_ms >= lower_ms and declared_span_ms <= upper_ms
+        passes = gap_free and computed_span_ms >= lower_ms and computed_span_ms <= upper_ms
         considered.append(
             {
                 "dilations": list(dilations),
-                "waveform_span_ms": declared_span_ms,
+                "waveform_span_ms": computed_span_ms,
                 "gap_free": gap_free,
                 "passes_bounds": passes,
             }
         )
-        if chosen is None and passes:
-            chosen = dilations
+    passing = [candidate for candidate in considered if candidate["passes_bounds"]]
+    shortest = min(
+        passing,
+        key=lambda candidate: float(candidate["waveform_span_ms"]),
+        default=None,
+    )
+    chosen = (
+        None
+        if shortest is None
+        else tuple(int(value) for value in shortest["dilations"])
+    )
     decision = {
+        "selection_rule": "shortest gap-free candidate inside inclusive bounds",
         "combined_train_active_p90_seconds": active_p90_seconds,
         "lower_bound_ms": lower_ms,
         "upper_bound_ms": upper_ms,
@@ -221,6 +242,193 @@ def select_long_rf_schedule(active_p90_seconds: float) -> dict[str, object]:
     if chosen is None:
         raise NoValidRFSchedule(decision)
     return decision
+
+
+def protocol_amendment_metadata() -> dict[str, object]:
+    """Return the frozen, pre-gradient v1 -> v2 amendment record."""
+    v2_resolution = select_long_rf_schedule(V1_TRAIN_ACTIVE_P90_SECONDS)
+    v1_lower_ms = float(v2_resolution["lower_bound_ms"])
+    v1_upper_ms = float(v2_resolution["upper_bound_ms"])
+    v1_menu_max_ms = waveform_span_ms(V1_RF_MENU[-1][0])
+    return {
+        "kind": "pre-gradient protocol amendment",
+        "from_experiment_id": PREVIOUS_EXPERIMENT_ID,
+        "from_version": "v1",
+        "from_status": PREVIOUS_PROTOCOL_STATUS,
+        "v1_status": PREVIOUS_PROTOCOL_STATUS,
+        "v1_gradients_started": False,
+        "v1_dev_read_for_model_or_design": False,
+        "v1_test_sealed": True,
+        "reason": (
+            f"v1 combined TRAIN active-speech p90 was "
+            f"{V1_TRAIN_ACTIVE_P90_SECONDS * 1_000.0:.0f} ms, implying an allowed "
+            f"LONG_RF interval of [{v1_lower_ms:.0f},{v1_upper_ms:.0f}] ms, while "
+            f"the v1 menu ended at the computed {v1_menu_max_ms:.0f} ms span of "
+            "(1,4,12); no v1 candidate was admissible"
+        ),
+        "v1_train_active_p90_ms": V1_TRAIN_ACTIVE_P90_SECONDS * 1_000.0,
+        "v1_allowed_long_rf_ms": [v1_lower_ms, v1_upper_ms],
+        "v1_menu_max": {
+            "dilations": list(V1_RF_MENU[-1][0]),
+            "waveform_span_ms": v1_menu_max_ms,
+        },
+        "v2_resolution_of_v1_train_audit": {
+            "selection_rule": v2_resolution["selection_rule"],
+            "chosen_dilations": v2_resolution["chosen_dilations"],
+            "chosen_waveform_span_ms": v2_resolution["chosen_waveform_span_ms"],
+        },
+        "changed": [
+            "append five fixed schedules to the LONG_RF candidate menu",
+            (
+                "protocol identity/version, derived RF decision and LONG_RF descriptor, "
+                "status, and amendment provenance"
+            ),
+        ],
+        "unchanged": [
+            "official data and splits",
+            "TRAIN-only audits and representation decision",
+            "ORIGINAL_RF (1,2,4)",
+            "model and frontend",
+            "loss, optimizer, fixed-step budget, and run-health rule",
+            "seeds 17/29/43 and exact six-run runner",
+            "dual DEV metric protocol and verdict thresholds",
+        ],
+        "added_long_rf_candidates": [
+            {
+                "dilations": list(dilations),
+                "waveform_span_ms": waveform_span_ms(dilations),
+                "gap_free": schedule_is_gap_free(dilations),
+            }
+            for dilations, _ in V2_RF_MENU_EXTENSION
+        ],
+        "dev_read_for_amendment": False,
+        "test_read_for_amendment": False,
+        "test_remains_sealed": True,
+    }
+
+
+def amend_v1_protocol(
+    v1_protocol: Mapping[str, object],
+    *,
+    v1_protocol_sha256: str,
+) -> dict[str, object]:
+    """Validate and amend a stopped v1 protocol without reading corpus data."""
+    if len(v1_protocol_sha256) != 64 or any(
+        character not in "0123456789abcdef" for character in v1_protocol_sha256
+    ):
+        raise ValueError("v1 protocol SHA-256 must be a lowercase hexadecimal digest")
+    if v1_protocol.get("experiment_id") != PREVIOUS_EXPERIMENT_ID:
+        raise ValueError("amendment input is not mobvoi-rf-controlled-v1")
+    if v1_protocol.get("version") not in (None, "v1"):
+        raise ValueError("amendment input has an unexpected protocol version")
+    if v1_protocol.get("status") != PREVIOUS_PROTOCOL_STATUS:
+        raise ValueError("v1 amendment is allowed only from STOPPED_BEFORE_GRADIENTS")
+
+    training = v1_protocol.get("training")
+    if not isinstance(training, Mapping) or (
+        training.get("seeds") != list(TRAINING_SEEDS) or training.get("exact_runs") != 6
+    ):
+        raise ValueError("v1 training grid is not the frozen 2x3 design")
+    expected_run_order = [
+        {"arm": arm, "seed": seed}
+        for arm in ("ORIGINAL_RF", "LONG_RF")
+        for seed in TRAINING_SEEDS
+    ]
+    if training.get("run_order") != expected_run_order:
+        raise ValueError("v1 run order is not the frozen exact six-run runner order")
+    for field, expected_value in MobvoiTrainingConfig().as_dict().items():
+        if training.get(field) != expected_value:
+            raise ValueError(f"v1 training field {field} is not frozen")
+    if training.get("optimizer") != "AdamW":
+        raise ValueError("v1 optimizer is not the frozen AdamW optimizer")
+    arms = v1_protocol.get("arms")
+    if not isinstance(arms, Mapping) or arms.get("LONG_RF") is not None:
+        raise ValueError("stopped v1 must not already contain a LONG_RF training arm")
+    original = arms.get("ORIGINAL_RF")
+    if not isinstance(original, Mapping) or dict(original) != model_arm_summary(
+        ORIGINAL_DILATIONS
+    ):
+        raise ValueError("v1 ORIGINAL_RF is not the frozen (1,2,4) arm")
+
+    design_inputs = v1_protocol.get("train_only_design_inputs")
+    if not isinstance(design_inputs, Mapping):
+        raise ValueError("v1 protocol lacks frozen TRAIN-only design inputs")
+    rf_design = design_inputs.get("rf_design")
+    if not isinstance(rf_design, Mapping):
+        raise ValueError("v1 protocol lacks its stopped RF decision")
+    expected = {
+        "combined_train_active_p90_seconds": (V1_TRAIN_ACTIVE_P90_SECONDS, 5e-4),
+        "lower_bound_ms": (1_542.0, 0.5),
+        "upper_bound_ms": (1_772.0, 0.5),
+    }
+    for field, (expected_value, tolerance) in expected.items():
+        actual = rf_design.get(field)
+        if not isinstance(actual, (int, float)) or not math.isclose(
+            float(actual), expected_value, rel_tol=0.0, abs_tol=tolerance
+        ):
+            raise ValueError(f"v1 RF field {field} disagrees with the frozen amendment")
+    if rf_design.get("status") != "STOP_NO_VALID_LONG_RF_SCHEDULE":
+        raise ValueError("v1 RF decision does not record its no-candidate stop")
+    if (
+        rf_design.get("chosen_dilations") is not None
+        or rf_design.get("chosen_waveform_span_ms") is not None
+    ):
+        raise ValueError("v1 unexpectedly selected a LONG_RF schedule")
+    candidate_menu = rf_design.get("candidate_menu")
+    if not isinstance(candidate_menu, Sequence) or isinstance(
+        candidate_menu, (str, bytes)
+    ):
+        raise ValueError("v1 RF decision lacks its candidate menu")
+    if len(candidate_menu) != len(V1_RF_MENU):
+        raise ValueError("v1 RF candidate menu was not the frozen seven-entry menu")
+    for candidate, (dilations, declared_span_ms) in zip(
+        candidate_menu, V1_RF_MENU, strict=True
+    ):
+        if not isinstance(candidate, Mapping):
+            raise ValueError("v1 RF candidate entry is malformed")
+        computed_span_ms = waveform_span_ms(dilations)
+        if not (
+            candidate.get("dilations") == list(dilations)
+            and candidate.get("gap_free") is True
+            and candidate.get("passes_bounds") is False
+            and isinstance(candidate.get("waveform_span_ms"), (int, float))
+            and math.isclose(
+                float(candidate["waveform_span_ms"]),
+                computed_span_ms,
+                rel_tol=0.0,
+                abs_tol=1e-9,
+            )
+            and math.isclose(
+                computed_span_ms, declared_span_ms, rel_tol=0.0, abs_tol=1e-9
+            )
+        ):
+            raise ValueError("v1 RF candidate menu disagrees with the frozen menu")
+
+    test_policy = v1_protocol.get("test_policy")
+    if not isinstance(test_policy, Mapping) or not (
+        test_policy.get("sealed") is True
+        and test_policy.get("audio_materialized") is False
+        and test_policy.get("model_evaluation") is False
+    ):
+        raise ValueError("v1 does not prove the sealed-TEST invariant")
+
+    decision = select_long_rf_schedule(V1_TRAIN_ACTIVE_P90_SECONDS)
+    chosen = tuple(int(value) for value in decision["chosen_dilations"])
+    if chosen != (1, 5, 13):
+        raise RuntimeError("v2 amendment did not deterministically select (1,5,13)")
+
+    amended = copy.deepcopy(dict(v1_protocol))
+    amended["experiment_id"] = EXPERIMENT_ID
+    amended["version"] = PROTOCOL_VERSION
+    amendment = protocol_amendment_metadata()
+    amendment["v1_protocol_sha256"] = v1_protocol_sha256
+    amended["amendment"] = amendment
+    amended["status"] = "FROZEN_AWAITING_CACHE_AND_COMPUTE_BENCHMARK"
+    amended_design = amended["train_only_design_inputs"]
+    amended_design["rf_design"] = {"status": "GO", "error": None, **decision}
+    amended_arms = amended["arms"]
+    amended_arms["LONG_RF"] = model_arm_summary(chosen)
+    return amended
 
 
 class RFControlledCausalKWS(CausalKWSBaseline):

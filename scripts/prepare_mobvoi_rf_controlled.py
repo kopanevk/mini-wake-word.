@@ -40,13 +40,16 @@ from miniwakeword.mobvoi_rf_controlled import (
     MobvoiModelConfig,
     MobvoiTrainingConfig,
     ORIGINAL_DILATIONS,
+    PROTOCOL_VERSION,
     RFControlledCausalKWS,
     TRAINING_SEEDS,
+    amend_v1_protocol,
     benchmark_streaming_steps,
     causal_perturbation_checks,
     empirical_input_support,
     input_lag_support,
     model_arm_summary,
+    protocol_amendment_metadata,
 )
 from miniwakeword.data import sha256_file
 from miniwakeword.mobvoi_training import collate_cache_batch
@@ -58,6 +61,25 @@ KALDI_COMMIT = "e02e35f0254bb033fab73d1df99fc34123e31d56"
 KALDI_COMPUTE_METRICS_BLOB = "695a2ca5f6d6dbfdda6df358d8871844891c8a8d"
 KALDI_SCORE_ONLINE_BLOB = "c3a7c60eb467e8cc04247362c321d30f45c63b6b"
 SILERO_COMMIT = "76e3dc408eb2a5c655c34e230d2d5459b4439daa"
+PROTOCOL_SOURCE_FILES = (
+    "src/miniwakeword/frontend.py",
+    "src/miniwakeword/models/baseline.py",
+    "src/miniwakeword/mobvoi_rf_controlled.py",
+    "src/miniwakeword/mobvoi_data.py",
+    "src/miniwakeword/mobvoi_metrics.py",
+    "src/miniwakeword/mobvoi_cache.py",
+    "src/miniwakeword/mobvoi_training.py",
+    "scripts/download_mobvoi_archive.py",
+    "scripts/extract_mobvoi_development_audio.py",
+    "scripts/prepare_mobvoi_rf_controlled.py",
+    "scripts/run_mobvoi_rf_controlled.py",
+)
+AMENDMENT_MUTABLE_SOURCE_FILES = frozenset(
+    {
+        "src/miniwakeword/mobvoi_rf_controlled.py",
+        "scripts/prepare_mobvoi_rf_controlled.py",
+    }
+)
 
 
 def _load_rows(path: Path) -> list[dict[str, object]]:
@@ -103,6 +125,10 @@ def _runtime() -> dict[str, object]:
     }
 
 
+def _current_source_sha256() -> dict[str, str]:
+    return {relative: sha256_file(ROOT / relative) for relative in PROTOCOL_SOURCE_FILES}
+
+
 def _protocol(
     *,
     output: Path,
@@ -129,6 +155,8 @@ def _protocol(
     negative_presentations = training.optimizer_steps * training.negatives_per_batch
     protocol = {
         "experiment_id": EXPERIMENT_ID,
+        "version": PROTOCOL_VERSION,
+        "amendment": protocol_amendment_metadata(),
         "status": "FROZEN_AWAITING_CACHE_AND_COMPUTE_BENCHMARK" if go else "STOPPED_BEFORE_GRADIENTS",
         "experimental_questions": [
             "Does the existing compact causal KWS pipeline work in purpose-built high-data speaker-disjoint Mobvoi?",
@@ -265,22 +293,7 @@ def _protocol(
             "automatic TEST evaluation",
         ],
         "runtime_at_freeze": _runtime(),
-        "source_sha256": {
-            relative: sha256_file(ROOT / relative)
-            for relative in (
-                "src/miniwakeword/frontend.py",
-                "src/miniwakeword/models/baseline.py",
-                "src/miniwakeword/mobvoi_rf_controlled.py",
-                "src/miniwakeword/mobvoi_data.py",
-                "src/miniwakeword/mobvoi_metrics.py",
-                "src/miniwakeword/mobvoi_cache.py",
-                "src/miniwakeword/mobvoi_training.py",
-                "scripts/download_mobvoi_archive.py",
-                "scripts/extract_mobvoi_development_audio.py",
-                "scripts/prepare_mobvoi_rf_controlled.py",
-                "scripts/run_mobvoi_rf_controlled.py",
-            )
-        },
+        "source_sha256": _current_source_sha256(),
     }
     return protocol
 
@@ -425,7 +438,86 @@ audio, feature, threshold, or model score was opened.
     atomic_write_text(ROOT / "reports" / "mobvoi_validation.md", validation)
 
 
+def command_amend_v2(args: argparse.Namespace) -> None:
+    """Amend a stopped v1 protocol without opening TRAIN, DEV, or TEST data."""
+    output = args.output.resolve()
+    v1_path = args.v1_protocol.resolve()
+    target = output / "protocol.json"
+    if not v1_path.is_file():
+        raise FileNotFoundError(f"v1 protocol does not exist: {v1_path}")
+    if target.exists() and target.resolve() != v1_path:
+        raise RuntimeError(
+            "refusing to overwrite an unrelated protocol.json; place the v1 protocol "
+            "at the output path or select an empty output directory"
+        )
+
+    v1_text = v1_path.read_text(encoding="utf-8")
+    value = json.loads(v1_text)
+    if not isinstance(value, dict):
+        raise RuntimeError("the v1 protocol must be a JSON object")
+    v1_sha256 = sha256_file(v1_path)
+    amended = amend_v1_protocol(value, v1_protocol_sha256=v1_sha256)
+
+    v1_source_sha256 = value.get("source_sha256")
+    if not isinstance(v1_source_sha256, dict) or set(v1_source_sha256) != set(
+        PROTOCOL_SOURCE_FILES
+    ):
+        raise RuntimeError("v1 protocol does not contain the exact frozen source hash set")
+    current_source_sha256 = _current_source_sha256()
+    unexpectedly_changed = [
+        relative
+        for relative in PROTOCOL_SOURCE_FILES
+        if relative not in AMENDMENT_MUTABLE_SOURCE_FILES
+        and v1_source_sha256[relative] != current_source_sha256[relative]
+    ]
+    if unexpectedly_changed:
+        raise RuntimeError(
+            "non-amendment experiment sources changed since v1: "
+            + ", ".join(unexpectedly_changed)
+        )
+
+    snapshot_relative = Path("integrity") / "protocol_v1_stopped_before_gradients.json"
+    snapshot = output / snapshot_relative
+    if snapshot.exists():
+        if sha256_file(snapshot) != v1_sha256:
+            raise RuntimeError("existing v1 protocol snapshot has a different SHA-256")
+    elif snapshot.resolve() != v1_path:
+        atomic_write_text(snapshot, v1_text)
+        if sha256_file(snapshot) != v1_sha256:
+            raise RuntimeError("v1 protocol snapshot did not preserve the source bytes")
+
+    amendment = amended["amendment"]
+    amendment["v1_protocol_snapshot"] = snapshot_relative.as_posix()
+    amendment["v1_protocol_snapshot_sha256"] = v1_sha256
+    amendment["source_files_allowed_to_change_from_v1"] = sorted(
+        AMENDMENT_MUTABLE_SOURCE_FILES
+    )
+    amendment["source_files_verified_unchanged_from_v1"] = sorted(
+        set(PROTOCOL_SOURCE_FILES) - AMENDMENT_MUTABLE_SOURCE_FILES
+    )
+    amended["source_sha256"] = current_source_sha256
+    amended["runtime_at_amendment"] = _runtime()
+    write_json(target, amended)
+    print(
+        json.dumps(
+            {
+                "experiment_id": amended["experiment_id"],
+                "version": amended["version"],
+                "status": amended["status"],
+                "v1_protocol_sha256": v1_sha256,
+                "rf": amended["train_only_design_inputs"]["rf_design"],
+            }
+        ),
+        flush=True,
+    )
+
+
 def command_train_audit(args: argparse.Namespace) -> None:
+    if PROTOCOL_VERSION != "v1":
+        raise RuntimeError(
+            "mobvoi-rf-controlled-v2 is amendment-only: restore the stopped v1 "
+            "protocol and run amend-v2 instead of re-reading corpus metadata"
+        )
     output = args.output.resolve()
     resources = args.resources_dir.resolve()
     audio = args.audio_dir.resolve()
@@ -797,6 +889,13 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     subparsers = parser.add_subparsers(dest="command", required=True)
+
+    amend = subparsers.add_parser(
+        "amend-v2",
+        help="amend a frozen stopped v1 protocol without reading corpus data",
+    )
+    amend.add_argument("--v1-protocol", type=Path, required=True)
+    amend.set_defaults(function=command_amend_v2)
 
     train = subparsers.add_parser("train-audit")
     train.add_argument("--resources-dir", type=Path, required=True)

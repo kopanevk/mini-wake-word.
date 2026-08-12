@@ -1,44 +1,82 @@
-# Kaggle workflow: `mobvoi-rf-controlled-v1`
+# Kaggle workflow: `mobvoi-rf-controlled-v2`
 
 This workflow runs the same repository code and frozen protocol; it is not a
-notebook-specific reimplementation. Attach two Kaggle inputs:
+notebook-specific reimplementation. Attach three Kaggle inputs:
 
 1. a source snapshot containing this repository;
-2. the official OpenSLR SLR87 archives plus the pinned Silero JIT used by the
-   Phase-0 audit.
+2. the official OpenSLR SLR87 archive and metadata resources;
+3. the immutable v1 output snapshot whose `protocol.json` records
+   `STOPPED_BEFORE_GRADIENTS`.
 
 Copy the source snapshot to `/kaggle/working/mini-wake-word` so reports and
 artifacts are writable. Keep the 17.9 GB audio archive under `/kaggle/input` and
 do not duplicate it.
 
-## A. Verify inputs
+## Pre-gradient v2 amendment
+
+v1 stopped as `STOPPED_BEFORE_GRADIENTS`: combined TRAIN active-speech p90 was
+1372 ms, so its allowed LONG_RF interval was [1542,1772] ms, while the old
+candidate menu ended at the programmatically computed 1405 ms span of
+`(1,4,12)`. No DEV or TEST input informed this amendment.
+
+v2 changes only the protocol identity/provenance and appends these five fixed
+LONG_RF candidates: `(1,4,13)`, `(1,5,13)`, `(1,5,14)`, `(1,5,15)`, and
+`(1,5,16)`. The existing RF calculation derives their spans; the deterministic
+shortest admissible choice for the frozen v1 p90 is expected to be `(1,5,13)`
+at 1565 ms. ORIGINAL_RF, model/frontend, data and splits, representation, loss,
+optimizer, fixed-step budget, seeds 17/29/43, metrics, verdicts, and the exact
+six-run runner are unchanged. TEST remains sealed.
+
+## A. Restore and amend the stopped v1 protocol
+
+Restore the v1 artifacts into the working tree, including its TRAIN audit,
+TRAIN manifest, integrity records, and stopped protocol. Then run the amendment
+command against that exact protocol:
 
 ```bash
 cd /kaggle/working/mini-wake-word
+mkdir -p artifacts
+cp -a /kaggle/input/mobvoi-rf-v1-stopped/mobvoi_rf_controlled artifacts/
+
+PYTHONPATH=src python scripts/prepare_mobvoi_rf_controlled.py amend-v2 \
+  --v1-protocol artifacts/mobvoi_rf_controlled/protocol.json
+```
+
+`amend-v2` reads only the v1 JSON protocol. It validates the stopped status,
+1372 ms TRAIN p90, [1542,1772] ms bounds, exact old seven-entry RF menu,
+ORIGINAL_RF, six-run grid, and sealed-TEST fields. It also verifies that every
+frozen source hash except the RF/amendment implementation is unchanged. Before
+atomically replacing `protocol.json`, it preserves the original bytes at
+`integrity/protocol_v1_stopped_before_gradients.json` and records their SHA-256.
+It does not open TRAIN, DEV, or TEST metadata, audio, features, or scores.
+
+Inspect the frozen amendment and selected arm before proceeding:
+
+```bash
+jq '{experiment_id,version,amendment,selected_long_rf:.arms.LONG_RF}' \
+  artifacts/mobvoi_rf_controlled/protocol.json
+```
+
+It must report `version: "v2"`, v1 status `STOPPED_BEFORE_GRADIENTS`, and
+LONG_RF dilations `[1,5,13]` with a computed 1565 ms span. Otherwise stop; do
+not improvise another dilation. Do not rerun `train-audit` as part of this
+amendment: its frozen v1 result is the amendment input.
+
+## B. Restore TRAIN audio without changing the frozen audit
+
+```bash
 python scripts/extract_mobvoi_development_audio.py \
   --archive /kaggle/input/mobvoi-slr87/mobvoi_hotword_dataset.tgz \
   --resources-dir /kaggle/input/mobvoi-slr87/mobvoi_hotword_dataset_resources \
   --output-dir /kaggle/working/mobvoi-audio \
   --split train \
-  --summary-json artifacts/mobvoi_rf_controlled/integrity/train_extraction.json
+  --summary-json /tmp/train_extraction_recheck.json
 ```
 
 The extractor checks the official byte count and MD5, streams the flat gzip
-tar, and extracts only IDs listed in `p_train.json`/`n_train.json`. TEST is not
-extracted.
-
-## B. Complete TRAIN-only audit and freeze data/RF decisions
-
-```bash
-PYTHONPATH=src python scripts/prepare_mobvoi_rf_controlled.py train-audit \
-  --resources-dir /kaggle/input/mobvoi-slr87/mobvoi_hotword_dataset_resources \
-  --audio-dir /kaggle/working/mobvoi-audio \
-  --vad-model /kaggle/input/mobvoi-slr87/silero_vad_76e3dc4.jit
-```
-
-Inspect `artifacts/mobvoi_rf_controlled/protocol.json`. If its status is
-`STOPPED_BEFORE_GRADIENTS`, stop: the pre-registered RF menu did not pass. Do
-not improvise another dilation.
+tar, and extracts only IDs listed in `p_train.json`/`n_train.json`. Compare the
+recheck with the frozen v1 extraction record; do not overwrite that record.
+TEST is not extracted.
 
 ## C. Materialize DEV and build split caches
 
