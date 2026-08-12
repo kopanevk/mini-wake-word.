@@ -6,3 +6,6 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .artifact-verify/
+
+# Phase 1E local human-annotation audio (recreated from the frozen cache)
+artifacts/temporal_annotation/audio/

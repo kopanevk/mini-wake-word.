@@ -1,0 +1,51 @@
+{
+  "figure": "artifacts/frontend/sanity.png",
+  "stats": "artifacts/frontend/train_logmel_stats.npz",
+  "note": "Visual frontend sanity only; no class-separability conclusion is made.",
+  "confusable_included": false,
+  "confusable_note": "Omitted because the held-out WAV was not locally cached; no extra evaluation audio was downloaded.",
+  "samples": [
+    {
+      "label": "TRAIN positive",
+      "utterance_id": "farfield:train:355",
+      "source_split": "train",
+      "transcription": "сбер алиса сколько у меня денег на счету на золотой карте втб",
+      "duration_seconds": 3.7620625,
+      "source_sample_rate": 16000,
+      "waveform_shape": [
+        1,
+        60193
+      ],
+      "raw_logmel_shape": [
+        374,
+        40
+      ],
+      "normalized_logmel_shape": [
+        374,
+        40
+      ],
+      "finite": true
+    },
+    {
+      "label": "TRAIN ordinary negative",
+      "utterance_id": "farfield:train:4",
+      "source_split": "train",
+      "transcription": "сбер какой сегодня день недели",
+      "duration_seconds": 2.640375,
+      "source_sample_rate": 16000,
+      "waveform_shape": [
+        1,
+        42246
+      ],
+      "raw_logmel_shape": [
+        262,
+        40
+      ],
+      "normalized_logmel_shape": [
+        262,
+        40
+      ],
+      "finite": true
+    }
+  ]
+}
