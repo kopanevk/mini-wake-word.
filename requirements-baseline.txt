@@ -1,0 +1,2 @@
+-r requirements-frontend.txt
+torch==2.13.0

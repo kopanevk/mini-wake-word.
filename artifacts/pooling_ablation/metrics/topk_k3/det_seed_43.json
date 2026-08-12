@@ -1,0 +1,2809 @@
+[
+  {
+    "threshold": 0.0,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 4030.702439527801,
+    "false_activations": 4059
+  },
+  {
+    "threshold": 0.005,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1709.0019459047414,
+    "false_activations": 1721
+  },
+  {
+    "threshold": 0.01,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1573.950078012211,
+    "false_activations": 1585
+  },
+  {
+    "threshold": 0.015,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1472.6611770928132,
+    "false_activations": 1483
+  },
+  {
+    "threshold": 0.02,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1362.435020209939,
+    "false_activations": 1372
+  },
+  {
+    "threshold": 0.025,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1295.90211470406,
+    "false_activations": 1305
+  },
+  {
+    "threshold": 0.03,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1237.3134367212713,
+    "false_activations": 1246
+  },
+  {
+    "threshold": 0.035,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1188.6550431423448,
+    "false_activations": 1197
+  },
+  {
+    "threshold": 0.04,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1151.9129908480534,
+    "false_activations": 1160
+  },
+  {
+    "threshold": 0.045,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1128.0803082787834,
+    "false_activations": 1136
+  },
+  {
+    "threshold": 0.05,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1094.3173413056506,
+    "false_activations": 1102
+  },
+  {
+    "threshold": 0.055,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1071.477687176767,
+    "false_activations": 1079
+  },
+  {
+    "threshold": 0.06,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 1041.6868339651794,
+    "false_activations": 1049
+  },
+  {
+    "threshold": 0.065,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 997.000554147798,
+    "false_activations": 1004
+  },
+  {
+    "threshold": 0.07,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 956.2863880919616,
+    "false_activations": 963
+  },
+  {
+    "threshold": 0.075,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 911.6001082745802,
+    "false_activations": 918
+  },
+  {
+    "threshold": 0.08,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 848.04628808986,
+    "false_activations": 854
+  },
+  {
+    "threshold": 0.085,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 802.3669798320924,
+    "false_activations": 808
+  },
+  {
+    "threshold": 0.09,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 756.6876715743248,
+    "false_activations": 762
+  },
+  {
+    "threshold": 0.095,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 726.8968183627371,
+    "false_activations": 732
+  },
+  {
+    "threshold": 0.1,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 690.1547660684458,
+    "false_activations": 695
+  },
+  {
+    "threshold": 0.105,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 662.3499697376308,
+    "false_activations": 667
+  },
+  {
+    "threshold": 0.11,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 636.5312302875882,
+    "false_activations": 641
+  },
+  {
+    "threshold": 0.115,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 608.726433956773,
+    "false_activations": 613
+  },
+  {
+    "threshold": 0.12,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 586.8798082682755,
+    "false_activations": 591
+  },
+  {
+    "threshold": 0.125,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 558.0819834970741,
+    "false_activations": 562
+  },
+  {
+    "threshold": 0.13,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 544.1795853316667,
+    "false_activations": 548
+  },
+  {
+    "threshold": 0.135,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 522.332959643169,
+    "false_activations": 526
+  },
+  {
+    "threshold": 0.14,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 503.46541927583024,
+    "false_activations": 507
+  },
+  {
+    "threshold": 0.145,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 485.5909073488777,
+    "false_activations": 489
+  },
+  {
+    "threshold": 0.15,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 474.66759450462894,
+    "false_activations": 478
+  },
+  {
+    "threshold": 0.155,
+    "frr": 0.0,
+    "false_rejects": 0,
+    "fa_per_hour": 455.8000541372901,
+    "false_activations": 459
+  },
+  {
+    "threshold": 0.16,
+    "frr": 0.05263157894736842,
+    "false_rejects": 1,
+    "fa_per_hour": 436.9325137699513,
+    "false_activations": 440
+  },
+  {
+    "threshold": 0.165,
+    "frr": 0.05263157894736842,
+    "false_rejects": 1,
+    "fa_per_hour": 425.01617248531625,
+    "false_activations": 428
+  },
+  {
+    "threshold": 0.17,
+    "frr": 0.05263157894736842,
+    "false_rejects": 1,
+    "fa_per_hour": 408.13468899874994,
+    "false_activations": 411
+  },
+  {
+    "threshold": 0.17500000000000002,
+    "frr": 0.10526315789473684,
+    "false_rejects": 2,
+    "fa_per_hour": 393.23926239295616,
+    "false_activations": 396
+  },
+  {
+    "threshold": 0.18,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 379.33686422754863,
+    "false_activations": 382
+  },
+  {
+    "threshold": 0.185,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 360.46932386020984,
+    "false_activations": 363
+  },
+  {
+    "threshold": 0.19,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 343.58784037364353,
+    "false_activations": 346
+  },
+  {
+    "threshold": 0.195,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 328.6924137678497,
+    "false_activations": 331
+  },
+  {
+    "threshold": 0.2,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 306.8457880793522,
+    "false_activations": 309
+  },
+  {
+    "threshold": 0.20500000000000002,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 283.0131055100821,
+    "false_activations": 285
+  },
+  {
+    "threshold": 0.21,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 265.13859358312953,
+    "false_activations": 267
+  },
+  {
+    "threshold": 0.215,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 239.31985413308695,
+    "false_activations": 241
+  },
+  {
+    "threshold": 0.22,
+    "frr": 0.15789473684210525,
+    "false_rejects": 3,
+    "fa_per_hour": 218.46625688497565,
+    "false_activations": 220
+  },
+  {
+    "threshold": 0.225,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 195.62660275609184,
+    "false_activations": 197
+  },
+  {
+    "threshold": 0.23,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 165.83574954450424,
+    "false_activations": 167
+  },
+  {
+    "threshold": 0.23500000000000001,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 153.91940825986921,
+    "false_activations": 155
+  },
+  {
+    "threshold": 0.24,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 126.11461192905412,
+    "false_activations": 127
+  },
+  {
+    "threshold": 0.245,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 106.25404312132906,
+    "false_activations": 107
+  },
+  {
+    "threshold": 0.25,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 90.36558807514902,
+    "false_activations": 91
+  },
+  {
+    "threshold": 0.255,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 74.47713302896898,
+    "false_activations": 75
+  },
+  {
+    "threshold": 0.26,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 66.53290550587894,
+    "false_activations": 67
+  },
+  {
+    "threshold": 0.265,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 62.56079174433393,
+    "false_activations": 63
+  },
+  {
+    "threshold": 0.2650808990001679,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 62.56079174433393,
+    "false_activations": 63
+  },
+  {
+    "threshold": 0.2650932669639588,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 61.567763303947686,
+    "false_activations": 62
+  },
+  {
+    "threshold": 0.26533266901969915,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 60.57473486356143,
+    "false_activations": 61
+  },
+  {
+    "threshold": 0.26535102725029,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 59.58170642317518,
+    "false_activations": 60
+  },
+  {
+    "threshold": 0.26543030142784124,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 58.58867798278892,
+    "false_activations": 59
+  },
+  {
+    "threshold": 0.26556548476219183,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 57.59564954240267,
+    "false_activations": 58
+  },
+  {
+    "threshold": 0.26583036780357366,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 56.60262110201642,
+    "false_activations": 57
+  },
+  {
+    "threshold": 0.26583817601203924,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 56.60262110201642,
+    "false_activations": 57
+  },
+  {
+    "threshold": 0.26698905229568487,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 56.60262110201642,
+    "false_activations": 57
+  },
+  {
+    "threshold": 0.2672081589698792,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 55.60959266163017,
+    "false_activations": 56
+  },
+  {
+    "threshold": 0.26727685332298284,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 55.60959266163017,
+    "false_activations": 56
+  },
+  {
+    "threshold": 0.2674534618854523,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 54.61656422124391,
+    "false_activations": 55
+  },
+  {
+    "threshold": 0.2676663994789124,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 53.62353578085766,
+    "false_activations": 54
+  },
+  {
+    "threshold": 0.26780679821968084,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 52.630507340471404,
+    "false_activations": 53
+  },
+  {
+    "threshold": 0.2679972648620606,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 51.637478900085156,
+    "false_activations": 52
+  },
+  {
+    "threshold": 0.2680275142192841,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 51.637478900085156,
+    "false_activations": 52
+  },
+  {
+    "threshold": 0.2682750523090363,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 51.637478900085156,
+    "false_activations": 52
+  },
+  {
+    "threshold": 0.26885718107223516,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 50.6444504596989,
+    "false_activations": 51
+  },
+  {
+    "threshold": 0.2690968811511994,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 49.65142201931265,
+    "false_activations": 50
+  },
+  {
+    "threshold": 0.2694796025753022,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 49.65142201931265,
+    "false_activations": 50
+  },
+  {
+    "threshold": 0.2697800695896149,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 48.65839357892639,
+    "false_activations": 49
+  },
+  {
+    "threshold": 0.26999026536941534,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 47.66536513854014,
+    "false_activations": 48
+  },
+  {
+    "threshold": 0.27,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 47.66536513854014,
+    "false_activations": 48
+  },
+  {
+    "threshold": 0.2702139616012574,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 47.66536513854014,
+    "false_activations": 48
+  },
+  {
+    "threshold": 0.27071979641914373,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 46.67233669815389,
+    "false_activations": 47
+  },
+  {
+    "threshold": 0.2707370817661286,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 45.67930825776764,
+    "false_activations": 46
+  },
+  {
+    "threshold": 0.2710846066474915,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 44.68627981738138,
+    "false_activations": 45
+  },
+  {
+    "threshold": 0.2712561190128327,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 43.69325137699513,
+    "false_activations": 44
+  },
+  {
+    "threshold": 0.2723099291324616,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 43.69325137699513,
+    "false_activations": 44
+  },
+  {
+    "threshold": 0.2725379168987275,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 43.69325137699513,
+    "false_activations": 44
+  },
+  {
+    "threshold": 0.2727790176868439,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 43.69325137699513,
+    "false_activations": 44
+  },
+  {
+    "threshold": 0.2733443677425385,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 42.700222936608874,
+    "false_activations": 43
+  },
+  {
+    "threshold": 0.2747991085052491,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 41.70719449622263,
+    "false_activations": 42
+  },
+  {
+    "threshold": 0.275,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 41.70719449622263,
+    "false_activations": 42
+  },
+  {
+    "threshold": 0.27754718065261846,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 41.70719449622263,
+    "false_activations": 42
+  },
+  {
+    "threshold": 0.2775708436965943,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 40.71416605583637,
+    "false_activations": 41
+  },
+  {
+    "threshold": 0.2777723073959351,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 40.71416605583637,
+    "false_activations": 41
+  },
+  {
+    "threshold": 0.2786258757114411,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 39.72113761545012,
+    "false_activations": 40
+  },
+  {
+    "threshold": 0.2791504263877869,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 38.728109175063864,
+    "false_activations": 39
+  },
+  {
+    "threshold": 0.27921357750892645,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 38.728109175063864,
+    "false_activations": 39
+  },
+  {
+    "threshold": 0.28,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 38.728109175063864,
+    "false_activations": 39
+  },
+  {
+    "threshold": 0.28047835826873785,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 37.73508073467761,
+    "false_activations": 38
+  },
+  {
+    "threshold": 0.2818973362445832,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 36.74205229429136,
+    "false_activations": 37
+  },
+  {
+    "threshold": 0.28283089399337774,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 35.74902385390511,
+    "false_activations": 36
+  },
+  {
+    "threshold": 0.2828629612922669,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 35.74902385390511,
+    "false_activations": 36
+  },
+  {
+    "threshold": 0.28500000000000003,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 35.74902385390511,
+    "false_activations": 36
+  },
+  {
+    "threshold": 0.2863321006298066,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 35.74902385390511,
+    "false_activations": 36
+  },
+  {
+    "threshold": 0.2869294881820679,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 35.74902385390511,
+    "false_activations": 36
+  },
+  {
+    "threshold": 0.2897059619426728,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 34.75599541351885,
+    "false_activations": 35
+  },
+  {
+    "threshold": 0.29,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 34.75599541351885,
+    "false_activations": 35
+  },
+  {
+    "threshold": 0.290026068687439,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 34.75599541351885,
+    "false_activations": 35
+  },
+  {
+    "threshold": 0.2917689979076386,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.29191473126411444,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.2928299009799958,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.2929987013339997,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.2930853664875031,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.2931851744651795,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 33.7629669731326,
+    "false_activations": 34
+  },
+  {
+    "threshold": 0.29464766383171087,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 32.769938532746345,
+    "false_activations": 33
+  },
+  {
+    "threshold": 0.29470920562744146,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 32.769938532746345,
+    "false_activations": 33
+  },
+  {
+    "threshold": 0.295,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 32.769938532746345,
+    "false_activations": 33
+  },
+  {
+    "threshold": 0.29507806897163397,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 32.769938532746345,
+    "false_activations": 33
+  },
+  {
+    "threshold": 0.2985734343528748,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.29963374137878424,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.2997698783874512,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.300422489643097,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.30144882202148443,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.30442661046981817,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3049550354480744,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.305,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.30564278364181524,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3056583404541016,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3056678175926209,
+    "frr": 0.21052631578947367,
+    "false_rejects": 4,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.31,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.31062847375869757,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.31113886833190924,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.31276372075080877,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.31383091211318975,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.314864069223404,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.315,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3174049854278565,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3174284398555756,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3182017803192139,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3188936114311219,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.32,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.3208515346050263,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 31.776910092360094,
+    "false_activations": 32
+  },
+  {
+    "threshold": 0.32192265987396246,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.325,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.3265416622161866,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.3280401229858399,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.3299033641815186,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.33,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.33188995718956,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.33217999339103704,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 30.783881651973843,
+    "false_activations": 31
+  },
+  {
+    "threshold": 0.3327340483665467,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 29.79085321158759,
+    "false_activations": 30
+  },
+  {
+    "threshold": 0.335,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 29.79085321158759,
+    "false_activations": 30
+  },
+  {
+    "threshold": 0.33516559004783636,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 28.797824771201334,
+    "false_activations": 29
+  },
+  {
+    "threshold": 0.3358048498630524,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 28.797824771201334,
+    "false_activations": 29
+  },
+  {
+    "threshold": 0.33718892931938177,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 27.804796330815083,
+    "false_activations": 28
+  },
+  {
+    "threshold": 0.3378019332885743,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 27.804796330815083,
+    "false_activations": 28
+  },
+  {
+    "threshold": 0.3384350240230561,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 27.804796330815083,
+    "false_activations": 28
+  },
+  {
+    "threshold": 0.34,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 27.804796330815083,
+    "false_activations": 28
+  },
+  {
+    "threshold": 0.340903788805008,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.34230232238769537,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.343468725681305,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.34500000000000003,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.3477685451507569,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.3485799133777619,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.3489342331886292,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.3489722907543183,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.35000000000000003,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.35284960269927984,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.35398524999618536,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.355,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.36,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.36138090491294866,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 26.81176789042883,
+    "false_activations": 27
+  },
+  {
+    "threshold": 0.36295485496521,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 25.818739450042578,
+    "false_activations": 26
+  },
+  {
+    "threshold": 0.365,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 25.818739450042578,
+    "false_activations": 26
+  },
+  {
+    "threshold": 0.36551755666732794,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 25.818739450042578,
+    "false_activations": 26
+  },
+  {
+    "threshold": 0.3661026060581208,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 25.818739450042578,
+    "false_activations": 26
+  },
+  {
+    "threshold": 0.36668759584426885,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 24.825711009656324,
+    "false_activations": 25
+  },
+  {
+    "threshold": 0.37,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 24.825711009656324,
+    "false_activations": 25
+  },
+  {
+    "threshold": 0.37150183320045477,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 23.83268256927007,
+    "false_activations": 24
+  },
+  {
+    "threshold": 0.37164473533630377,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 22.83965412888382,
+    "false_activations": 23
+  },
+  {
+    "threshold": 0.37218776345252996,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 22.83965412888382,
+    "false_activations": 23
+  },
+  {
+    "threshold": 0.3738811314105988,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 22.83965412888382,
+    "false_activations": 23
+  },
+  {
+    "threshold": 0.37461540102958685,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 22.83965412888382,
+    "false_activations": 23
+  },
+  {
+    "threshold": 0.3748514354228974,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.375,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.37594610452651983,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3769840002059937,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3792197406291962,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3796300292015076,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.37967282533645635,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.38,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3804892301559449,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.385,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.38507851958274847,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3854562938213349,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.3855778872966767,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 21.846625688497564,
+    "false_activations": 22
+  },
+  {
+    "threshold": 0.38591441512107855,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.38791820406913763,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.389653891324997,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.39,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.390478402376175,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.39073234796524053,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.3920403718948365,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.39322483539581304,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 20.853597248111313,
+    "false_activations": 21
+  },
+  {
+    "threshold": 0.3938285112380982,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 19.86056880772506,
+    "false_activations": 20
+  },
+  {
+    "threshold": 0.3943615853786469,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.3944614231586457,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.395,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.39646109938621527,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.3981485068798066,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.39958822727203375,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.3999010026454926,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.4,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.4020239412784577,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.405,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.41000000000000003,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.41472128033638006,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.41500000000000004,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.41516065597534185,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.415481448173523,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.42,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.420447051525116,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 18.867540367338805,
+    "false_activations": 19
+  },
+  {
+    "threshold": 0.4210867881774903,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 17.874511926952554,
+    "false_activations": 18
+  },
+  {
+    "threshold": 0.4212938845157624,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 17.874511926952554,
+    "false_activations": 18
+  },
+  {
+    "threshold": 0.425,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 17.874511926952554,
+    "false_activations": 18
+  },
+  {
+    "threshold": 0.42556792497634893,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 17.874511926952554,
+    "false_activations": 18
+  },
+  {
+    "threshold": 0.4273369908332825,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.43,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.4310626089572907,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.4327016472816468,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.435,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.4357603490352631,
+    "frr": 0.2631578947368421,
+    "false_rejects": 5,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.44,
+    "frr": 0.3157894736842105,
+    "false_rejects": 6,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.44061473011970526,
+    "frr": 0.3157894736842105,
+    "false_rejects": 6,
+    "fa_per_hour": 16.8814834865663,
+    "false_activations": 17
+  },
+  {
+    "threshold": 0.44396322965621954,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.445,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.44520953297615057,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.45,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.455,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.45865598320961004,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.46,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.46149340271949774,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.46214517951011663,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.465,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.4657489359378815,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.4662135243415833,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.46666583418846136,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 15.888455046180047,
+    "false_activations": 16
+  },
+  {
+    "threshold": 0.46895584464073187,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.47000000000000003,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.4711515307426453,
+    "frr": 0.3684210526315789,
+    "false_rejects": 7,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.47500000000000003,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.48,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.4800936579704285,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 14.895426605793794,
+    "false_activations": 15
+  },
+  {
+    "threshold": 0.4847880899906159,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.485,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.4895158708095551,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.49,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.49124515056610113,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.49163576960563665,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.495,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 13.902398165407542,
+    "false_activations": 14
+  },
+  {
+    "threshold": 0.4952016472816468,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 12.909369725021289,
+    "false_activations": 13
+  },
+  {
+    "threshold": 0.49891781806945806,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 12.909369725021289,
+    "false_activations": 13
+  },
+  {
+    "threshold": 0.49980920553207403,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 12.909369725021289,
+    "false_activations": 13
+  },
+  {
+    "threshold": 0.5,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 12.909369725021289,
+    "false_activations": 13
+  },
+  {
+    "threshold": 0.5025426745414735,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 12.909369725021289,
+    "false_activations": 13
+  },
+  {
+    "threshold": 0.5032201409339906,
+    "frr": 0.42105263157894735,
+    "false_rejects": 8,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.505,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.5093955397605897,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.51,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.5117814540863038,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.5122802257537843,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.515,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.52,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 11.916341284635035,
+    "false_activations": 12
+  },
+  {
+    "threshold": 0.5220434069633485,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 10.923312844248782,
+    "false_activations": 11
+  },
+  {
+    "threshold": 0.5236116647720338,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 9.93028440386253,
+    "false_activations": 10
+  },
+  {
+    "threshold": 0.525,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 9.93028440386253,
+    "false_activations": 10
+  },
+  {
+    "threshold": 0.5251153707504274,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 9.93028440386253,
+    "false_activations": 10
+  },
+  {
+    "threshold": 0.5283573865890504,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 9.93028440386253,
+    "false_activations": 10
+  },
+  {
+    "threshold": 0.5286812782287599,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 9.93028440386253,
+    "false_activations": 10
+  },
+  {
+    "threshold": 0.5299747586250306,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 8.937255963476277,
+    "false_activations": 9
+  },
+  {
+    "threshold": 0.53,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 8.937255963476277,
+    "false_activations": 9
+  },
+  {
+    "threshold": 0.5314137935638429,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 7.9442275230900234,
+    "false_activations": 8
+  },
+  {
+    "threshold": 0.5319493412971498,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5326825976371766,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.535,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5370228290557862,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.54,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5406727790832521,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5409392118453981,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5435060262680055,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.545,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5468461513519288,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 6.951199082703771,
+    "false_activations": 7
+  },
+  {
+    "threshold": 0.5472164154052735,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 5.958170642317517,
+    "false_activations": 6
+  },
+  {
+    "threshold": 0.55,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 5.958170642317517,
+    "false_activations": 6
+  },
+  {
+    "threshold": 0.555,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 5.958170642317517,
+    "false_activations": 6
+  },
+  {
+    "threshold": 0.56,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 5.958170642317517,
+    "false_activations": 6
+  },
+  {
+    "threshold": 0.5607142448425294,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 5.958170642317517,
+    "false_activations": 6
+  },
+  {
+    "threshold": 0.5648049712181092,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5649001598358155,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5650000000000001,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5652033090591432,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5674622654914857,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5688496232032777,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5700000000000001,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5750000000000001,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.58,
+    "frr": 0.47368421052631576,
+    "false_rejects": 9,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5846403241157533,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.585,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.5886276960372926,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.59,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.595,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.6,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.605,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 4.965142201931265,
+    "false_activations": 5
+  },
+  {
+    "threshold": 0.6071240901947023,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 3.9721137615450117,
+    "false_activations": 4
+  },
+  {
+    "threshold": 0.61,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 3.9721137615450117,
+    "false_activations": 4
+  },
+  {
+    "threshold": 0.6106785535812379,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.615,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.62,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.625,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.63,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.635,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.64,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.645,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.65,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.655,
+    "frr": 0.5263157894736842,
+    "false_rejects": 10,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.66,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.665,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.67,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.6729179024696351,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.675,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.68,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.685,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.6887062191963197,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.6900000000000001,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.6950000000000001,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.6977149844169618,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.7000000000000001,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.705,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.71,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.715,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.72,
+    "frr": 0.5789473684210527,
+    "false_rejects": 11,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.725,
+    "frr": 0.631578947368421,
+    "false_rejects": 12,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.73,
+    "frr": 0.631578947368421,
+    "false_rejects": 12,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.7317897081375123,
+    "frr": 0.631578947368421,
+    "false_rejects": 12,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.735,
+    "frr": 0.631578947368421,
+    "false_rejects": 12,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.74,
+    "frr": 0.631578947368421,
+    "false_rejects": 12,
+    "fa_per_hour": 2.9790853211587587,
+    "false_activations": 3
+  },
+  {
+    "threshold": 0.7441932559013368,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.744878649711609,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.745,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.75,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.755,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.76,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.765,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.77,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.775,
+    "frr": 0.6842105263157895,
+    "false_rejects": 13,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.78,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.785,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 1.9860568807725059,
+    "false_activations": 2
+  },
+  {
+    "threshold": 0.7871204018592836,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.79,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.795,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.805,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.81,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8150000000000001,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8200000000000001,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8250000000000001,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8300000000000001,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.835,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.84,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.845,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.85,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.855,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.86,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.865,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.87,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.875,
+    "frr": 0.7368421052631579,
+    "false_rejects": 14,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.88,
+    "frr": 0.7894736842105263,
+    "false_rejects": 15,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.885,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.8877933025360109,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.89,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.895,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.9,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.905,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.91,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.915,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.92,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.9930284403862529,
+    "false_activations": 1
+  },
+  {
+    "threshold": 0.922442138195038,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.925,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.93,
+    "frr": 0.8421052631578947,
+    "false_rejects": 16,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.935,
+    "frr": 0.8947368421052632,
+    "false_rejects": 17,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.9400000000000001,
+    "frr": 0.8947368421052632,
+    "false_rejects": 17,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.9450000000000001,
+    "frr": 0.8947368421052632,
+    "false_rejects": 17,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.9500000000000001,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.9550000000000001,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.96,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.965,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.97,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.975,
+    "frr": 0.9473684210526315,
+    "false_rejects": 18,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.98,
+    "frr": 1.0,
+    "false_rejects": 19,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.985,
+    "frr": 1.0,
+    "false_rejects": 19,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.99,
+    "frr": 1.0,
+    "false_rejects": 19,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 0.995,
+    "frr": 1.0,
+    "false_rejects": 19,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  },
+  {
+    "threshold": 1.0,
+    "frr": 1.0,
+    "false_rejects": 19,
+    "fa_per_hour": 0.0,
+    "false_activations": 0
+  }
+]

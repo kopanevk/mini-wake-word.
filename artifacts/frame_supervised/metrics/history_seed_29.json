@@ -1,0 +1,96 @@
+{
+  "seed": 29,
+  "history": [
+    {
+      "epoch": 1,
+      "train_batch_balanced_frame_loss": 0.4092602243026098,
+      "train_batch_unweighted_frame_loss": 0.4412830307086309,
+      "validation_balanced_frame_loss": 0.5855035020676919,
+      "validation_positive_frame_loss": 0.9262540315326891,
+      "validation_negative_frame_loss": 0.24475297260269455,
+      "validation_unweighted_frame_loss": 0.24545310576899032,
+      "validation_frame_roc_auc": 0.8625581181361061,
+      "validation_clip_max_frame_roc_auc": 0.7317211948790896,
+      "epoch_seconds": 7.405451541999355,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "train_batch_balanced_frame_loss": 0.16356589009364447,
+      "train_batch_unweighted_frame_loss": 0.19432168414195378,
+      "validation_balanced_frame_loss": 1.0726782015019414,
+      "validation_positive_frame_loss": 2.0310731586657074,
+      "validation_negative_frame_loss": 0.1142832443381755,
+      "validation_unweighted_frame_loss": 0.11625244495728075,
+      "validation_frame_roc_auc": 0.8793703513681282,
+      "validation_clip_max_frame_roc_auc": 0.7837837837837838,
+      "epoch_seconds": 7.265275334008038,
+      "best": false
+    },
+    {
+      "epoch": 3,
+      "train_batch_balanced_frame_loss": 0.07407265012462934,
+      "train_batch_unweighted_frame_loss": 0.0952831768989563,
+      "validation_balanced_frame_loss": 1.5358329588466597,
+      "validation_positive_frame_loss": 3.0221458033511515,
+      "validation_negative_frame_loss": 0.04952011434216816,
+      "validation_unweighted_frame_loss": 0.052574022529809014,
+      "validation_frame_roc_auc": 0.8930516333756563,
+      "validation_clip_max_frame_roc_auc": 0.820199146514936,
+      "epoch_seconds": 7.319076791987754,
+      "best": false
+    },
+    {
+      "epoch": 4,
+      "train_batch_balanced_frame_loss": 0.046413228635986646,
+      "train_batch_unweighted_frame_loss": 0.05816321683426698,
+      "validation_balanced_frame_loss": 2.3156424884747877,
+      "validation_positive_frame_loss": 4.616077945106908,
+      "validation_negative_frame_loss": 0.015207031842667347,
+      "validation_unweighted_frame_loss": 0.01993370694537578,
+      "validation_frame_roc_auc": 0.8925989236838829,
+      "validation_clip_max_frame_roc_auc": 0.8025604551920341,
+      "epoch_seconds": 7.3702088330173865,
+      "best": false
+    },
+    {
+      "epoch": 5,
+      "train_batch_balanced_frame_loss": 0.0312678341815869,
+      "train_batch_unweighted_frame_loss": 0.042225452611843746,
+      "validation_balanced_frame_loss": 2.543833495328904,
+      "validation_positive_frame_loss": 5.071790514494244,
+      "validation_negative_frame_loss": 0.01587647616356418,
+      "validation_unweighted_frame_loss": 0.021070636890289866,
+      "validation_frame_roc_auc": 0.8860652358896245,
+      "validation_clip_max_frame_roc_auc": 0.8291891891891892,
+      "epoch_seconds": 7.349974415963516,
+      "best": false
+    },
+    {
+      "epoch": 6,
+      "train_batch_balanced_frame_loss": 0.019809505840142568,
+      "train_batch_unweighted_frame_loss": 0.027337358507017295,
+      "validation_balanced_frame_loss": 2.9278841880351827,
+      "validation_positive_frame_loss": 5.840220883018092,
+      "validation_negative_frame_loss": 0.015547493052273677,
+      "validation_unweighted_frame_loss": 0.021531434738084842,
+      "validation_frame_roc_auc": 0.8890530942165458,
+      "validation_clip_max_frame_roc_auc": 0.834651493598862,
+      "epoch_seconds": 7.338356374995783,
+      "best": false
+    },
+    {
+      "epoch": 7,
+      "train_batch_balanced_frame_loss": 0.014835614673793317,
+      "train_batch_unweighted_frame_loss": 0.020294414920111498,
+      "validation_balanced_frame_loss": 3.5707895811741297,
+      "validation_positive_frame_loss": 7.127086759868421,
+      "validation_negative_frame_loss": 0.014492402479838844,
+      "validation_unweighted_frame_loss": 0.021799480157116028,
+      "validation_frame_roc_auc": 0.8843436485754664,
+      "validation_clip_max_frame_roc_auc": 0.8388051209103841,
+      "epoch_seconds": 7.3292955830693245,
+      "best": false
+    }
+  ]
+}

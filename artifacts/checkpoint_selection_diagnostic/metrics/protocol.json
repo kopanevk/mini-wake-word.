@@ -1,0 +1,162 @@
+{
+  "experiment": "posthoc-checkpoint-selection-diagnostic-v1",
+  "status": "post-hoc checkpoint-selection diagnostic; final model experiment",
+  "protocol_frozen_before_training": true,
+  "branches": {
+    "topk_k3": {
+      "source": "Phase 1D TOP-K(k=3)",
+      "training_objective": "unchanged TOP-K clip BCE"
+    },
+    "frame_supervised": {
+      "source": "Phase 1E frame-supervised",
+      "training_objective": "unchanged balanced frame BCE"
+    }
+  },
+  "exact_run_matrix": {
+    "topk_k3": [
+      17,
+      29,
+      43
+    ],
+    "frame_supervised": [
+      17,
+      29,
+      43
+    ],
+    "total_runs": 6
+  },
+  "only_changed_factor": "checkpoint selection and early stopping metric",
+  "checkpoint_selection": {
+    "metric": "validation clip max-valid-temporal-logit ROC AUC",
+    "direction": "maximize",
+    "patience": 6,
+    "min_delta": 0.0001,
+    "utterance_score": "max over valid (unpadded) temporal logits",
+    "classes": "positive vs negative VALIDATION utterances",
+    "identical_function_for_both_branches": "miniwakeword.checkpoint_diagnostic.clip_max_frame_metrics"
+  },
+  "frozen_training_config": {
+    "batch_size": 64,
+    "positives_per_batch": 32,
+    "tau": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "early_stopping_min_delta": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "validation_batch_size": 64,
+    "num_workers": 0,
+    "torch_threads": 4
+  },
+  "frozen_model_config": {
+    "input_channels": 40,
+    "channels": 48,
+    "stem_kernel": 3,
+    "stem_stride": 2,
+    "block_kernel": 5,
+    "block_dilations": [
+      1,
+      2,
+      4
+    ],
+    "output_channels": 1
+  },
+  "frozen_temporal_alignment": {
+    "sample_rate": 16000,
+    "frontend_win_samples": 400,
+    "frontend_hop_samples": 160,
+    "frontend_center": false,
+    "model_stem_stride": 2,
+    "model_receptive_field_frontend_frames": 59,
+    "endpoint_window_ms_each_side": 100,
+    "endpoint_window_samples_each_side": 1600,
+    "output_hop_samples": 320,
+    "output_rate_hz": 50.0,
+    "waveform_receptive_field_samples": 9680,
+    "waveform_receptive_field_ms": 605.0
+  },
+  "frozen_postprocess": {
+    "smoothing_frames": 5,
+    "refractory_frames": 50,
+    "output_rate_hz": 50.0
+  },
+  "operating_points": {
+    "fa_budgets_per_hour": [
+      0.0,
+      1.0,
+      3.663,
+      10.0
+    ],
+    "extraction": "minimum FRR among points on the frozen validation DET construction whose observed FA/hour does not exceed the named budget; ties prefer fewer FA then the higher threshold",
+    "threshold_scope": "VALIDATION only",
+    "primary_budget_fa_per_hour": 3.663,
+    "primary_budget_reason": "current ~1.007 h validation negatives: exact two-sided Poisson 95% upper rate for zero observed events is ~3.663/h"
+  },
+  "predeclared_decision": {
+    "comparison": "mean event FRR at 3.663 FA/hour",
+    "artifact_if": "frame-supervised improves over TOP-K by >= 10.0 percentage points",
+    "artifact_verdict": "CHECKPOINT_SELECTION_ARTIFACT",
+    "otherwise_verdict": "STOP_NEGATIVE_RESULT",
+    "required_improvement_percentage_points": 10.0,
+    "terminal": "STOP after this diagnostic in either case; no subsequent model experiments"
+  },
+  "preserved_original_phase1e_result": {
+    "status": "pre-specified Phase 1E result; not replaced by this diagnostic",
+    "mean_frr": 0.9824561403508771,
+    "sample_std_frr": 0.030386856273138228,
+    "mean_frr_percent": 98.24561403508771,
+    "sample_std_percentage_points": 3.0386856273138227
+  },
+  "old_selected_epochs": {
+    "topk_k3": {
+      "17": 1,
+      "29": 1,
+      "43": 1
+    },
+    "frame_supervised": {
+      "17": 1,
+      "29": 1,
+      "43": 1
+    }
+  },
+  "frozen_input_sha256": {
+    "data/splits/train_ids.txt": "9901b365208a7384caaf40094b1349b0759b6bab901c0960d5df3ae2939a720e",
+    "data/splits/val_ids.txt": "6f0b3a755a04401c55342ebed82469d22db1d44be42a3c8901e362a445db3912",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "artifacts/frontend/train_logmel_stats.npz": "91e1a9105dd37fd663fc29ed8dc006c037b407c9e6ae8a6138e5b881501c59b9",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "src/miniwakeword/pooling.py": "93a2e3ad3adcbda17b3ebc574a0cefac50ba494e5b004a4eae3ddb9a8fb6926e",
+    "src/miniwakeword/pooling_training.py": "7ae4c90fcb81108f918166f0a1dcc90f2b1ca0745e3dd9f3e0a4b06c8acaa266",
+    "src/miniwakeword/frame_supervised.py": "af1bbe30d741919f1bf78052893eba7bc487b7e0f7b18144dc0227aad8bf31c7",
+    "src/miniwakeword/evaluation.py": "ea46a9ac22b91194e19485839dd76e3dd6129d16188097b4c061782126108af5",
+    "src/miniwakeword/checkpoint_diagnostic.py": "40f0f6cd1db7a95fae51d858788e2182d60bf891010c7720f3dc220c0eedc0cf",
+    "scripts/run_checkpoint_selection_diagnostic.py": "5b02111ffd4355dabf8a2b6830c98647e6ba88bfe6ecf335e6e22c987eb84b69",
+    "reports/alisa_temporal_annotations.csv": "324cdec0fca687054d4197494f4bd2b66dd80dc82b7b635b2c22e14c56a75339"
+  },
+  "old_artifact_sha256": {
+    "artifacts/pooling_ablation/metrics/summary.json": "135b965a1c21cea11d9d90d03a62fb5f3abbcfb5c60f768f14762da7b9ced001",
+    "artifacts/frame_supervised/metrics/summary.json": "b496675dd9b45f5c50bc5ee33dade02e15d3c32b4b9689c84841ed4487c977af",
+    "artifacts/pooling_ablation/metrics/topk_k3/seed_17.json": "e8ebfd7efa7aaa485ad99119b95f59bb5ffb0af274abd2c1d4c67a0327580a81",
+    "artifacts/pooling_ablation/metrics/topk_k3/history_seed_17.json": "71c1608bfc30597f540a8a679283f585912e9bdd2abf753e39dfe22a68dddb2b",
+    "artifacts/pooling_ablation/metrics/topk_k3/seed_29.json": "a055f81ed3203f03f39e267fa61b6e2657f9d357af90166a81acee544af78fc2",
+    "artifacts/pooling_ablation/metrics/topk_k3/history_seed_29.json": "dec65181a124129f6483a99b1d2dc66e01fc8ec8adfc7f11a8ffe61c90904d59",
+    "artifacts/pooling_ablation/metrics/topk_k3/seed_43.json": "391694d9297c5daf452996560f5fee3ff0734dab5b91575a264863d4d6425126",
+    "artifacts/pooling_ablation/metrics/topk_k3/history_seed_43.json": "88674006550303ff54ee39e12df1d2ceada35649e25c20d158327896e30af42f",
+    "artifacts/frame_supervised/metrics/seed_17.json": "0246e47678b52f1de089bdba5e88d199ab43c8ad63b85b65cad8a9704fab8b6f",
+    "artifacts/frame_supervised/metrics/history_seed_17.json": "1325e9353dd4a4fe81e93021a434f64132282955f31d6d57a19a9eb3a8a1f37e",
+    "artifacts/frame_supervised/metrics/seed_29.json": "c43035aae1468abcdc47f71a1c03d4f87dfcf3a799f7a9d9b63bb541307f4a93",
+    "artifacts/frame_supervised/metrics/history_seed_29.json": "ae5bda5506684211574bc81811f7692947b5d835ad4e31a093d65617ff1a6233",
+    "artifacts/frame_supervised/metrics/seed_43.json": "ca632fab61c57a6649abb874e99c76752bd625d30d5e2b546228865029654e3a",
+    "artifacts/frame_supervised/metrics/history_seed_43.json": "f0983b61891428a1c9e14af899d419a0fc7f96472896b7f14253780a93c0e5bb"
+  },
+  "scope_guarantee": "Only frozen TRAIN and VALIDATION manifests, train/validation metadata, cached audio, and human TRAIN/VALIDATION annotations may be loaded. TEST, FA HOLDOUT, and CONFUSABLE data are not opened.",
+  "explicitly_forbidden": [
+    "TEST evaluation",
+    "FA HOLDOUT evaluation",
+    "CONFUSABLE evaluation",
+    "architecture/pooling/loss/target/threshold-rule changes",
+    "augmentation",
+    "additional seeds or runs"
+  ]
+}

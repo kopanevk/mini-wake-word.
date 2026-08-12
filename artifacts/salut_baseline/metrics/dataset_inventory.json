@@ -1,0 +1,224 @@
+{
+  "experiment": "salut-controlled-kws-v1",
+  "status": "protocol frozen before audio loading, normalization, or training",
+  "target": "салют",
+  "source": "bond005/sberdevices_golos_100h_farfield",
+  "revision": "c93949f7140beef4adc404e7b54841e957f81c54",
+  "normalization": "NFKC lowercase, regex [0-9a-zа-яё]+, exact whitespace token",
+  "split_seed": 20260811,
+  "validation_jitter_seed": 20260812,
+  "max_prefix_frames": 80,
+  "prefix_hop_ms": 10,
+  "allocation_targets": {
+    "validation_negative_hours_minimum": 3.0,
+    "fa_negative_hours_minimum": 4.0
+  },
+  "total_assigned_rows": 12419,
+  "all_ids_unique_and_disjoint": true,
+  "all_source_rows_unique": true,
+  "negative_target_leak_count": 0,
+  "inventories": {
+    "train": {
+      "total_count": 4730,
+      "total_hours": 5.208019947916667,
+      "positive_count": 1489,
+      "positive_hours": 1.7944245486111112,
+      "negative_count": 3241,
+      "negative_hours": 3.4135953993055557,
+      "official_origin_counts": {
+        "train": 4730
+      },
+      "unique_normalized_transcripts": 4622,
+      "duplicate_transcript_utterances": 108
+    },
+    "validation": {
+      "total_count": 2966,
+      "total_hours": 3.1591761284722226,
+      "positive_count": 133,
+      "positive_hours": 0.1588793923611111,
+      "negative_count": 2833,
+      "negative_hours": 3.0002967361111113,
+      "official_origin_counts": {
+        "train": 2033,
+        "validation": 933
+      },
+      "unique_normalized_transcripts": 2927,
+      "duplicate_transcript_utterances": 39
+    },
+    "test_positive": {
+      "total_count": 461,
+      "total_hours": 0.34693802083333336,
+      "positive_count": 461,
+      "positive_hours": 0.34693802083333336,
+      "negative_count": 0,
+      "negative_hours": 0.0,
+      "official_origin_counts": {
+        "test": 461
+      },
+      "unique_normalized_transcripts": 344,
+      "duplicate_transcript_utterances": 117
+    },
+    "fa_negative": {
+      "total_count": 4262,
+      "total_hours": 4.0007815625,
+      "positive_count": 0,
+      "positive_hours": 0.0,
+      "negative_count": 4262,
+      "negative_hours": 4.0007815625,
+      "official_origin_counts": {
+        "test": 1455,
+        "train": 2807
+      },
+      "unique_normalized_transcripts": 3833,
+      "duplicate_transcript_utterances": 428
+    }
+  },
+  "normalized_transcript_overlaps": {
+    "train vs validation": {
+      "shared_unique_normalized_transcripts": 83,
+      "left_utterances_in_shared_transcripts": 101,
+      "right_utterances_in_shared_transcripts": 90
+    },
+    "train vs test_positive": {
+      "shared_unique_normalized_transcripts": 3,
+      "left_utterances_in_shared_transcripts": 3,
+      "right_utterances_in_shared_transcripts": 4
+    },
+    "train vs fa_negative": {
+      "shared_unique_normalized_transcripts": 58,
+      "left_utterances_in_shared_transcripts": 68,
+      "right_utterances_in_shared_transcripts": 62
+    },
+    "validation vs test_positive": {
+      "shared_unique_normalized_transcripts": 0,
+      "left_utterances_in_shared_transcripts": 0,
+      "right_utterances_in_shared_transcripts": 0
+    },
+    "validation vs fa_negative": {
+      "shared_unique_normalized_transcripts": 54,
+      "left_utterances_in_shared_transcripts": 55,
+      "right_utterances_in_shared_transcripts": 57
+    },
+    "test_positive vs fa_negative": {
+      "shared_unique_normalized_transcripts": 0,
+      "left_utterances_in_shared_transcripts": 0,
+      "right_utterances_in_shared_transcripts": 0
+    }
+  },
+  "validation_position_jitter": {
+    "positive": {
+      "count": 133,
+      "minimum_ms": 0,
+      "mean_ms": 356.9924812030075,
+      "median_ms": 340,
+      "p25_ms": 170.0,
+      "p75_ms": 520.0,
+      "maximum_ms": 800
+    },
+    "negative": {
+      "count": 2833,
+      "minimum_ms": 0,
+      "mean_ms": 400.6530180021179,
+      "median_ms": 400,
+      "p25_ms": 200.0,
+      "p75_ms": 600.0,
+      "maximum_ms": 800
+    },
+    "all": {
+      "count": 2966,
+      "minimum_ms": 0,
+      "mean_ms": 398.69521240728255,
+      "median_ms": 400.0,
+      "p25_ms": 200.0,
+      "p75_ms": 600.0,
+      "maximum_ms": 800
+    }
+  },
+  "position_matched_validation_negative_hours": 3.3155884027777778,
+  "position_matched_one_event_step": 0.30160559108066815,
+  "position_matched_zero_event_approx_upper": 0.9048167732420044,
+  "primary_fa_budget_per_hour": 1.0,
+  "validation_fa_budgets_per_hour": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.663,
+    10.0
+  ],
+  "primary_budget_max_observed_events": 3,
+  "primary_budget_min_observed_events": 1,
+  "sampler": {
+    "batch_size": 64,
+    "positives_per_batch": 32,
+    "negatives_per_batch": 32,
+    "train_positive_count": 1489,
+    "train_negative_count": 3241,
+    "batches_per_epoch": 47,
+    "positive_slots_per_epoch": 1504,
+    "unique_positives_per_epoch": 1489,
+    "average_presentations_per_positive": 1.0100738750839489,
+    "unique_negatives_per_epoch": 1504,
+    "negative_coverage_per_epoch": 0.46405430422709043,
+    "examples_per_epoch": 3008
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "manifest_sha256": {
+    "data/splits/salut/train_ids.txt": "cac1b182093447502b74610d2af6cd1d41d00774e0aeaea479aebc9096cf2148",
+    "data/splits/salut/validation_ids.txt": "9a4962c853b16f0a404a79ff14a4409c3cb75d5687fea1273d15d6b69ad0b52f",
+    "data/splits/salut/test_positive_ids.txt": "9ee8921576224f4da895f17b30ae0250256b8b6378593b7fd6cb7a75d08941a1",
+    "data/splits/salut/fa_negative_ids.txt": "61a6b3baa5449918448297fff0b32e7de31ef4b2786a69d0881811d761862bc5",
+    "data/splits/salut/validation_original_position.jsonl": "6f47e9e76d2e6a8c29bf1d22bf0d1c7d23009ab7c38e50c1e70b19584b0b0d90",
+    "data/splits/salut/validation_position_matched.jsonl": "c4b7540636379c576a953625dfc062dc5bda7aeda158f40f814aed029fb3545e"
+  },
+  "metadata_sha256": {
+    "train": "387a165dc2f5f8cff9bf1ec57298abba40dbd1ae22ca0b7c6717fc17dd6e4bae",
+    "validation": "0d34ac0783daaedebdf354a3878d21795ba1c6a5c61779acf986a4e72b60ab55",
+    "test": "fcda928b85c98dec3fa3a61c20c6cbfa5554a1e6b3837e999b6c5b256a368740"
+  },
+  "frozen_source_sha256": {
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "src/miniwakeword/pooling.py": "93a2e3ad3adcbda17b3ebc574a0cefac50ba494e5b004a4eae3ddb9a8fb6926e"
+  },
+  "checkpoint_selection": {
+    "metric": "validation POSITION_MATCHED clip max-valid-temporal-logit ROC AUC",
+    "direction": "maximize",
+    "patience": 6,
+    "min_delta": 0.0001
+  },
+  "success_criterion": {
+    "reference_alisa_topk_mean_frr_at_3_663": 0.5263,
+    "required_improvement_percentage_points": 10.0,
+    "working_controlled_kws": {
+      "position_matched_max_frame_auc_min": 0.8,
+      "max_auc_drop_from_original": 0.05,
+      "max_frr_degradation_at_primary_budget": 0.1,
+      "position_matched_frr_at_3_663_max": 0.4263
+    },
+    "position_shortcut": {
+      "original_max_frame_auc_min": 0.8,
+      "auc_drop_greater_than": 0.05,
+      "or_frr_degradation_at_primary_budget_greater_than": 0.1
+    },
+    "fallback": "PIPELINE_OR_TASK_FAILURE"
+  },
+  "scope": {
+    "training_may_read": [
+      "train_ids.txt",
+      "validation_ids.txt",
+      "validation_original_position.jsonl",
+      "validation_position_matched.jsonl",
+      "train/validation metadata and audio only"
+    ],
+    "training_must_not_read": [
+      "test_positive_ids.txt",
+      "fa_negative_ids.txt",
+      "test audio"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "sample_number": 1,
+    "utterance_id": "farfield:train:8",
+    "figure": "01_farfield_train_8.svg"
+  },
+  {
+    "sample_number": 2,
+    "utterance_id": "farfield:train:390",
+    "figure": "02_farfield_train_390.svg"
+  },
+  {
+    "sample_number": 3,
+    "utterance_id": "farfield:train:453",
+    "figure": "03_farfield_train_453.svg"
+  },
+  {
+    "sample_number": 4,
+    "utterance_id": "farfield:train:1588",
+    "figure": "04_farfield_train_1588.svg"
+  },
+  {
+    "sample_number": 5,
+    "utterance_id": "farfield:train:2263",
+    "figure": "05_farfield_train_2263.svg"
+  },
+  {
+    "sample_number": 6,
+    "utterance_id": "farfield:train:2645",
+    "figure": "06_farfield_train_2645.svg"
+  },
+  {
+    "sample_number": 7,
+    "utterance_id": "farfield:train:2983",
+    "figure": "07_farfield_train_2983.svg"
+  },
+  {
+    "sample_number": 8,
+    "utterance_id": "farfield:train:3566",
+    "figure": "08_farfield_train_3566.svg"
+  },
+  {
+    "sample_number": 9,
+    "utterance_id": "farfield:train:3843",
+    "figure": "09_farfield_train_3843.svg"
+  },
+  {
+    "sample_number": 10,
+    "utterance_id": "farfield:train:5336",
+    "figure": "10_farfield_train_5336.svg"
+  },
+  {
+    "sample_number": 11,
+    "utterance_id": "farfield:train:5782",
+    "figure": "11_farfield_train_5782.svg"
+  },
+  {
+    "sample_number": 12,
+    "utterance_id": "farfield:train:6510",
+    "figure": "12_farfield_train_6510.svg"
+  },
+  {
+    "sample_number": 13,
+    "utterance_id": "farfield:train:7752",
+    "figure": "13_farfield_train_7752.svg"
+  },
+  {
+    "sample_number": 14,
+    "utterance_id": "farfield:train:7838",
+    "figure": "14_farfield_train_7838.svg"
+  },
+  {
+    "sample_number": 15,
+    "utterance_id": "farfield:train:8051",
+    "figure": "15_farfield_train_8051.svg"
+  },
+  {
+    "sample_number": 16,
+    "utterance_id": "farfield:train:8191",
+    "figure": "16_farfield_train_8191.svg"
+  },
+  {
+    "sample_number": 17,
+    "utterance_id": "farfield:train:8563",
+    "figure": "17_farfield_train_8563.svg"
+  },
+  {
+    "sample_number": 18,
+    "utterance_id": "farfield:train:8585",
+    "figure": "18_farfield_train_8585.svg"
+  },
+  {
+    "sample_number": 19,
+    "utterance_id": "farfield:train:9483",
+    "figure": "19_farfield_train_9483.svg"
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "seed": 43,
+  "checkpoint": "artifacts/frame_supervised/checkpoints/seed_43.pt",
+  "checkpoint_sha256": "34098215960d4a989fe040e297d26ccf8dc805269dda0dbd85ad86b5d367d9f7",
+  "checkpoint_size_bytes": 502227,
+  "efficiency": {
+    "parameters": 40561,
+    "raw_fp32_parameter_bytes": 162244,
+    "serialized_state_dict_bytes": 165957,
+    "macs_per_second": 2018400
+  },
+  "best_epoch": 1,
+  "epochs_ran": 7,
+  "train_frame_metrics": {
+    "positive_frame_count": 655,
+    "negative_frame_count": 916372,
+    "positive_frame_loss": 0.19732284432149116,
+    "negative_frame_loss": 0.31767646651111836,
+    "balanced_frame_loss": 0.25749965541630476,
+    "unweighted_valid_frame_loss": 0.3175905045619738,
+    "frame_roc_auc": 0.9622593809447632,
+    "clip_max_frame_roc_auc": 0.8500057222267636
+  },
+  "validation_frame_metrics": {
+    "positive_frame_count": 190,
+    "negative_frame_count": 184753,
+    "positive_frame_loss": 0.582895901328639,
+    "negative_frame_loss": 0.321708895626864,
+    "balanced_frame_loss": 0.4523023984777515,
+    "unweighted_valid_frame_loss": 0.32197722057860395,
+    "frame_roc_auc": 0.8833870086006722,
+    "clip_max_frame_roc_auc": 0.7599431009957326
+  },
+  "validation_inventory": {
+    "positive_count": 19,
+    "positive_hours": 0.024341701388888887,
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "one_event_fa_per_hour_step": 0.9930284403862529,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+  },
+  "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+  "selected_event_metrics": {
+    "threshold": 0.9954239130020143,
+    "positive_count": 19,
+    "false_rejects": 18,
+    "frr": 0.9473684210526315,
+    "frr_wilson_95": [
+      0.753612688331012,
+      0.9906480059376995
+    ],
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "false_activations": 0,
+    "fa_per_hour": 0.0,
+    "fa_per_hour_poisson_exact_95": [
+      0.0,
+      3.663162211091651
+    ]
+  },
+  "endpoint_timing": {
+    "positive_count": 19,
+    "positives_with_event": 1,
+    "event_detection_rate": 0.05263157894736842,
+    "median_signed_endpoint_error_sec": 0.08499999999999996,
+    "median_absolute_endpoint_error_sec": 0.08499999999999996,
+    "mean_absolute_endpoint_error_sec": 0.08499999999999996,
+    "peak_within_keyword_interval_count": 5,
+    "peak_within_keyword_interval_rate": 0.2631578947368421,
+    "peak_within_endpoint_window_count": 8,
+    "peak_within_endpoint_window_rate": 0.42105263157894735
+  },
+  "overfit_diagnostics": {
+    "train_minus_validation_frame_roc_auc": 0.07887237234409095,
+    "validation_minus_train_balanced_frame_loss": 0.19480274306144674,
+    "final_epoch_train_batch_balanced_frame_loss": 0.021619618025918802,
+    "final_epoch_validation_balanced_frame_loss": 2.987311630197904
+  }
+}

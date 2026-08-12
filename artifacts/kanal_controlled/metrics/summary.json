@@ -1,0 +1,1717 @@
+{
+  "experiment": "kanal-controlled-kws-v1",
+  "scope": "VALIDATION only; TEST/FINAL_FA_HOLDOUT/PHONETIC_CONFUSABLE sealed",
+  "protocol": "artifacts/kanal_controlled/protocol.json",
+  "protocol_sha256": "b63937fbe947ce7232df8021f04b06dc2f61bd87d12e1c43aad1e9c6ff8c863d",
+  "development_inventory": {
+    "train_count": 4905,
+    "train_positive": 267,
+    "train_negative": 4638,
+    "train_hours": 5.269620121527778,
+    "validation_count": 3282,
+    "validation_positive": 57,
+    "validation_negative": 3225,
+    "validation_hours": 3.5592480555555555,
+    "cross_id_overlap": 0,
+    "cross_exact_transcript_overlap": 0
+  },
+  "frontend_stats": {
+    "path": "artifacts/kanal_controlled/frontend_stats/train_logmel_stats.npz",
+    "sha256": "83fe3ff46e6f82865da3ec74044b13ed6653c774768d5d6707ba0a53807ff5c6",
+    "frontend_config_sha256": "9f33e03ce8c13abaa1b60b20438b5a11c5bd183eaef5eddc037c811a9889c6ba",
+    "train_snapshot_sha256": "4a071f4392d308bf5cef1bc73c0000b7ed531fd5b9ff81c6759d811b0cb66b95",
+    "frame_count": 1887270,
+    "mean": [
+      -11.072164535522461,
+      -10.135702133178711,
+      -10.000908851623535,
+      -10.624881744384766,
+      -10.925163269042969,
+      -11.123018264770508,
+      -11.606290817260742,
+      -12.496024131774902,
+      -13.078461647033691,
+      -13.473970413208008,
+      -13.726837158203125,
+      -14.028388023376465,
+      -14.3212308883667,
+      -14.564453125,
+      -14.795814514160156,
+      -14.97655963897705,
+      -15.101929664611816,
+      -15.303563117980957,
+      -15.396052360534668,
+      -15.493355751037598,
+      -15.583744049072266,
+      -15.578258514404297,
+      -15.67834758758545,
+      -15.793176651000977,
+      -15.879122734069824,
+      -15.98974323272705,
+      -16.08420753479004,
+      -16.300518035888672,
+      -16.561635971069336,
+      -16.691057205200195,
+      -16.75066375732422,
+      -16.894927978515625,
+      -17.11334800720215,
+      -17.330684661865234,
+      -17.45901107788086,
+      -17.519010543823242,
+      -17.497642517089844,
+      -17.52866554260254,
+      -17.70592498779297,
+      -18.243364334106445
+    ],
+    "std": [
+      5.025204181671143,
+      5.1188459396362305,
+      5.213780879974365,
+      5.250411510467529,
+      5.329469680786133,
+      5.423306941986084,
+      5.374195098876953,
+      5.246096611022949,
+      5.217223644256592,
+      5.180652141571045,
+      5.112509250640869,
+      5.000100612640381,
+      4.869192123413086,
+      4.7739787101745605,
+      4.7103590965271,
+      4.659130096435547,
+      4.622351169586182,
+      4.590322494506836,
+      4.58296012878418,
+      4.554439544677734,
+      4.487478256225586,
+      4.415091037750244,
+      4.34299373626709,
+      4.302261829376221,
+      4.3096489906311035,
+      4.305978298187256,
+      4.294223785400391,
+      4.249914646148682,
+      4.255727291107178,
+      4.262519836425781,
+      4.250254154205322,
+      4.213410377502441,
+      4.141247272491455,
+      4.05781888961792,
+      4.00254487991333,
+      3.983424663543701,
+      4.005138397216797,
+      4.0007734298706055,
+      3.9572536945343018,
+      3.830714464187622
+    ],
+    "scope": "TRAIN only"
+  },
+  "run_matrix": {
+    "CLEAN_BASELINE": [
+      17,
+      29,
+      43
+    ],
+    "ACOUSTIC_AUGMENTATION": [
+      17,
+      29,
+      43
+    ],
+    "total_runs": 6
+  },
+  "run_results": [
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 17,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_17.pt",
+      "checkpoint_sha256": "c75e522009bd5d0c9f4a2cf3a37b98f5a5a10ad8193c43d7a189043108d78bf6",
+      "selected_epoch": 30,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9655977152182783,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "1": 0,
+        "0": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.15794825268836346,
+        "balanced_loss": 0.2844960376648859,
+        "clip_roc_auc": 0.9629647762817898,
+        "clip_average_precision": 0.45965603717981374,
+        "max_frame_roc_auc": 0.9655977152182783
+      },
+      "primary_operating_point": {
+        "threshold": 0.9375301599502565,
+        "positive_count": 57,
+        "false_rejects": 46,
+        "frr": 0.8070175438596491,
+        "frr_wilson_95": [
+          0.6865930975223603,
+          0.8886725301994945
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 42,
+          "frr": 0.7924528301886793,
+          "wilson_95": [
+            0.6654225529835207,
+            0.8799540197358604
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9814941883087159,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9689661860466005,
+          "positive_count": 57,
+          "false_rejects": 53,
+          "frr": 0.9298245614035088,
+          "frr_wilson_95": [
+            0.832998299039663,
+            0.972373579770934
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9375301599502565,
+          "positive_count": 57,
+          "false_rejects": 46,
+          "frr": 0.8070175438596491,
+          "frr_wilson_95": [
+            0.6865930975223603,
+            0.8886725301994945
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9167048931121827,
+          "positive_count": 57,
+          "false_rejects": 44,
+          "frr": 0.7719298245614035,
+          "frr_wilson_95": [
+            0.6479398895432649,
+            0.8615810950103779
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8427439928054811,
+          "positive_count": 57,
+          "false_rejects": 39,
+          "frr": 0.6842105263157895,
+          "frr_wilson_95": [
+            0.5552022530213656,
+            0.7899571236117475
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.7449673414230348,
+          "positive_count": 57,
+          "false_rejects": 31,
+          "frr": 0.543859649122807,
+          "frr_wilson_95": [
+            0.41590685979119335,
+            0.6662739441690716
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 46
+      }
+    },
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 29,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_29.pt",
+      "checkpoint_sha256": "27bcbdfde5d16c4f779283830d0fc8ea1a5a0461b0ad55ff883c26a37a562a0a",
+      "selected_epoch": 30,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9659458724330205,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 0,
+        "1": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.3137819273654446,
+        "balanced_loss": 0.2560542088519577,
+        "clip_roc_auc": 0.9653311573507412,
+        "clip_average_precision": 0.5499997610571449,
+        "max_frame_roc_auc": 0.9659458724330205
+      },
+      "primary_operating_point": {
+        "threshold": 0.9922720193862916,
+        "positive_count": 57,
+        "false_rejects": 40,
+        "frr": 0.7017543859649122,
+        "frr_wilson_95": [
+          0.5733571989653998,
+          0.8046744992518191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 36,
+          "frr": 0.6792452830188679,
+          "wilson_95": [
+            0.545185201490326,
+            0.7890778592086491
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9986559748649598,
+          "positive_count": 57,
+          "false_rejects": 52,
+          "frr": 0.9122807017543859,
+          "frr_wilson_95": [
+            0.8105512290044132,
+            0.9619483282220778
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9966622591018678,
+          "positive_count": 57,
+          "false_rejects": 47,
+          "frr": 0.8245614035087719,
+          "frr_wilson_95": [
+            0.7063264717030607,
+            0.9018114776029004
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9922720193862916,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9841874837875367,
+          "positive_count": 57,
+          "false_rejects": 34,
+          "frr": 0.5964912280701754,
+          "frr_wilson_95": [
+            0.4669729242085391,
+            0.7138248445040439
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9651514291763307,
+          "positive_count": 57,
+          "false_rejects": 28,
+          "frr": 0.49122807017543857,
+          "frr_wilson_95": [
+            0.3661628241840743,
+            0.6174010150238727
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.92589008808136,
+          "positive_count": 57,
+          "false_rejects": 26,
+          "frr": 0.45614035087719296,
+          "frr_wilson_95": [
+            0.3337260558309283,
+            0.5840931402088065
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 40
+      }
+    },
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 43,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_43.pt",
+      "checkpoint_sha256": "9c53745439276abbe0b52661155658bf6706de3869239fa8dd6f482aaa942010",
+      "selected_epoch": 28,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9524058207534339,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 0,
+        "1": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.3490295848228739,
+        "balanced_loss": 0.3003401799505929,
+        "clip_roc_auc": 0.9542880456956344,
+        "clip_average_precision": 0.45896077351309417,
+        "max_frame_roc_auc": 0.9524058207534339
+      },
+      "primary_operating_point": {
+        "threshold": 0.9962537288665773,
+        "positive_count": 57,
+        "false_rejects": 50,
+        "frr": 0.8771929824561403,
+        "frr_wilson_95": [
+          0.7675355156482598,
+          0.9392193984100191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 46,
+          "frr": 0.8679245283018868,
+          "wilson_95": [
+            0.7515974469109508,
+            0.9345214671553674
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9993909597396852,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9978761076927186,
+          "positive_count": 57,
+          "false_rejects": 53,
+          "frr": 0.9298245614035088,
+          "frr_wilson_95": [
+            0.832998299039663,
+            0.972373579770934
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9962537288665773,
+          "positive_count": 57,
+          "false_rejects": 50,
+          "frr": 0.8771929824561403,
+          "frr_wilson_95": [
+            0.7675355156482598,
+            0.9392193984100191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9944907426834108,
+          "positive_count": 57,
+          "false_rejects": 48,
+          "frr": 0.8421052631578947,
+          "frr_wilson_95": [
+            0.7263682305936197,
+            0.9146420402964472
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9855456948280336,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9568974375724794,
+          "positive_count": 57,
+          "false_rejects": 28,
+          "frr": 0.49122807017543857,
+          "frr_wilson_95": [
+            0.3661628241840743,
+            0.6174010150238727
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 50
+      }
+    },
+    {
+      "arm": "ACOUSTIC_AUGMENTATION",
+      "seed": 17,
+      "checkpoint": "artifacts/kanal_controlled/augmented/checkpoints/seed_17.pt",
+      "checkpoint_sha256": "5795810c8f879d92f32f8bf0f54784f8c80db938850d6886c851f33ea836ddad",
+      "selected_epoch": 2,
+      "epochs_ran": 8,
+      "best_validation_max_frame_roc_auc": 0.586438188494492,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 8,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "background_only": 468,
+          "clean": 669,
+          "gain_and_background": 684,
+          "gain_only": 483
+        },
+        "1": {
+          "background_only": 457,
+          "clean": 680,
+          "gain_and_background": 699,
+          "gain_only": 468
+        }
+      },
+      "peak_rescales_by_label": {
+        "1": 166,
+        "0": 239
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.7362793557604662,
+        "balanced_loss": 0.6915209164438516,
+        "clip_roc_auc": 0.5894084047327621,
+        "clip_average_precision": 0.022245332614277795,
+        "max_frame_roc_auc": 0.586438188494492
+      },
+      "primary_operating_point": {
+        "threshold": 0.5321226716041566,
+        "positive_count": 57,
+        "false_rejects": 57,
+        "frr": 1.0,
+        "frr_wilson_95": [
+          0.9368611651470209,
+          0.9999999999999998
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 53,
+          "frr": 1.0,
+          "wilson_95": [
+            0.932418011423458,
+            0.9999999999999999
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.5322840213775636,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5321912765502931,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5321226716041566,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5319998860359193,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5317955017089845,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5316490530967714,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 57
+      }
+    },
+    {
+      "arm": "ACOUSTIC_AUGMENTATION",
+      "seed": 29,
+      "checkpoint": "artifacts/kanal_controlled/augmented/checkpoints/seed_29.pt",
+      "checkpoint_sha256": "30c7875c94f1ff4bbf2c2833aa42918e956b1e5b35d0373916c8bcbe8a00fc11",
+      "selected_epoch": 27,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9750251597987216,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "background_only": 1742,
+          "clean": 2589,
+          "gain_and_background": 2575,
+          "gain_only": 1734
+        },
+        "1": {
+          "background_only": 1723,
+          "clean": 2594,
+          "gain_and_background": 2565,
+          "gain_only": 1758
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 866,
+        "1": 665
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.17167416366558305,
+        "balanced_loss": 0.21485709590747537,
+        "clip_roc_auc": 0.9723378212974296,
+        "clip_average_precision": 0.6196260235641036,
+        "max_frame_roc_auc": 0.9750251597987216
+      },
+      "primary_operating_point": {
+        "threshold": 0.940914273262024,
+        "positive_count": 57,
+        "false_rejects": 40,
+        "frr": 0.7017543859649122,
+        "frr_wilson_95": [
+          0.5733571989653998,
+          0.8046744992518191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 36,
+          "frr": 0.6792452830188679,
+          "wilson_95": [
+            0.545185201490326,
+            0.7890778592086491
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9724507927894593,
+          "positive_count": 57,
+          "false_rejects": 44,
+          "frr": 0.7719298245614035,
+          "frr_wilson_95": [
+            0.6479398895432649,
+            0.8615810950103779
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.96418434381485,
+          "positive_count": 57,
+          "false_rejects": 43,
+          "frr": 0.7543859649122807,
+          "frr_wilson_95": [
+            0.628977037672441,
+            0.847671625297096
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.940914273262024,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9346784949302674,
+          "positive_count": 57,
+          "false_rejects": 38,
+          "frr": 0.6666666666666666,
+          "frr_wilson_95": [
+            0.5372251158005144,
+            0.7750619392484925
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8469205498695375,
+          "positive_count": 57,
+          "false_rejects": 27,
+          "frr": 0.47368421052631576,
+          "frr_wilson_95": [
+            0.3498716798112528,
+            0.6008198378125881
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.7671635746955873,
+          "positive_count": 57,
+          "false_rejects": 21,
+          "frr": 0.3684210526315789,
+          "frr_wilson_95": [
+            0.255235570344157,
+            0.4982220177750478
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 40
+      }
+    },
+    {
+      "arm": "ACOUSTIC_AUGMENTATION",
+      "seed": 43,
+      "checkpoint": "artifacts/kanal_controlled/augmented/checkpoints/seed_43.pt",
+      "checkpoint_sha256": "5c36dae68207020ac5ff630b527a3e86f84babefe31fa349aebb983e964df4ba",
+      "selected_epoch": 21,
+      "epochs_ran": 27,
+      "best_validation_max_frame_roc_auc": 0.9734149326805386,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 27,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "background_only": 1611,
+          "clean": 2369,
+          "gain_and_background": 2260,
+          "gain_only": 1536
+        },
+        "1": {
+          "background_only": 1559,
+          "clean": 2315,
+          "gain_and_background": 2364,
+          "gain_only": 1538
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 819,
+        "1": 590
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.37067317541270495,
+        "balanced_loss": 0.25138529413764477,
+        "clip_roc_auc": 0.9713205494356045,
+        "clip_average_precision": 0.6184321443010505,
+        "max_frame_roc_auc": 0.9734149326805386
+      },
+      "primary_operating_point": {
+        "threshold": 0.955117702484131,
+        "positive_count": 57,
+        "false_rejects": 40,
+        "frr": 0.7017543859649122,
+        "frr_wilson_95": [
+          0.5733571989653998,
+          0.8046744992518191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 3,
+          "frr": 0.75,
+          "wilson_95": [
+            0.30064184258240184,
+            0.9544127391902995
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 37,
+          "frr": 0.6981132075471698,
+          "wilson_95": [
+            0.5646316733114988,
+            0.8048169727242108
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9854100942611695,
+          "positive_count": 57,
+          "false_rejects": 45,
+          "frr": 0.7894736842105263,
+          "frr_wilson_95": [
+            0.6671387891680949,
+            0.8752545169696542
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.984100639820099,
+          "positive_count": 57,
+          "false_rejects": 45,
+          "frr": 0.7894736842105263,
+          "frr_wilson_95": [
+            0.6671387891680949,
+            0.8752545169696542
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 1,
+          "fa_per_hour": 0.28572230464682385,
+          "fa_per_hour_poisson_exact_95": [
+            0.007233862445877065,
+            1.5919427903293057
+          ],
+          "requested_fa_budget_per_hour": 0.5,
+          "maximum_allowed_events": 1,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.955117702484131,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 1.0,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9486177563667298,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9152024984359742,
+          "positive_count": 57,
+          "false_rejects": 32,
+          "frr": 0.5614035087719298,
+          "frr_wilson_95": [
+            0.43278009454231503,
+            0.6822730310020559
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8605959415435792,
+          "positive_count": 57,
+          "false_rejects": 23,
+          "frr": 0.40350877192982454,
+          "frr_wilson_95": [
+            0.28617515549595607,
+            0.5330270757914608
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 40
+      }
+    }
+  ],
+  "aggregate": {
+    "CLEAN_BASELINE": {
+      "selected_epoch": {
+        "mean": 29.333333333333332,
+        "sample_std": 1.1547005383792515
+      },
+      "clip_roc_auc": {
+        "mean": 0.9608613264427218,
+        "sample_std": 0.005814288836641587
+      },
+      "max_frame_roc_auc": {
+        "mean": 0.9613164694682442,
+        "sample_std": 0.007718811356070793
+      },
+      "primary_frr": {
+        "mean": 0.7953216374269005,
+        "sample_std": 0.08830215713766958
+      },
+      "primary_fa_per_hour": {
+        "mean": 0.8571669139404715,
+        "sample_std": 0.0
+      },
+      "primary_false_rejects": {
+        "mean": 45.333333333333336,
+        "sample_std": 5.033222956847166
+      },
+      "primary_false_activations": {
+        "mean": 3.0,
+        "sample_std": 0.0
+      },
+      "middle_primary_frr": {
+        "mean": 0.779874213836478,
+        "sample_std": 0.09496647088390883
+      }
+    },
+    "ACOUSTIC_AUGMENTATION": {
+      "selected_epoch": {
+        "mean": 16.666666666666668,
+        "sample_std": 13.051181300301261
+      },
+      "clip_roc_auc": {
+        "mean": 0.8443555918219321,
+        "sample_std": 0.22079132651447247
+      },
+      "max_frame_roc_auc": {
+        "mean": 0.8449594269912507,
+        "sample_std": 0.2238874075808341
+      },
+      "primary_frr": {
+        "mean": 0.8011695906432749,
+        "sample_std": 0.17219218554778315
+      },
+      "primary_fa_per_hour": {
+        "mean": 0.8571669139404715,
+        "sample_std": 0.0
+      },
+      "primary_false_rejects": {
+        "mean": 45.666666666666664,
+        "sample_std": 9.814954576223638
+      },
+      "primary_false_activations": {
+        "mean": 3.0,
+        "sample_std": 0.0
+      },
+      "middle_primary_frr": {
+        "mean": 0.7924528301886792,
+        "sample_std": 0.17998852856923506
+      }
+    }
+  },
+  "verdict": {
+    "pipeline_verdict": "PIPELINE_FAILURE",
+    "augmentation_verdict": "NOT_ASSESSED_AS_PIPELINE_FAILED",
+    "arm_working_checks": {
+      "CLEAN_BASELINE": {
+        "mean_max_frame_auc": 0.9613164694682442,
+        "minimum_seed_max_frame_auc": 0.9524058207534339,
+        "mean_primary_frr": 0.7953216374269005,
+        "mean_middle_primary_frr": 0.779874213836478,
+        "passes": false
+      },
+      "ACOUSTIC_AUGMENTATION": {
+        "mean_max_frame_auc": 0.8449594269912507,
+        "minimum_seed_max_frame_auc": 0.586438188494492,
+        "mean_primary_frr": 0.8011695906432749,
+        "mean_middle_primary_frr": 0.7924528301886792,
+        "passes": false
+      }
+    },
+    "paired_primary_frr_improvement_percentage_points": [
+      -19.298245614035093,
+      0.0,
+      17.543859649122805
+    ],
+    "mean_primary_frr_improvement_percentage_points": -0.5847953216374293,
+    "improved_seed_count": 1,
+    "mean_max_frame_auc_drop_clean_minus_augmented": 0.11635704247699352,
+    "gate": {
+      "primary_fa_per_hour": 1.0,
+      "working_min_mean_max_frame_auc": 0.9,
+      "working_min_seed_max_frame_auc": 0.8,
+      "working_max_mean_primary_frr": 0.5,
+      "working_max_mean_middle_primary_frr": 0.55,
+      "augmentation_min_mean_frr_improvement_pp": 5.0,
+      "augmentation_min_improved_seed_count": 2,
+      "augmentation_max_mean_auc_drop": 0.01
+    },
+    "test_fa_confusable_action": "KEEP_SEALED; STOP after validation in this task"
+  },
+  "augmentation_presentation_summary": {
+    "0": {
+      "background_only": 3821,
+      "clean": 5627,
+      "gain_and_background": 5519,
+      "gain_only": 3753
+    },
+    "1": {
+      "background_only": 3739,
+      "clean": 5589,
+      "gain_and_background": 5628,
+      "gain_only": 3764
+    }
+  },
+  "representative_runs_for_error_and_train_negative_analysis": {
+    "CLEAN_BASELINE": {
+      "seed": 29,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_29.pt"
+    },
+    "ACOUSTIC_AUGMENTATION": {
+      "seed": 29,
+      "checkpoint": "artifacts/kanal_controlled/augmented/checkpoints/seed_29.pt"
+    }
+  },
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.3.5",
+    "torch": "2.13.0",
+    "device": "cpu"
+  },
+  "stop": "No TEST/FA/confusable access and no further experiment in this task"
+}

@@ -1,0 +1,461 @@
+{
+  "experiment": "phase1e-frame-supervised-standard-conv-v1",
+  "protocol": {
+    "experiment": "phase1e-frame-supervised-standard-conv-v1",
+    "scope": "single predeclared endpoint-supervision experiment; TRAIN/VALIDATION only",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "model_config": {
+      "input_channels": 40,
+      "channels": 48,
+      "stem_kernel": 3,
+      "stem_stride": 2,
+      "block_kernel": 5,
+      "block_dilations": [
+        1,
+        2,
+        4
+      ],
+      "output_channels": 1
+    },
+    "model_source_sha256": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "alignment": {
+      "sample_rate": 16000,
+      "frontend_win_samples": 400,
+      "frontend_hop_samples": 160,
+      "frontend_center": false,
+      "model_stem_stride": 2,
+      "model_receptive_field_frontend_frames": 59,
+      "endpoint_window_ms_each_side": 100,
+      "endpoint_window_samples_each_side": 1600,
+      "output_hop_samples": 320,
+      "output_rate_hz": 50.0,
+      "waveform_receptive_field_samples": 9680,
+      "waveform_receptive_field_ms": 605.0
+    },
+    "target_definition": "1 iff abs((400 + 320*j) - ceil(keyword_end_sec*16000)) <= 1600 samples; 0 otherwise",
+    "loss": {
+      "criterion": "BCEWithLogitsLoss(reduction=none)",
+      "reduction": "0.5*mean(target frames) + 0.5*mean(valid background frames)",
+      "pos_weight": null,
+      "balanced_window_sampling": null,
+      "existing_clip_batch_sampler": "32 positive utterances + 32 negative utterances"
+    },
+    "training_config": {
+      "batch_size": 64,
+      "positives_per_batch": 32,
+      "tau": 0.5,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "early_stopping_patience": 6,
+      "early_stopping_min_delta": 0.0001,
+      "gradient_clip_norm": 1.0,
+      "validation_batch_size": 64,
+      "num_workers": 0,
+      "torch_threads": 4
+    },
+    "checkpoint_selection": "minimum balanced VALIDATION frame BCE",
+    "postprocess": {
+      "smoothing_frames": 5,
+      "refractory_frames": 50,
+      "output_rate_hz": 50.0
+    },
+    "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+    "threshold_selection_scope": "VALIDATION only",
+    "verdict_rule_frozen_before_training": {
+      "A_TEMPORAL_SUPERVISION_WORKS": "mean validation FRR <= 0.50, absolute FRR improvement vs Phase 1D TOP-K >= 0.30, and mean fraction of positive raw-score peaks inside the fixed endpoint window >= 0.75",
+      "B_PARTIAL_IMPROVEMENT": "A is not met, but absolute mean FRR improvement vs Phase 1D TOP-K >= 0.10",
+      "C_TEMPORAL_SUPERVISION_FAILED": "absolute mean FRR improvement vs Phase 1D TOP-K < 0.10"
+    },
+    "phase1d_topk_comparison": {
+      "clip_roc_auc": 0.9329350403034614,
+      "max_frame_roc_auc": 0.942076813655761,
+      "event_frr": 0.8245614035087719,
+      "source_sha256": "135b965a1c21cea11d9d90d03a62fb5f3abbcfb5c60f768f14762da7b9ced001"
+    },
+    "train_target_inventory": {
+      "utterance_count": 4770,
+      "positive_utterance_count": 65,
+      "negative_utterance_count": 4705,
+      "positive_target_frame_count": 655,
+      "positive_target_frames_min": 10,
+      "positive_target_frames_median": 10,
+      "positive_target_frames_max": 11,
+      "valid_background_frame_count": 916372
+    },
+    "validation_target_inventory": {
+      "utterance_count": 944,
+      "positive_utterance_count": 19,
+      "negative_utterance_count": 925,
+      "positive_target_frame_count": 190,
+      "positive_target_frames_min": 10,
+      "positive_target_frames_median": 10,
+      "positive_target_frames_max": 10,
+      "valid_background_frame_count": 184753
+    },
+    "frozen_input_sha256": {
+      "data/splits/train_ids.txt": "9901b365208a7384caaf40094b1349b0759b6bab901c0960d5df3ae2939a720e",
+      "data/splits/val_ids.txt": "6f0b3a755a04401c55342ebed82469d22db1d44be42a3c8901e362a445db3912",
+      "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+      "artifacts/frontend/train_logmel_stats.npz": "91e1a9105dd37fd663fc29ed8dc006c037b407c9e6ae8a6138e5b881501c59b9",
+      "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+      "reports/alisa_temporal_annotations.csv": "324cdec0fca687054d4197494f4bd2b66dd80dc82b7b635b2c22e14c56a75339"
+    },
+    "scope_guarantee": "Only train_ids.txt, val_ids.txt, farfield_train/validation metadata, and their cached audio are loaded; final TEST, FA audio, and CONFUSABLE are not read."
+  },
+  "architecture": {
+    "config": {
+      "input_channels": 40,
+      "channels": 48,
+      "stem_kernel": 3,
+      "stem_stride": 2,
+      "block_kernel": 5,
+      "block_dilations": [
+        1,
+        2,
+        4
+      ],
+      "output_channels": 1
+    },
+    "parameters": 40561,
+    "raw_fp32_parameter_bytes": 162244,
+    "serialized_state_dict_bytes": 165957,
+    "macs_per_second": 2018400,
+    "receptive_field": {
+      "input_frames": 59,
+      "output_stride_frames": 2,
+      "waveform_span_ms": 605.0,
+      "output_scores_per_second": 50.0
+    }
+  },
+  "train_inventory": {
+    "total_count": 4770,
+    "total_hours": 5.114482604166667,
+    "positive_count": 65,
+    "positive_hours": 0.08074637152777778,
+    "negative_count": 4705,
+    "negative_hours": 5.033736232638889,
+    "one_event_fa_per_hour_step": 0.1986595947391863,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 0.5959787842175589,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 0.7328312973959847
+  },
+  "validation_inventory": {
+    "total_count": 944,
+    "total_hours": 1.031362204861111,
+    "positive_count": 19,
+    "positive_hours": 0.024341701388888887,
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "one_event_fa_per_hour_step": 0.9930284403862529,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+  },
+  "seed_results": [
+    {
+      "seed": 17,
+      "checkpoint": "artifacts/frame_supervised/checkpoints/seed_17.pt",
+      "checkpoint_sha256": "cb45db7a7ad6e6109042e77c2b52429b84caa649bbc6fa003b437b4f5eb63a45",
+      "checkpoint_size_bytes": 502227,
+      "efficiency": {
+        "parameters": 40561,
+        "raw_fp32_parameter_bytes": 162244,
+        "serialized_state_dict_bytes": 165957,
+        "macs_per_second": 2018400
+      },
+      "best_epoch": 1,
+      "epochs_ran": 7,
+      "train_frame_metrics": {
+        "positive_frame_count": 655,
+        "negative_frame_count": 916372,
+        "positive_frame_loss": 0.20516215171522767,
+        "negative_frame_loss": 0.3934788172304752,
+        "balanced_frame_loss": 0.2993204844728514,
+        "unweighted_valid_frame_loss": 0.393344307307916,
+        "frame_roc_auc": 0.9479904340991823,
+        "clip_max_frame_roc_auc": 0.7998659364015368
+      },
+      "validation_frame_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 0.4552372179533306,
+        "negative_frame_loss": 0.40046696742576576,
+        "balanced_frame_loss": 0.42785209268954816,
+        "unweighted_valid_frame_loss": 0.40052323553743585,
+        "frame_roc_auc": 0.8881961321331724,
+        "clip_max_frame_roc_auc": 0.756642958748222
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+      "selected_event_metrics": {
+        "threshold": 0.9977920055389405,
+        "positive_count": 19,
+        "false_rejects": 19,
+        "frr": 1.0,
+        "frr_wilson_95": [
+          0.8318207759473837,
+          1.0
+        ],
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "false_activations": 0,
+        "fa_per_hour": 0.0,
+        "fa_per_hour_poisson_exact_95": [
+          0.0,
+          3.663162211091651
+        ]
+      },
+      "endpoint_timing": {
+        "positive_count": 19,
+        "positives_with_event": 0,
+        "event_detection_rate": 0.0,
+        "median_signed_endpoint_error_sec": null,
+        "median_absolute_endpoint_error_sec": null,
+        "mean_absolute_endpoint_error_sec": null,
+        "peak_within_keyword_interval_count": 4,
+        "peak_within_keyword_interval_rate": 0.21052631578947367,
+        "peak_within_endpoint_window_count": 11,
+        "peak_within_endpoint_window_rate": 0.5789473684210527
+      },
+      "overfit_diagnostics": {
+        "train_minus_validation_frame_roc_auc": 0.05979430196600988,
+        "validation_minus_train_balanced_frame_loss": 0.12853160821669674,
+        "final_epoch_train_batch_balanced_frame_loss": 0.020570402530332408,
+        "final_epoch_validation_balanced_frame_loss": 2.930086643659188
+      }
+    },
+    {
+      "seed": 29,
+      "checkpoint": "artifacts/frame_supervised/checkpoints/seed_29.pt",
+      "checkpoint_sha256": "2a92279346ce2e43d49bca85a3b429c5dff21fd8ebbc61b954c2b0b838852f88",
+      "checkpoint_size_bytes": 502227,
+      "efficiency": {
+        "parameters": 40561,
+        "raw_fp32_parameter_bytes": 162244,
+        "serialized_state_dict_bytes": 165957,
+        "macs_per_second": 2018400
+      },
+      "best_epoch": 1,
+      "epochs_ran": 7,
+      "train_frame_metrics": {
+        "positive_frame_count": 655,
+        "negative_frame_count": 916372,
+        "positive_frame_loss": 0.19674422308688855,
+        "negative_frame_loss": 0.24941075749583003,
+        "balanced_frame_loss": 0.2230774902913593,
+        "unweighted_valid_frame_loss": 0.24937313987892396,
+        "frame_roc_auc": 0.9709469816634686,
+        "clip_max_frame_roc_auc": 0.8639385269353388
+      },
+      "validation_frame_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 0.9262540315326891,
+        "negative_frame_loss": 0.24475297260269455,
+        "balanced_frame_loss": 0.5855035020676919,
+        "unweighted_valid_frame_loss": 0.24545310576899032,
+        "frame_roc_auc": 0.8625581181361061,
+        "clip_max_frame_roc_auc": 0.7317211948790896
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+      "selected_event_metrics": {
+        "threshold": 0.9960930347442628,
+        "positive_count": 19,
+        "false_rejects": 19,
+        "frr": 1.0,
+        "frr_wilson_95": [
+          0.8318207759473837,
+          1.0
+        ],
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "false_activations": 0,
+        "fa_per_hour": 0.0,
+        "fa_per_hour_poisson_exact_95": [
+          0.0,
+          3.663162211091651
+        ]
+      },
+      "endpoint_timing": {
+        "positive_count": 19,
+        "positives_with_event": 0,
+        "event_detection_rate": 0.0,
+        "median_signed_endpoint_error_sec": null,
+        "median_absolute_endpoint_error_sec": null,
+        "mean_absolute_endpoint_error_sec": null,
+        "peak_within_keyword_interval_count": 7,
+        "peak_within_keyword_interval_rate": 0.3684210526315789,
+        "peak_within_endpoint_window_count": 8,
+        "peak_within_endpoint_window_rate": 0.42105263157894735
+      },
+      "overfit_diagnostics": {
+        "train_minus_validation_frame_roc_auc": 0.10838886352736254,
+        "validation_minus_train_balanced_frame_loss": 0.3624260117763326,
+        "final_epoch_train_batch_balanced_frame_loss": 0.014835614673793317,
+        "final_epoch_validation_balanced_frame_loss": 3.5707895811741297
+      }
+    },
+    {
+      "seed": 43,
+      "checkpoint": "artifacts/frame_supervised/checkpoints/seed_43.pt",
+      "checkpoint_sha256": "34098215960d4a989fe040e297d26ccf8dc805269dda0dbd85ad86b5d367d9f7",
+      "checkpoint_size_bytes": 502227,
+      "efficiency": {
+        "parameters": 40561,
+        "raw_fp32_parameter_bytes": 162244,
+        "serialized_state_dict_bytes": 165957,
+        "macs_per_second": 2018400
+      },
+      "best_epoch": 1,
+      "epochs_ran": 7,
+      "train_frame_metrics": {
+        "positive_frame_count": 655,
+        "negative_frame_count": 916372,
+        "positive_frame_loss": 0.19732284432149116,
+        "negative_frame_loss": 0.31767646651111836,
+        "balanced_frame_loss": 0.25749965541630476,
+        "unweighted_valid_frame_loss": 0.3175905045619738,
+        "frame_roc_auc": 0.9622593809447632,
+        "clip_max_frame_roc_auc": 0.8500057222267636
+      },
+      "validation_frame_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 0.582895901328639,
+        "negative_frame_loss": 0.321708895626864,
+        "balanced_frame_loss": 0.4523023984777515,
+        "unweighted_valid_frame_loss": 0.32197722057860395,
+        "frame_roc_auc": 0.8833870086006722,
+        "clip_max_frame_roc_auc": 0.7599431009957326
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+      "selected_event_metrics": {
+        "threshold": 0.9954239130020143,
+        "positive_count": 19,
+        "false_rejects": 18,
+        "frr": 0.9473684210526315,
+        "frr_wilson_95": [
+          0.753612688331012,
+          0.9906480059376995
+        ],
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "false_activations": 0,
+        "fa_per_hour": 0.0,
+        "fa_per_hour_poisson_exact_95": [
+          0.0,
+          3.663162211091651
+        ]
+      },
+      "endpoint_timing": {
+        "positive_count": 19,
+        "positives_with_event": 1,
+        "event_detection_rate": 0.05263157894736842,
+        "median_signed_endpoint_error_sec": 0.08499999999999996,
+        "median_absolute_endpoint_error_sec": 0.08499999999999996,
+        "mean_absolute_endpoint_error_sec": 0.08499999999999996,
+        "peak_within_keyword_interval_count": 5,
+        "peak_within_keyword_interval_rate": 0.2631578947368421,
+        "peak_within_endpoint_window_count": 8,
+        "peak_within_endpoint_window_rate": 0.42105263157894735
+      },
+      "overfit_diagnostics": {
+        "train_minus_validation_frame_roc_auc": 0.07887237234409095,
+        "validation_minus_train_balanced_frame_loss": 0.19480274306144674,
+        "final_epoch_train_batch_balanced_frame_loss": 0.021619618025918802,
+        "final_epoch_validation_balanced_frame_loss": 2.987311630197904
+      }
+    }
+  ],
+  "mean_and_sample_std_across_seeds": {
+    "validation_balanced_frame_loss": {
+      "mean": 0.48855266441166384,
+      "sample_std": 0.08484723363161753
+    },
+    "validation_frame_roc_auc": {
+      "mean": 0.8780470862899836,
+      "sample_std": 0.01362765637010213
+    },
+    "validation_clip_max_frame_roc_auc": {
+      "mean": 0.7494357515410147,
+      "sample_std": 0.01542973988795235
+    },
+    "validation_frr": {
+      "mean": 0.9824561403508771,
+      "sample_std": 0.030386856273138228
+    },
+    "validation_fa_per_hour": {
+      "mean": 0.0,
+      "sample_std": 0.0
+    },
+    "selected_threshold": {
+      "mean": 0.9964363177617392,
+      "sample_std": 0.0012207980948655067
+    },
+    "peak_within_endpoint_window_rate": {
+      "mean": 0.47368421052631576,
+      "sample_std": 0.09116056881941462
+    },
+    "median_absolute_endpoint_error_sec": {
+      "mean": 0.08499999999999996,
+      "sample_std": 0.0,
+      "seed_count": 1,
+      "total_seed_count": 3
+    }
+  },
+  "selected_seed_by_min_validation_frame_loss": 17,
+  "selected_checkpoint": "artifacts/frame_supervised/checkpoints/seed_17.pt",
+  "cpu_benchmark": {
+    "input_shape": [
+      1,
+      40,
+      100
+    ],
+    "represented_audio_seconds": 1.015,
+    "threads": 1,
+    "warmup": 50,
+    "repetitions": 300,
+    "median_latency_ms": 0.110125,
+    "p95_latency_ms": 0.111917,
+    "rtf_median": 0.00010849753694581282
+  },
+  "phase1d_topk_comparison": {
+    "clip_roc_auc": 0.9329350403034614,
+    "max_frame_roc_auc": 0.942076813655761,
+    "event_frr": 0.8245614035087719,
+    "source_sha256": "135b965a1c21cea11d9d90d03a62fb5f3abbcfb5c60f768f14762da7b9ced001"
+  },
+  "mean_frr_improvement_percentage_points": -15.78947368421052,
+  "verdict": "C. TEMPORAL SUPERVISION FAILED",
+  "verdict_explanation": "Mean event FRR does not improve by the predeclared 10-percentage-point minimum.",
+  "scope_guarantee": "Only train_ids.txt, val_ids.txt, farfield_train/validation metadata, and their cached audio are loaded; final TEST, FA audio, and CONFUSABLE are not read."
+}

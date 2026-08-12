@@ -1,0 +1,5 @@
+{
+  "rejected_protocol_sha256": "a56c1b9e4bc91075d64563cf829bf4baf44e5c005f0810170b39096f3747d587",
+  "experiment_gradients_run": false,
+  "reason": "draft development assignment included upstream source-split=test rows; replaced before gradients with a stricter source-test sealed scope"
+}

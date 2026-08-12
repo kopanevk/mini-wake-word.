@@ -1,0 +1,1445 @@
+{
+  "scope": "VALIDATION only",
+  "arm": "CLEAN_BASELINE",
+  "seed": 17,
+  "threshold": 0.9375301599502565,
+  "highest_scoring_validation_negatives": [
+    {
+      "utterance_id": "farfield:train:7951",
+      "transcript": "афина телеканал квн тв",
+      "normalized_transcript": "афина телеканал квн тв",
+      "score": 0.9814941883087158,
+      "topk_pooled_logit": 5.093507766723633,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.5045625,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:7017",
+      "transcript": "афина открой телеканал супер",
+      "normalized_transcript": "афина открой телеканал супер",
+      "score": 0.9689661860466003,
+      "topk_pooled_logit": 6.940121173858643,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.7320625,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6321",
+      "transcript": "смотреть телеканал первый образовательный",
+      "normalized_transcript": "смотреть телеканал первый образовательный",
+      "score": 0.9595162868499756,
+      "topk_pooled_logit": 6.571954250335693,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.111875,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:8930",
+      "transcript": "афина любимое место отдыха алымовой",
+      "normalized_transcript": "афина любимое место отдыха алымовой",
+      "score": 0.9375301599502563,
+      "topk_pooled_logit": 4.643936634063721,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.599875,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6116",
+      "transcript": "афина кто участвовал в бою в коралловом море",
+      "normalized_transcript": "афина кто участвовал в бою в коралловом море",
+      "score": 0.9285505414009094,
+      "topk_pooled_logit": 3.4318792819976807,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 5.5645625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:1393",
+      "transcript": "афина поставь охотник и рыболов",
+      "normalized_transcript": "афина поставь охотник и рыболов",
+      "score": 0.9168985486030579,
+      "topk_pooled_logit": 4.33931827545166,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.399125,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:5714",
+      "transcript": "скажи пожалуйста сколько будет стоить три тысячи минус тридцать процентов",
+      "normalized_transcript": "скажи пожалуйста сколько будет стоить три тысячи минус тридцать процентов",
+      "score": 0.9167048931121826,
+      "topk_pooled_logit": 4.649742603302002,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.78825,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6605",
+      "transcript": "афина к чему это могло привести",
+      "normalized_transcript": "афина к чему это могло привести",
+      "score": 0.9104548692703247,
+      "topk_pooled_logit": 3.333043336868286,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.6155625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6016",
+      "transcript": "сбер сколько кругов кровообращения имеет кровеносная система человека",
+      "normalized_transcript": "сбер сколько кругов кровообращения имеет кровеносная система человека",
+      "score": 0.8983272314071655,
+      "topk_pooled_logit": 4.5107102394104,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 7.418625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:5226",
+      "transcript": "салют смотреть телеканал ржд тв",
+      "normalized_transcript": "салют смотреть телеканал ржд тв",
+      "score": 0.8976180553436279,
+      "topk_pooled_logit": 4.580764293670654,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 5.55525,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6818",
+      "transcript": "есть ли она вообще если есть то сколько им лет",
+      "normalized_transcript": "есть ли она вообще если есть то сколько им лет",
+      "score": 0.8946340084075928,
+      "topk_pooled_logit": 3.6847445964813232,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.9613125,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:2576",
+      "transcript": "джой что такое налоговый вычет",
+      "normalized_transcript": "джой что такое налоговый вычет",
+      "score": 0.877728283405304,
+      "topk_pooled_logit": 2.622023344039917,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.503,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:1675",
+      "transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+      "normalized_transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+      "score": 0.876000165939331,
+      "topk_pooled_logit": 4.265879154205322,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.8330625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:8662",
+      "transcript": "сбер какие фильмы снял и сыграл в них стив бушеми",
+      "normalized_transcript": "сбер какие фильмы снял и сыграл в них стив бушеми",
+      "score": 0.8704227805137634,
+      "topk_pooled_logit": 2.8615686893463135,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 5.2479375,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:2346",
+      "transcript": "телеканал первый образовательный",
+      "normalized_transcript": "телеканал первый образовательный",
+      "score": 0.8694180846214294,
+      "topk_pooled_logit": 4.467500686645508,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.1705625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:5022",
+      "transcript": "салют какая погода на следующей неделе в барнауле",
+      "normalized_transcript": "салют какая погода на следующей неделе в барнауле",
+      "score": 0.8546079397201538,
+      "topk_pooled_logit": 5.009324550628662,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 4.6361875,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:8349",
+      "transcript": "сбер какова комиссия при переводе денег",
+      "normalized_transcript": "сбер какова комиссия при переводе денег",
+      "score": 0.8454439043998718,
+      "topk_pooled_logit": 4.6244683265686035,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.2465,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:1289",
+      "transcript": "сбер добрый вечер подскажите пожалуйста можно узнать кто мне только что перевел три с половиной тысячи",
+      "normalized_transcript": "сбер добрый вечер подскажите пожалуйста можно узнать кто мне только что перевел три с половиной тысячи",
+      "score": 0.842743992805481,
+      "topk_pooled_logit": 5.038976669311523,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 5.8745625,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:3549",
+      "transcript": "афина вруби телеканал открытый мир",
+      "normalized_transcript": "афина вруби телеканал открытый мир",
+      "score": 0.8366468548774719,
+      "topk_pooled_logit": 2.929025650024414,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.5124375,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:8430",
+      "transcript": "афина какие виды бортового радиоэлектронного оборудования ты знаешь",
+      "normalized_transcript": "афина какие виды бортового радиоэлектронного оборудования ты знаешь",
+      "score": 0.8344111442565918,
+      "topk_pooled_logit": 2.869919776916504,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 5.4174375,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:239",
+      "transcript": "сбер она мой друг",
+      "normalized_transcript": "сбер она мой друг",
+      "score": 0.8320446014404297,
+      "topk_pooled_logit": 5.22615385055542,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.0,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:5620",
+      "transcript": "сбер можно ли заблокировать карту",
+      "normalized_transcript": "сбер можно ли заблокировать карту",
+      "score": 0.8295483589172363,
+      "topk_pooled_logit": 3.5045154094696045,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.43125,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:5034",
+      "transcript": "мао мао герой чистого",
+      "normalized_transcript": "мао мао герой чистого",
+      "score": 0.82896488904953,
+      "topk_pooled_logit": 2.9049975872039795,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.985,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:3383",
+      "transcript": "хотела поменять пароль на аккаунте слишком сложный",
+      "normalized_transcript": "хотела поменять пароль на аккаунте слишком сложный",
+      "score": 0.8104615807533264,
+      "topk_pooled_logit": 3.880897283554077,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.33525,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:4165",
+      "transcript": "переключить на телеканал ретро",
+      "normalized_transcript": "переключить на телеканал ретро",
+      "score": 0.8060585260391235,
+      "topk_pooled_logit": 4.580521106719971,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.468125,
+      "event_count": 0,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    }
+  ],
+  "lowest_scoring_validation_positives": [
+    {
+      "utterance_id": "farfield:train:1724",
+      "transcript": "джой покажи телевизионный канал рен тв",
+      "normalized_transcript": "джой покажи телевизионный канал рен тв",
+      "score": 0.01587529666721821,
+      "topk_pooled_logit": -3.728118658065796,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.1661875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:868",
+      "transcript": "канал телевиденья восток тв",
+      "normalized_transcript": "канал телевиденья восток тв",
+      "score": 0.04319227486848831,
+      "topk_pooled_logit": -2.5701792240142822,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 3.0426875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8801",
+      "transcript": "джой покажи мне канал в гостях у сказки",
+      "normalized_transcript": "джой покажи мне канал в гостях у сказки",
+      "score": 0.06571684032678604,
+      "topk_pooled_logit": -2.5707528591156006,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.440875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8784",
+      "transcript": "салют найди каналы пятница",
+      "normalized_transcript": "салют найди каналы пятница",
+      "score": 0.07787825912237167,
+      "topk_pooled_logit": -2.1640772819519043,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.280375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8484",
+      "transcript": "афина покажи канал телевидения россия двадцать четыре",
+      "normalized_transcript": "афина покажи канал телевидения россия двадцать четыре",
+      "score": 0.09069611132144928,
+      "topk_pooled_logit": -1.8944568634033203,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.333375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:4592",
+      "transcript": "сбер поставь телевизионный канал россия",
+      "normalized_transcript": "сбер поставь телевизионный канал россия",
+      "score": 0.13952282071113586,
+      "topk_pooled_logit": -1.5229958295822144,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.84475,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:239",
+      "transcript": "джой включите телевизионный канал родное кино",
+      "normalized_transcript": "джой включите телевизионный канал родное кино",
+      "score": 0.15797656774520874,
+      "topk_pooled_logit": -1.3653278350830078,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.848875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7976",
+      "transcript": "салют найди канал телевидения ретро",
+      "normalized_transcript": "салют найди канал телевидения ретро",
+      "score": 0.1864689439535141,
+      "topk_pooled_logit": -0.9555692672729492,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.0004375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:4989",
+      "transcript": "салют переключить на канал мир",
+      "normalized_transcript": "салют переключить на канал мир",
+      "score": 0.30620282888412476,
+      "topk_pooled_logit": -0.2966988980770111,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.771625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3781",
+      "transcript": "салют найди телевизионный канал охотник и рыболов",
+      "normalized_transcript": "салют найди телевизионный канал охотник и рыболов",
+      "score": 0.3281482756137848,
+      "topk_pooled_logit": 0.02880660630762577,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.800125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:442",
+      "transcript": "телевизионный канал киномикс",
+      "normalized_transcript": "телевизионный канал киномикс",
+      "score": 0.3805813193321228,
+      "topk_pooled_logit": 0.2829979956150055,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.134375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:676",
+      "transcript": "афина переключить на канал нтв",
+      "normalized_transcript": "афина переключить на канал нтв",
+      "score": 0.39776918292045593,
+      "topk_pooled_logit": 0.25486013293266296,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.1496875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3457",
+      "transcript": "сбер посмотреть канал супер",
+      "normalized_transcript": "сбер посмотреть канал супер",
+      "score": 0.5007513165473938,
+      "topk_pooled_logit": 1.1955231428146362,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.7914375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:6123",
+      "transcript": "канал от заката до рассвета жара",
+      "normalized_transcript": "канал от заката до рассвета жара",
+      "score": 0.5042824745178223,
+      "topk_pooled_logit": 1.3833473920822144,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 2.655,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3409",
+      "transcript": "салют включить каналы вопросы и ответы",
+      "normalized_transcript": "салют включить каналы вопросы и ответы",
+      "score": 0.5062023401260376,
+      "topk_pooled_logit": 1.1969377994537354,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.8729375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:5141",
+      "transcript": "салют вруби канал футбол",
+      "normalized_transcript": "салют вруби канал футбол",
+      "score": 0.5211687088012695,
+      "topk_pooled_logit": 1.3619588613510132,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.5043125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8881",
+      "transcript": "сбер включи канал телевидения муз тв",
+      "normalized_transcript": "сбер включи канал телевидения муз тв",
+      "score": 0.5280917882919312,
+      "topk_pooled_logit": 1.415231704711914,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.252625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:662",
+      "transcript": "сбер когда возник канал домашний",
+      "normalized_transcript": "сбер когда возник канал домашний",
+      "score": 0.5773527026176453,
+      "topk_pooled_logit": 1.9555788040161133,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.9376875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3110",
+      "transcript": "салют подключи канал нано",
+      "normalized_transcript": "салют подключи канал нано",
+      "score": 0.6125200390815735,
+      "topk_pooled_logit": 1.9960640668869019,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.78175,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7961",
+      "transcript": "салют запусти каналы вопросы и ответы",
+      "normalized_transcript": "салют запусти каналы вопросы и ответы",
+      "score": 0.6219027042388916,
+      "topk_pooled_logit": 2.1224029064178467,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.321625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8366",
+      "transcript": "афина включить каналы россия один",
+      "normalized_transcript": "афина включить каналы россия один",
+      "score": 0.6285435557365417,
+      "topk_pooled_logit": 3.5486581325531006,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 7.4179375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8333",
+      "transcript": "сбер посмотреть телевизионный канал киноужас",
+      "normalized_transcript": "сбер посмотреть телевизионный канал киноужас",
+      "score": 0.6295242309570312,
+      "topk_pooled_logit": 1.9208765029907227,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.60075,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:306",
+      "transcript": "афина включи канал вместе рф",
+      "normalized_transcript": "афина включи канал вместе рф",
+      "score": 0.6366469264030457,
+      "topk_pooled_logit": 2.0819952487945557,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.16875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7965",
+      "transcript": "джой запусти канал телевидения мир двадцать четыре",
+      "normalized_transcript": "джой запусти канал телевидения мир двадцать четыре",
+      "score": 0.6378617882728577,
+      "topk_pooled_logit": 1.9701570272445679,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.88475,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5614",
+      "transcript": "сбер запусти канал рбк",
+      "normalized_transcript": "сбер запусти канал рбк",
+      "score": 0.6675219535827637,
+      "topk_pooled_logit": 1.7943042516708374,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.23075,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    }
+  ],
+  "false_positives_at_primary_operating_point": [
+    {
+      "utterance_id": "farfield:train:7951",
+      "transcript": "афина телеканал квн тв",
+      "normalized_transcript": "афина телеканал квн тв",
+      "score": 0.9814941883087158,
+      "topk_pooled_logit": 5.093507766723633,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.5045625,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:7017",
+      "transcript": "афина открой телеканал супер",
+      "normalized_transcript": "афина открой телеканал супер",
+      "score": 0.9689661860466003,
+      "topk_pooled_logit": 6.940121173858643,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 2.7320625,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    },
+    {
+      "utterance_id": "farfield:train:6321",
+      "transcript": "смотреть телеканал первый образовательный",
+      "normalized_transcript": "смотреть телеканал первый образовательный",
+      "score": 0.9595162868499756,
+      "topk_pooled_logit": 6.571954250335693,
+      "keyword_forms": [],
+      "keyword_absent": true,
+      "target_position": "none",
+      "duration_seconds": 3.111875,
+      "event_count": 1,
+      "diagnostic_reason": "no deterministic transcript-only reason"
+    }
+  ],
+  "false_negatives_at_primary_operating_point": [
+    {
+      "utterance_id": "farfield:train:1724",
+      "transcript": "джой покажи телевизионный канал рен тв",
+      "normalized_transcript": "джой покажи телевизионный канал рен тв",
+      "score": 0.01587529666721821,
+      "topk_pooled_logit": -3.728118658065796,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.1661875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:868",
+      "transcript": "канал телевиденья восток тв",
+      "normalized_transcript": "канал телевиденья восток тв",
+      "score": 0.04319227486848831,
+      "topk_pooled_logit": -2.5701792240142822,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 3.0426875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8801",
+      "transcript": "джой покажи мне канал в гостях у сказки",
+      "normalized_transcript": "джой покажи мне канал в гостях у сказки",
+      "score": 0.06571684032678604,
+      "topk_pooled_logit": -2.5707528591156006,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.440875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8784",
+      "transcript": "салют найди каналы пятница",
+      "normalized_transcript": "салют найди каналы пятница",
+      "score": 0.07787825912237167,
+      "topk_pooled_logit": -2.1640772819519043,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.280375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8484",
+      "transcript": "афина покажи канал телевидения россия двадцать четыре",
+      "normalized_transcript": "афина покажи канал телевидения россия двадцать четыре",
+      "score": 0.09069611132144928,
+      "topk_pooled_logit": -1.8944568634033203,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.333375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:4592",
+      "transcript": "сбер поставь телевизионный канал россия",
+      "normalized_transcript": "сбер поставь телевизионный канал россия",
+      "score": 0.13952282071113586,
+      "topk_pooled_logit": -1.5229958295822144,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.84475,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:239",
+      "transcript": "джой включите телевизионный канал родное кино",
+      "normalized_transcript": "джой включите телевизионный канал родное кино",
+      "score": 0.15797656774520874,
+      "topk_pooled_logit": -1.3653278350830078,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.848875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7976",
+      "transcript": "салют найди канал телевидения ретро",
+      "normalized_transcript": "салют найди канал телевидения ретро",
+      "score": 0.1864689439535141,
+      "topk_pooled_logit": -0.9555692672729492,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.0004375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:4989",
+      "transcript": "салют переключить на канал мир",
+      "normalized_transcript": "салют переключить на канал мир",
+      "score": 0.30620282888412476,
+      "topk_pooled_logit": -0.2966988980770111,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.771625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3781",
+      "transcript": "салют найди телевизионный канал охотник и рыболов",
+      "normalized_transcript": "салют найди телевизионный канал охотник и рыболов",
+      "score": 0.3281482756137848,
+      "topk_pooled_logit": 0.02880660630762577,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.800125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:442",
+      "transcript": "телевизионный канал киномикс",
+      "normalized_transcript": "телевизионный канал киномикс",
+      "score": 0.3805813193321228,
+      "topk_pooled_logit": 0.2829979956150055,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.134375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:676",
+      "transcript": "афина переключить на канал нтв",
+      "normalized_transcript": "афина переключить на канал нтв",
+      "score": 0.39776918292045593,
+      "topk_pooled_logit": 0.25486013293266296,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.1496875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3457",
+      "transcript": "сбер посмотреть канал супер",
+      "normalized_transcript": "сбер посмотреть канал супер",
+      "score": 0.5007513165473938,
+      "topk_pooled_logit": 1.1955231428146362,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.7914375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:6123",
+      "transcript": "канал от заката до рассвета жара",
+      "normalized_transcript": "канал от заката до рассвета жара",
+      "score": 0.5042824745178223,
+      "topk_pooled_logit": 1.3833473920822144,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 2.655,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3409",
+      "transcript": "салют включить каналы вопросы и ответы",
+      "normalized_transcript": "салют включить каналы вопросы и ответы",
+      "score": 0.5062023401260376,
+      "topk_pooled_logit": 1.1969377994537354,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.8729375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:5141",
+      "transcript": "салют вруби канал футбол",
+      "normalized_transcript": "салют вруби канал футбол",
+      "score": 0.5211687088012695,
+      "topk_pooled_logit": 1.3619588613510132,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.5043125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8881",
+      "transcript": "сбер включи канал телевидения муз тв",
+      "normalized_transcript": "сбер включи канал телевидения муз тв",
+      "score": 0.5280917882919312,
+      "topk_pooled_logit": 1.415231704711914,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.252625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:662",
+      "transcript": "сбер когда возник канал домашний",
+      "normalized_transcript": "сбер когда возник канал домашний",
+      "score": 0.5773527026176453,
+      "topk_pooled_logit": 1.9555788040161133,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.9376875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3110",
+      "transcript": "салют подключи канал нано",
+      "normalized_transcript": "салют подключи канал нано",
+      "score": 0.6125200390815735,
+      "topk_pooled_logit": 1.9960640668869019,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.78175,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7961",
+      "transcript": "салют запусти каналы вопросы и ответы",
+      "normalized_transcript": "салют запусти каналы вопросы и ответы",
+      "score": 0.6219027042388916,
+      "topk_pooled_logit": 2.1224029064178467,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 5.321625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8366",
+      "transcript": "афина включить каналы россия один",
+      "normalized_transcript": "афина включить каналы россия один",
+      "score": 0.6285435557365417,
+      "topk_pooled_logit": 3.5486581325531006,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 7.4179375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8333",
+      "transcript": "сбер посмотреть телевизионный канал киноужас",
+      "normalized_transcript": "сбер посмотреть телевизионный канал киноужас",
+      "score": 0.6295242309570312,
+      "topk_pooled_logit": 1.9208765029907227,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.60075,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:306",
+      "transcript": "афина включи канал вместе рф",
+      "normalized_transcript": "афина включи канал вместе рф",
+      "score": 0.6366469264030457,
+      "topk_pooled_logit": 2.0819952487945557,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.16875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:7965",
+      "transcript": "джой запусти канал телевидения мир двадцать четыре",
+      "normalized_transcript": "джой запусти канал телевидения мир двадцать четыре",
+      "score": 0.6378617882728577,
+      "topk_pooled_logit": 1.9701570272445679,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.88475,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5614",
+      "transcript": "сбер запусти канал рбк",
+      "normalized_transcript": "сбер запусти канал рбк",
+      "score": 0.6675219535827637,
+      "topk_pooled_logit": 1.7943042516708374,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.23075,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5769",
+      "transcript": "сбер включи телевизионный канал охота и рыбалка",
+      "normalized_transcript": "сбер включи телевизионный канал охота и рыбалка",
+      "score": 0.6953449249267578,
+      "topk_pooled_logit": 2.3374853134155273,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.8760625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:1535",
+      "transcript": "салют каналы восьмой канал",
+      "normalized_transcript": "салют каналы восьмой канал",
+      "score": 0.7068553566932678,
+      "topk_pooled_logit": 3.122795820236206,
+      "keyword_forms": [
+        "канал",
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.5920625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал,каналы"
+    },
+    {
+      "utterance_id": "farfield:train:7573",
+      "transcript": "каналы ростов папа",
+      "normalized_transcript": "каналы ростов папа",
+      "score": 0.7080743908882141,
+      "topk_pooled_logit": 1.2780827283859253,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 2.73525,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:8790",
+      "transcript": "смотреть канал телевидения культура",
+      "normalized_transcript": "смотреть канал телевидения культура",
+      "score": 0.7114338278770447,
+      "topk_pooled_logit": 4.089523792266846,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.5601875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:validation:269",
+      "transcript": "сбер включай телевизионный канал матч тв салют республика тыва территориальный банк",
+      "normalized_transcript": "сбер включай телевизионный канал матч тв салют республика тыва территориальный банк",
+      "score": 0.7308467626571655,
+      "topk_pooled_logit": 3.25850510597229,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 10.3156875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8065",
+      "transcript": "салют включай канал один",
+      "normalized_transcript": "салют включай канал один",
+      "score": 0.7377743721008301,
+      "topk_pooled_logit": 3.129132032394409,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.7728125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8682",
+      "transcript": "афина включить канал телевидение рен тв",
+      "normalized_transcript": "афина включить канал телевидение рен тв",
+      "score": 0.776443600654602,
+      "topk_pooled_logit": 4.704705715179443,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.636625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8938",
+      "transcript": "включай канал телевидение центральное телевидение",
+      "normalized_transcript": "включай канал телевидение центральное телевидение",
+      "score": 0.7792521119117737,
+      "topk_pooled_logit": 2.0090839862823486,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.24375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:8207",
+      "transcript": "джой показать каналы номер",
+      "normalized_transcript": "джой показать каналы номер",
+      "score": 0.7813989520072937,
+      "topk_pooled_logit": 3.7989654541015625,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.565875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:5876",
+      "transcript": "афина включить телевизионный канал россия",
+      "normalized_transcript": "афина включить телевизионный канал россия",
+      "score": 0.7930864095687866,
+      "topk_pooled_logit": 3.7555291652679443,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.682875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:3754",
+      "transcript": "афина найди канал стс",
+      "normalized_transcript": "афина найди канал стс",
+      "score": 0.7960733771324158,
+      "topk_pooled_logit": 3.6732089519500732,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.378375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5340",
+      "transcript": "включай каналы бст",
+      "normalized_transcript": "включай каналы бст",
+      "score": 0.8099233508110046,
+      "topk_pooled_logit": 3.3374786376953125,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.7124375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:1114",
+      "transcript": "сбер запустить каналы ржд тв",
+      "normalized_transcript": "сбер запустить каналы ржд тв",
+      "score": 0.8344336748123169,
+      "topk_pooled_logit": 2.904780626296997,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.2018125,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:3614",
+      "transcript": "афина включи канал телевидения морской",
+      "normalized_transcript": "афина включи канал телевидения морской",
+      "score": 0.8351439833641052,
+      "topk_pooled_logit": 4.7539873123168945,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.4545,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:6496",
+      "transcript": "салют включить каналы вопросы и ответы",
+      "normalized_transcript": "салют включить каналы вопросы и ответы",
+      "score": 0.8534114360809326,
+      "topk_pooled_logit": 3.4884116649627686,
+      "keyword_forms": [
+        "каналы"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.270625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=каналы"
+    },
+    {
+      "utterance_id": "farfield:train:2682",
+      "transcript": "сбер покажи канал телевидение от заката до рассвета жара",
+      "normalized_transcript": "сбер покажи канал телевидение от заката до рассвета жара",
+      "score": 0.8815487623214722,
+      "topk_pooled_logit": 4.82500696182251,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.08375,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:1972",
+      "transcript": "салют найди канал телевидения кинокомедия",
+      "normalized_transcript": "салют найди канал телевидения кинокомедия",
+      "score": 0.8882503509521484,
+      "topk_pooled_logit": 4.470447063446045,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.73675,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:969",
+      "transcript": "канал телевидения наше новое кино",
+      "normalized_transcript": "канал телевидения наше новое кино",
+      "score": 0.8915805816650391,
+      "topk_pooled_logit": 5.104383945465088,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "first",
+      "duration_seconds": 3.5131875,
+      "event_count": 0,
+      "diagnostic_reason": "positive:first; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5419",
+      "transcript": "афина включи канал триста шестьдесят пять дней тв",
+      "normalized_transcript": "афина включи канал триста шестьдесят пять дней тв",
+      "score": 0.9060668349266052,
+      "topk_pooled_logit": 6.195810317993164,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 4.3045625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:4987",
+      "transcript": "сбер поставь канал первый",
+      "normalized_transcript": "сбер поставь канал первый",
+      "score": 0.918061375617981,
+      "topk_pooled_logit": 3.55788254737854,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 2.4130625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    },
+    {
+      "utterance_id": "farfield:train:5265",
+      "transcript": "найди телевизионный канал россия",
+      "normalized_transcript": "найди телевизионный канал россия",
+      "score": 0.9302356243133545,
+      "topk_pooled_logit": 4.385279178619385,
+      "keyword_forms": [
+        "канал"
+      ],
+      "keyword_absent": false,
+      "target_position": "middle",
+      "duration_seconds": 3.0750625,
+      "event_count": 0,
+      "diagnostic_reason": "positive:middle; forms=канал"
+    }
+  ],
+  "target_family_changed_after_error_review": false
+}

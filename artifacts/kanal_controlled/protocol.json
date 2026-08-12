@@ -1,0 +1,457 @@
+{
+  "experiment": "kanal-controlled-kws-v1",
+  "status": "FROZEN_BEFORE_GRADIENTS",
+  "target": {
+    "lemma": "канал",
+    "included_forms": [
+      "канал",
+      "канала",
+      "каналу",
+      "каналом",
+      "канале",
+      "каналы",
+      "каналов",
+      "каналам",
+      "каналами",
+      "каналах"
+    ],
+    "positive_rule": "utterance contains at least one exact normalized included form",
+    "negative_rule": "utterance contains none of the included forms"
+  },
+  "split": {
+    "seed": "miniwakeword-kanal-controlled-v1",
+    "positive_target_counts": {
+      "train_positive": 267,
+      "validation_positive": 57,
+      "test_positive": 58
+    },
+    "positive_grouping": "exact normalized transcript",
+    "negative_grouping": "negative pools only: exact canonical transcript after assistant/number replacement, plus <=1 whole-token insertion/deletion/substitution for canonical transcripts with >=4 tokens",
+    "development_read_set": [
+      "artifacts/kanal_controlled/splits/development_train.jsonl",
+      "artifacts/kanal_controlled/splits/development_validation.jsonl"
+    ],
+    "sealed_until_separate_decision": [
+      "test_positive_ids.txt",
+      "final_fa_holdout_ids.txt",
+      "phonetic_confusable_ids.txt"
+    ],
+    "speaker_session_limitation": "speaker/session/original-recording metadata absent",
+    "strict_scope_guard": "development_train/development_validation contain zero upstream source-split=test rows; all such rows are sealed before model development"
+  },
+  "frozen_split_summary": {
+    "assignments": {
+      "train_positive": {
+        "utterances": 267,
+        "hours": 0.26961578125,
+        "positive_utterances": 267,
+        "negative_utterances": 0,
+        "positive_hours": 0.26961578125,
+        "negative_hours": 0.0,
+        "target_occurrences": 283,
+        "position_counts": {
+          "middle": 242,
+          "first": 16,
+          "last": 25
+        },
+        "position_pct": {
+          "first": 5.6537102473498235,
+          "middle": 85.51236749116607,
+          "last": 8.8339222614841
+        },
+        "duration_seconds": {
+          "p10": 2.473675,
+          "median": 3.333,
+          "p90": 4.960862500000001
+        },
+        "source_split_counts": {
+          "train": 246,
+          "validation": 21
+        },
+        "unique_normalized_transcripts": 262
+      },
+      "validation_positive": {
+        "utterances": 57,
+        "hours": 0.059346284722222226,
+        "positive_utterances": 57,
+        "negative_utterances": 0,
+        "positive_hours": 0.059346284722222226,
+        "negative_hours": 0.0,
+        "target_occurrences": 59,
+        "position_counts": {
+          "middle": 53,
+          "last": 2,
+          "first": 4
+        },
+        "position_pct": {
+          "first": 6.779661016949152,
+          "middle": 89.83050847457628,
+          "last": 3.389830508474576
+        },
+        "duration_seconds": {
+          "p10": 2.5964125,
+          "median": 3.3905,
+          "p90": 4.9855125
+        },
+        "source_split_counts": {
+          "train": 53,
+          "validation": 4
+        },
+        "unique_normalized_transcripts": 56
+      },
+      "test_positive": {
+        "utterances": 58,
+        "hours": 0.056344131944444445,
+        "positive_utterances": 58,
+        "negative_utterances": 0,
+        "positive_hours": 0.056344131944444445,
+        "negative_hours": 0.0,
+        "target_occurrences": 59,
+        "position_counts": {
+          "middle": 54,
+          "last": 4,
+          "first": 1
+        },
+        "position_pct": {
+          "first": 1.694915254237288,
+          "middle": 91.52542372881356,
+          "last": 6.779661016949152
+        },
+        "duration_seconds": {
+          "p10": 2.37108125,
+          "median": 3.2567500000000003,
+          "p90": 4.6830125
+        },
+        "source_split_counts": {
+          "train": 36,
+          "validation": 2,
+          "test": 20
+        },
+        "unique_normalized_transcripts": 55
+      },
+      "train_negative": {
+        "utterances": 4638,
+        "hours": 5.000004340277778,
+        "positive_utterances": 0,
+        "negative_utterances": 4638,
+        "positive_hours": 0.0,
+        "negative_hours": 5.000004340277778,
+        "target_occurrences": 0,
+        "position_counts": {},
+        "position_pct": {
+          "first": 0.0,
+          "middle": 0.0,
+          "last": 0.0
+        },
+        "duration_seconds": {
+          "p10": 2.43453125,
+          "median": 3.51884375,
+          "p90": 5.7782937500000005
+        },
+        "source_split_counts": {
+          "train": 4214,
+          "validation": 424
+        },
+        "unique_normalized_transcripts": 4486
+      },
+      "validation_negative": {
+        "utterances": 3225,
+        "hours": 3.4999017708333335,
+        "positive_utterances": 0,
+        "negative_utterances": 3225,
+        "positive_hours": 0.0,
+        "negative_hours": 3.4999017708333335,
+        "target_occurrences": 0,
+        "position_counts": {},
+        "position_pct": {
+          "first": 0.0,
+          "middle": 0.0,
+          "last": 0.0
+        },
+        "duration_seconds": {
+          "p10": 2.42895,
+          "median": 3.532625,
+          "p90": 5.796774999999999
+        },
+        "source_split_counts": {
+          "train": 2942,
+          "validation": 283
+        },
+        "unique_normalized_transcripts": 3100,
+        "one_event_fa_per_hour_step": 0.28572230464682385,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 0.8571669139404715,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 1.0539951391937505
+      },
+      "final_fa_holdout": {
+        "utterances": 4142,
+        "hours": 3.794010190972222,
+        "positive_utterances": 0,
+        "negative_utterances": 4142,
+        "positive_hours": 0.0,
+        "negative_hours": 3.794010190972222,
+        "target_occurrences": 0,
+        "position_counts": {},
+        "position_pct": {
+          "first": 0.0,
+          "middle": 0.0,
+          "last": 0.0
+        },
+        "duration_seconds": {
+          "p10": 1.7144375,
+          "median": 3.02378125,
+          "p90": 5.155662500000001
+        },
+        "source_split_counts": {
+          "train": 2050,
+          "validation": 197,
+          "test": 1895
+        },
+        "unique_normalized_transcripts": 3544,
+        "one_event_fa_per_hour_step": 0.26357335633401346,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 0.7907200690020404,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 0.9722903388323928
+      },
+      "phonetic_confusable": {
+        "utterances": 31,
+        "hours": 0.03566538194444444,
+        "positive_utterances": 0,
+        "negative_utterances": 31,
+        "positive_hours": 0.0,
+        "negative_hours": 0.03566538194444444,
+        "target_occurrences": 0,
+        "position_counts": {},
+        "position_pct": {
+          "first": 0.0,
+          "middle": 0.0,
+          "last": 0.0
+        },
+        "duration_seconds": {
+          "p10": 2.645375,
+          "median": 3.639625,
+          "p90": 5.7835625
+        },
+        "source_split_counts": {
+          "train": 29,
+          "validation": 2
+        },
+        "unique_normalized_transcripts": 29
+      }
+    },
+    "leakage_checks": {
+      "cross_pool_utterance_id_overlap": 0,
+      "cross_pool_exact_transcript_overlap": 0,
+      "cross_pool_near_component_overlap": 0,
+      "speaker_session_disjointness": "unverifiable: metadata absent",
+      "source_recording_disjointness": "utterance/source-row IDs disjoint; original recording IDs absent"
+    },
+    "source_qc": {
+      "total_rows": 12419,
+      "unique_utterance_ids": 12419,
+      "malformed_json_lines": 0,
+      "null_transcripts": 1,
+      "input_files": {
+        "train": {
+          "path": "cache/golos/farfield_train.jsonl",
+          "rows": 9570,
+          "hours": 10.289500138888895,
+          "sha256": "387a165dc2f5f8cff9bf1ec57298abba40dbd1ae22ca0b7c6717fc17dd6e4bae"
+        },
+        "validation": {
+          "path": "cache/golos/farfield_validation.jsonl",
+          "rows": 933,
+          "hours": 1.017431909722222,
+          "sha256": "0d34ac0783daaedebdf354a3878d21795ba1c6a5c61779acf986a4e72b60ab55"
+        },
+        "test": {
+          "path": "cache/golos/farfield_test.jsonl",
+          "rows": 1916,
+          "hours": 1.4079836111111106,
+          "sha256": "fcda928b85c98dec3fa3a61c20c6cbfa5554a1e6b3837e999b6c5b256a368740"
+        }
+      }
+    },
+    "quarantined_null_transcript_rows": [
+      {
+        "utterance_id": "farfield:test:848",
+        "duration": 0.1
+      }
+    ]
+  },
+  "frontend": {
+    "sample_rate": 16000,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_fft": 400,
+    "n_mels": 40,
+    "f_min": 20.0,
+    "f_max": 8000.0,
+    "window": "hann_periodic",
+    "power": 2.0,
+    "log_epsilon": 1e-10,
+    "normalization_epsilon": 1e-05,
+    "center": false,
+    "mel_scale": "slaney",
+    "mel_norm": "slaney",
+    "implementation": "existing src/miniwakeword/frontend.py",
+    "normalization": "per-Mel mean/std recomputed only over the new TRAIN positive+negative corpus"
+  },
+  "model": {
+    "input_channels": 40,
+    "channels": 48,
+    "stem_kernel": 3,
+    "stem_stride": 2,
+    "block_kernel": 5,
+    "block_dilations": [
+      1,
+      2,
+      4
+    ],
+    "output_channels": 1,
+    "architecture": "existing Standard Causal Conv1D",
+    "receptive_field": {
+      "input_frames": 59,
+      "output_stride_frames": 2,
+      "waveform_span_ms": 605.0,
+      "output_scores_per_second": 50.0
+    },
+    "parameter_count": 40561,
+    "macs_per_second": 2018400
+  },
+  "objective": {
+    "training_loss": "BCEWithLogitsLoss over mean top-3 valid temporal logits",
+    "pooling": "TOP-K",
+    "top_k": 3,
+    "pos_weight": null
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0
+  },
+  "sampler": {
+    "batch_size": 64,
+    "positives_per_batch": 32,
+    "epoch_batches": "ceil(real_train_positive_count / positives_per_batch)",
+    "positive_policy": "all unique positives once, then minimal deterministic fill",
+    "negative_policy": "without replacement within an epoch until slots are filled",
+    "identical_across_arms": true
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "early_stopping_min_delta": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "validation_batch_size": 64,
+    "num_workers": 0,
+    "torch_threads": 4,
+    "top_k": 3,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "arms": [
+      "CLEAN_BASELINE",
+      "ACOUSTIC_AUGMENTATION"
+    ],
+    "exact_run_count": 6
+  },
+  "augmentation": {
+    "clean_probability": 0.3,
+    "gain_only_probability": 0.2,
+    "background_only_probability": 0.2,
+    "gain_and_background_probability": 0.3,
+    "gain_db_min": -6.0,
+    "gain_db_max": 6.0,
+    "snr_db_min": 5.0,
+    "snr_db_max": 20.0,
+    "peak_limit": 0.999,
+    "rms_epsilon": 1e-08,
+    "scope": "on-the-fly TRAIN presentations only",
+    "category_policy": "30% clean; 20% gain only; 20% background only; 30% gain+background",
+    "background_source": "different TRAIN_NEGATIVE utterance only",
+    "mixing": "RMS-scaled to requested SNR after gain; global peak rescale preserves SNR",
+    "label_independent": true,
+    "independent_sample_claim": false
+  },
+  "checkpoint_selection": {
+    "metric": "validation clip max-valid-temporal-logit ROC AUC",
+    "direction": "maximize",
+    "patience": 6,
+    "min_delta": 0.0001
+  },
+  "postprocess": {
+    "smoothing_frames": 5,
+    "refractory_frames": 50,
+    "output_rate_hz": 50.0
+  },
+  "evaluation": {
+    "scope": "VALIDATION only",
+    "metrics": [
+      "TOP-K clip ROC AUC",
+      "max-frame ROC AUC",
+      "DET curve",
+      "event FRR with Wilson 95% CI",
+      "FA/hour with exact Poisson 95% CI"
+    ],
+    "primary_operating_point": {
+      "fa_per_hour": 1.0,
+      "validation_negative_hours": 3.4999017708333335,
+      "maximum_observed_events": 3,
+      "threshold_rule": "lowest threshold with observed FA events <= floor(budget*T_hours)"
+    },
+    "nearby_fa_per_hour": [
+      0.0,
+      0.28572230464682385,
+      0.5,
+      1.0,
+      2.0,
+      0.8571669139404715,
+      5.0,
+      10.0
+    ],
+    "accuracy_is_primary": false
+  },
+  "validation_gate": {
+    "primary_fa_per_hour": 1.0,
+    "working_min_mean_max_frame_auc": 0.9,
+    "working_min_seed_max_frame_auc": 0.8,
+    "working_max_mean_primary_frr": 0.5,
+    "working_max_mean_middle_primary_frr": 0.55,
+    "augmentation_min_mean_frr_improvement_pp": 5.0,
+    "augmentation_min_improved_seed_count": 2,
+    "augmentation_max_mean_auc_drop": 0.01,
+    "working_rule": "at least one arm: mean max-frame AUC>=0.90, every seed AUC>=0.80, mean primary FRR<=0.50, mean middle-positive primary FRR<=0.55",
+    "augmentation_helped_rule": "WORKING and augmented mean primary FRR improves by >=5.0 pp in >=2/3 paired seeds, with mean max-frame AUC drop <=0.01",
+    "otherwise_if_working": "NO_AUGMENTATION_GAIN",
+    "otherwise": "PIPELINE_FAILURE; keep TEST/FA/confusable sealed"
+  },
+  "frozen_input_sha256": {
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "src/miniwakeword/evaluation.py": "ea46a9ac22b91194e19485839dd76e3dd6129d16188097b4c061782126108af5",
+    "src/miniwakeword/kanal_controlled.py": "dbcb75b48629a5b6f33fd38ffe19155dfa0d352ea859002900d87bad238a26b8",
+    "scripts/prepare_kanal_controlled.py": "fde578bca214ebba5fe1f093973d645d7cb003a56beecc7f93f3af23a1cc8578",
+    "scripts/run_kanal_controlled.py": "33f9af3f2a762a8e9f14970dfb20d1a44d107afee05e65d0eb9e387d6918736f",
+    "artifacts/kanal_controlled/splits/development_train.jsonl": "4a071f4392d308bf5cef1bc73c0000b7ed531fd5b9ff81c6759d811b0cb66b95",
+    "artifacts/kanal_controlled/splits/development_validation.jsonl": "c611b8cc3ae5edf7b8cfb71fd7b049daf10b3e1ffa246c423d7be8e59db0f0a1",
+    "artifacts/kanal_controlled/splits/final_fa_holdout_ids.txt": "9da8b6450a636106dac6ff237bd578556618598b3752fadab6076d0be617f4be",
+    "artifacts/kanal_controlled/splits/phonetic_confusable_ids.txt": "e97c5751611af341c59b48615268b757683d0e6b8dff62b2ed5f332bccf5d244",
+    "artifacts/kanal_controlled/splits/split_inventory.json": "83562eb6adceb6ba072e16d3ff3e8c2efa0027ae2214a1ce9ca5cdddd73ca2f7",
+    "artifacts/kanal_controlled/splits/test_positive_ids.txt": "b8bd5be417714fc0108ee0245e24eef290ef273e113e1e401b99956900d8e0c9",
+    "artifacts/kanal_controlled/splits/train_negative_ids.txt": "6d3ebdd55686bfd6b6f3b5b838c02040397ee298a781d273a9d6a90ffb901e39",
+    "artifacts/kanal_controlled/splits/train_positive_ids.txt": "743fb424fedd8a71eecc9ee2a084ccf9f259ee6054f38ac03ce996e53452a34a",
+    "artifacts/kanal_controlled/splits/validation_negative_ids.txt": "ae14dbb43b056da232ec58fd83b05711be602c0b8e43f5c77e93982856de5151",
+    "artifacts/kanal_controlled/splits/validation_positive_ids.txt": "9191bbbb45eedb50e425808c2f429f7746564d364d4b1020d2c01dc68b361018"
+  },
+  "forbidden_during_this_experiment": [
+    "architecture/channel/layer/receptive-field change",
+    "loss or target-family change",
+    "additional arms/seeds/sweeps",
+    "hard-negative retraining",
+    "TEST, FINAL_FA_HOLDOUT, or PHONETIC_CONFUSABLE access"
+  ]
+}

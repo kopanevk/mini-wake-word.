@@ -1,0 +1,116 @@
+[
+  {
+    "utterance_id": "farfield:train:8",
+    "transcription": "алиса найди фильм призрачный гонщик два",
+    "duration_seconds": 3.01975,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/01_farfield_train_8.svg"
+  },
+  {
+    "utterance_id": "farfield:train:390",
+    "transcription": "салют алиса подскажи пожалуйста курс доллара в россии в альфа",
+    "duration_seconds": 4.4506875,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/02_farfield_train_390.svg"
+  },
+  {
+    "utterance_id": "farfield:train:453",
+    "transcription": "сбер алиса баланс кредитной карты альфа банка",
+    "duration_seconds": 6.6816875,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/03_farfield_train_453.svg"
+  },
+  {
+    "utterance_id": "farfield:train:1588",
+    "transcription": "сбер алиса поставь мне будильник на двадцать два ноль ноль на каждый день",
+    "duration_seconds": 4.960625,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/04_farfield_train_1588.svg"
+  },
+  {
+    "utterance_id": "farfield:train:2263",
+    "transcription": "салют алиса машина",
+    "duration_seconds": 4.085625,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/05_farfield_train_2263.svg"
+  },
+  {
+    "utterance_id": "farfield:train:2645",
+    "transcription": "алиса оплати связь другу",
+    "duration_seconds": 2.3488125,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/06_farfield_train_2645.svg"
+  },
+  {
+    "utterance_id": "farfield:train:2983",
+    "transcription": "салют алиса найди мне все фильмы стивена спилберга",
+    "duration_seconds": 3.2216875,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/07_farfield_train_2983.svg"
+  },
+  {
+    "utterance_id": "farfield:train:3566",
+    "transcription": "джой алиса стоит ли смотреть фильм елки последние",
+    "duration_seconds": 4.58425,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/08_farfield_train_3566.svg"
+  },
+  {
+    "utterance_id": "farfield:train:3843",
+    "transcription": "салют алиса какой рейтинг у сериала хороший доктор",
+    "duration_seconds": 4.3098125,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/09_farfield_train_3843.svg"
+  },
+  {
+    "utterance_id": "farfield:train:5336",
+    "transcription": "джой алиса порекомендуй мне фильмы две тысячи девятнадцатого года",
+    "duration_seconds": 5.4905625,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/10_farfield_train_5336.svg"
+  },
+  {
+    "utterance_id": "farfield:train:5782",
+    "transcription": "джой алиса помоги мне пополнить счет на три тысячи рублей лоцман дополнительное питание",
+    "duration_seconds": 6.87625,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/11_farfield_train_5782.svg"
+  },
+  {
+    "utterance_id": "farfield:train:6510",
+    "transcription": "сбер алиса закрой приложение видеосвязи",
+    "duration_seconds": 6.158375,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/12_farfield_train_6510.svg"
+  },
+  {
+    "utterance_id": "farfield:train:7752",
+    "transcription": "джой алиса поставь таймер на час больше",
+    "duration_seconds": 5.446,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/13_farfield_train_7752.svg"
+  },
+  {
+    "utterance_id": "farfield:train:7838",
+    "transcription": "афина алиса включи линдеман юкон",
+    "duration_seconds": 4.9454375,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/14_farfield_train_7838.svg"
+  },
+  {
+    "utterance_id": "farfield:train:8051",
+    "transcription": "афина алиса включи музыку для завтрака",
+    "duration_seconds": 7.23475,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/15_farfield_train_8051.svg"
+  },
+  {
+    "utterance_id": "farfield:train:8191",
+    "transcription": "сбер алиса какая валюта действует в каире",
+    "duration_seconds": 3.9568125,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/16_farfield_train_8191.svg"
+  },
+  {
+    "utterance_id": "farfield:train:8563",
+    "transcription": "алиса какая валюта используется в нью йорке",
+    "duration_seconds": 3.3616875,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/17_farfield_train_8563.svg"
+  },
+  {
+    "utterance_id": "farfield:train:8585",
+    "transcription": "сбер алиса подскажи пожалуйста курс доллара тайвань",
+    "duration_seconds": 3.853875,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/18_farfield_train_8585.svg"
+  },
+  {
+    "utterance_id": "farfield:train:9483",
+    "transcription": "алиса найди мне комедию",
+    "duration_seconds": 2.6434375,
+    "figure": "artifacts/pooling_ablation/figures/current_positive_traces/19_farfield_train_9483.svg"
+  }
+]

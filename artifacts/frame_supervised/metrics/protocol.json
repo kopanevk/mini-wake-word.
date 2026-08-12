@@ -1,0 +1,107 @@
+{
+  "experiment": "phase1e-frame-supervised-standard-conv-v1",
+  "scope": "single predeclared endpoint-supervision experiment; TRAIN/VALIDATION only",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "model_config": {
+    "input_channels": 40,
+    "channels": 48,
+    "stem_kernel": 3,
+    "stem_stride": 2,
+    "block_kernel": 5,
+    "block_dilations": [
+      1,
+      2,
+      4
+    ],
+    "output_channels": 1
+  },
+  "model_source_sha256": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+  "alignment": {
+    "sample_rate": 16000,
+    "frontend_win_samples": 400,
+    "frontend_hop_samples": 160,
+    "frontend_center": false,
+    "model_stem_stride": 2,
+    "model_receptive_field_frontend_frames": 59,
+    "endpoint_window_ms_each_side": 100,
+    "endpoint_window_samples_each_side": 1600,
+    "output_hop_samples": 320,
+    "output_rate_hz": 50.0,
+    "waveform_receptive_field_samples": 9680,
+    "waveform_receptive_field_ms": 605.0
+  },
+  "target_definition": "1 iff abs((400 + 320*j) - ceil(keyword_end_sec*16000)) <= 1600 samples; 0 otherwise",
+  "loss": {
+    "criterion": "BCEWithLogitsLoss(reduction=none)",
+    "reduction": "0.5*mean(target frames) + 0.5*mean(valid background frames)",
+    "pos_weight": null,
+    "balanced_window_sampling": null,
+    "existing_clip_batch_sampler": "32 positive utterances + 32 negative utterances"
+  },
+  "training_config": {
+    "batch_size": 64,
+    "positives_per_batch": 32,
+    "tau": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "early_stopping_min_delta": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "validation_batch_size": 64,
+    "num_workers": 0,
+    "torch_threads": 4
+  },
+  "checkpoint_selection": "minimum balanced VALIDATION frame BCE",
+  "postprocess": {
+    "smoothing_frames": 5,
+    "refractory_frames": 50,
+    "output_rate_hz": 50.0
+  },
+  "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+  "threshold_selection_scope": "VALIDATION only",
+  "verdict_rule_frozen_before_training": {
+    "A_TEMPORAL_SUPERVISION_WORKS": "mean validation FRR <= 0.50, absolute FRR improvement vs Phase 1D TOP-K >= 0.30, and mean fraction of positive raw-score peaks inside the fixed endpoint window >= 0.75",
+    "B_PARTIAL_IMPROVEMENT": "A is not met, but absolute mean FRR improvement vs Phase 1D TOP-K >= 0.10",
+    "C_TEMPORAL_SUPERVISION_FAILED": "absolute mean FRR improvement vs Phase 1D TOP-K < 0.10"
+  },
+  "phase1d_topk_comparison": {
+    "clip_roc_auc": 0.9329350403034614,
+    "max_frame_roc_auc": 0.942076813655761,
+    "event_frr": 0.8245614035087719,
+    "source_sha256": "135b965a1c21cea11d9d90d03a62fb5f3abbcfb5c60f768f14762da7b9ced001"
+  },
+  "train_target_inventory": {
+    "utterance_count": 4770,
+    "positive_utterance_count": 65,
+    "negative_utterance_count": 4705,
+    "positive_target_frame_count": 655,
+    "positive_target_frames_min": 10,
+    "positive_target_frames_median": 10,
+    "positive_target_frames_max": 11,
+    "valid_background_frame_count": 916372
+  },
+  "validation_target_inventory": {
+    "utterance_count": 944,
+    "positive_utterance_count": 19,
+    "negative_utterance_count": 925,
+    "positive_target_frame_count": 190,
+    "positive_target_frames_min": 10,
+    "positive_target_frames_median": 10,
+    "positive_target_frames_max": 10,
+    "valid_background_frame_count": 184753
+  },
+  "frozen_input_sha256": {
+    "data/splits/train_ids.txt": "9901b365208a7384caaf40094b1349b0759b6bab901c0960d5df3ae2939a720e",
+    "data/splits/val_ids.txt": "6f0b3a755a04401c55342ebed82469d22db1d44be42a3c8901e362a445db3912",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "artifacts/frontend/train_logmel_stats.npz": "91e1a9105dd37fd663fc29ed8dc006c037b407c9e6ae8a6138e5b881501c59b9",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "reports/alisa_temporal_annotations.csv": "324cdec0fca687054d4197494f4bd2b66dd80dc82b7b635b2c22e14c56a75339"
+  },
+  "scope_guarantee": "Only train_ids.txt, val_ids.txt, farfield_train/validation metadata, and their cached audio are loaded; final TEST, FA audio, and CONFUSABLE are not read."
+}

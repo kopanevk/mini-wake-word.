@@ -1,0 +1,185 @@
+{
+  "format_version": "annotation-consistency-audit-selection-v1",
+  "status": "AWAITING HUMAN RE-ANNOTATION",
+  "selection_namespace": "miniwakeword-annotation-consistency-audit-v1-2026-08-11",
+  "selection_method": "within-split SHA-256 rank; 10 lowest ranks per split; independent SHA-256 display order",
+  "selection_fingerprint_sha256": "899d98781cd0d6390c7e02116bd3feb321eadb7d7a410685ce026837f7399842",
+  "source_annotations": "reports/alisa_temporal_annotations.csv",
+  "source_annotations_sha256": "324cdec0fca687054d4197494f4bd2b66dd80dc82b7b635b2c22e14c56a75339",
+  "source_count": 84,
+  "selected_counts": {
+    "TRAIN": 10,
+    "VALIDATION": 10,
+    "total": 20
+  },
+  "criterion_frozen_before_result": {
+    "ok_verdict": "ANNOTATIONS_OK",
+    "suspect_verdict": "ANNOTATIONS_SUSPECT",
+    "median_endpoint_disagreement_ms_max": 50.0,
+    "p90_endpoint_disagreement_ms_max": 100.0,
+    "count_endpoint_disagreement_gt_150_ms_max": 2,
+    "logic": "median <= 50 ms AND p90 <= 100 ms AND count(abs_delta_end_ms > 150) <= 2"
+  },
+  "items": [
+    {
+      "audit_number": 1,
+      "utterance_id": "farfield:train:5123",
+      "split": "TRAIN",
+      "transcription": "алиса подскажи пожалуйста какую валюту использует народ в стране эквадор",
+      "audio_filename": "audio/train_train_005123.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_005123.wav"
+    },
+    {
+      "audit_number": 2,
+      "utterance_id": "farfield:train:2645",
+      "split": "VALIDATION",
+      "transcription": "алиса оплати связь другу",
+      "audio_filename": "audio/validation_train_002645.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_002645.wav"
+    },
+    {
+      "audit_number": 3,
+      "utterance_id": "farfield:train:8",
+      "split": "VALIDATION",
+      "transcription": "алиса найди фильм призрачный гонщик два",
+      "audio_filename": "audio/validation_train_000008.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_000008.wav"
+    },
+    {
+      "audit_number": 4,
+      "utterance_id": "farfield:train:2263",
+      "split": "VALIDATION",
+      "transcription": "салют алиса машина",
+      "audio_filename": "audio/validation_train_002263.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_002263.wav"
+    },
+    {
+      "audit_number": 5,
+      "utterance_id": "farfield:train:3843",
+      "split": "VALIDATION",
+      "transcription": "салют алиса какой рейтинг у сериала хороший доктор",
+      "audio_filename": "audio/validation_train_003843.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_003843.wav"
+    },
+    {
+      "audit_number": 6,
+      "utterance_id": "farfield:train:458",
+      "split": "TRAIN",
+      "transcription": "сбер алиса во сколько начнется дождь",
+      "audio_filename": "audio/train_train_000458.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_000458.wav"
+    },
+    {
+      "audit_number": 7,
+      "utterance_id": "farfield:train:8563",
+      "split": "VALIDATION",
+      "transcription": "алиса какая валюта используется в нью йорке",
+      "audio_filename": "audio/validation_train_008563.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_008563.wav"
+    },
+    {
+      "audit_number": 8,
+      "utterance_id": "farfield:train:5336",
+      "split": "VALIDATION",
+      "transcription": "джой алиса порекомендуй мне фильмы две тысячи девятнадцатого года",
+      "audio_filename": "audio/validation_train_005336.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_005336.wav"
+    },
+    {
+      "audit_number": 9,
+      "utterance_id": "farfield:train:390",
+      "split": "VALIDATION",
+      "transcription": "салют алиса подскажи пожалуйста курс доллара в россии в альфа",
+      "audio_filename": "audio/validation_train_000390.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_000390.wav"
+    },
+    {
+      "audit_number": 10,
+      "utterance_id": "farfield:train:7752",
+      "split": "VALIDATION",
+      "transcription": "джой алиса поставь таймер на час больше",
+      "audio_filename": "audio/validation_train_007752.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_007752.wav"
+    },
+    {
+      "audit_number": 11,
+      "utterance_id": "farfield:validation:742",
+      "split": "TRAIN",
+      "transcription": "алиса посчитай сколько будет двести пятьдесят пять в квадрате",
+      "audio_filename": "audio/train_validation_000742.wav",
+      "audio_src": "../temporal_annotation/audio/train_validation_000742.wav"
+    },
+    {
+      "audit_number": 12,
+      "utterance_id": "farfield:train:5856",
+      "split": "TRAIN",
+      "transcription": "алиса найди мне ларса фон триера антихрист",
+      "audio_filename": "audio/train_train_005856.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_005856.wav"
+    },
+    {
+      "audit_number": 13,
+      "utterance_id": "farfield:train:8315",
+      "split": "TRAIN",
+      "transcription": "джой алиса на этой неделе будет потепление",
+      "audio_filename": "audio/train_train_008315.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_008315.wav"
+    },
+    {
+      "audit_number": 14,
+      "utterance_id": "farfield:train:1844",
+      "split": "TRAIN",
+      "transcription": "салют алиса какая валюта в киеве",
+      "audio_filename": "audio/train_train_001844.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_001844.wav"
+    },
+    {
+      "audit_number": 15,
+      "utterance_id": "farfield:train:672",
+      "split": "TRAIN",
+      "transcription": "афина алиса разбуди меня в семь утра",
+      "audio_filename": "audio/train_train_000672.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_000672.wav"
+    },
+    {
+      "audit_number": 16,
+      "utterance_id": "farfield:train:8173",
+      "split": "TRAIN",
+      "transcription": "афина алиса найди пожалуйста фильм елки вторая часть",
+      "audio_filename": "audio/train_train_008173.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_008173.wav"
+    },
+    {
+      "audit_number": 17,
+      "utterance_id": "farfield:train:2133",
+      "split": "TRAIN",
+      "transcription": "афина останови будильник алиса",
+      "audio_filename": "audio/train_train_002133.wav",
+      "audio_src": "../temporal_annotation/audio/train_train_002133.wav"
+    },
+    {
+      "audit_number": 18,
+      "utterance_id": "farfield:train:8585",
+      "split": "VALIDATION",
+      "transcription": "сбер алиса подскажи пожалуйста курс доллара тайвань",
+      "audio_filename": "audio/validation_train_008585.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_008585.wav"
+    },
+    {
+      "audit_number": 19,
+      "utterance_id": "farfield:validation:916",
+      "split": "TRAIN",
+      "transcription": "джой алиса какая валюта используется в афинах",
+      "audio_filename": "audio/train_validation_000916.wav",
+      "audio_src": "../temporal_annotation/audio/train_validation_000916.wav"
+    },
+    {
+      "audit_number": 20,
+      "utterance_id": "farfield:train:3566",
+      "split": "VALIDATION",
+      "transcription": "джой алиса стоит ли смотреть фильм елки последние",
+      "audio_filename": "audio/validation_train_003566.wav",
+      "audio_src": "../temporal_annotation/audio/validation_train_003566.wav"
+    }
+  ]
+}

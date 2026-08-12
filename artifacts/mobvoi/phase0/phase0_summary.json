@@ -1,0 +1,1834 @@
+{
+  "status": "STOPPED_BEFORE_GRADIENTS",
+  "verdict": {
+    "verdict": "STOP_RF_OR_DATA_MISMATCH",
+    "selected_target_id": null,
+    "selected_target": null,
+    "decision_rule": "primary active-speech proxy median must be <= 605 ms single-output RF",
+    "targets": {
+      "HiXiaowen": {
+        "median_seconds": 0.924,
+        "p25_seconds": 0.764,
+        "median_over_rf": 1.5272727272727273,
+        "p25_over_rf": 1.262809917355372,
+        "median_fits_single_output_rf": false
+      },
+      "NihaoWenwen": {
+        "median_seconds": 1.02,
+        "p25_seconds": 0.892,
+        "median_over_rf": 1.6859504132231407,
+        "p25_over_rf": 1.4743801652892563,
+        "median_fits_single_output_rf": false
+      }
+    }
+  },
+  "metadata_claims_reproduced": {
+    "claimed_counts": {
+      "p_train": 43625,
+      "n_train": 130967,
+      "p_dev": 7357,
+      "n_dev": 31173,
+      "p_test": 21282,
+      "n_test": 52177
+    },
+    "measured_counts": {
+      "p_train": 43625,
+      "n_train": 130967,
+      "p_dev": 7357,
+      "n_dev": 31173,
+      "p_test": 21282,
+      "n_test": 52177
+    },
+    "count_deltas": {
+      "p_train": 0,
+      "n_train": 0,
+      "p_dev": 0,
+      "n_dev": 0,
+      "p_test": 0,
+      "n_test": 0
+    },
+    "claimed_positive_speakers": {
+      "train": 474,
+      "dev": 78,
+      "test": 236
+    },
+    "measured_positive_speakers": {
+      "train": 474,
+      "dev": 78,
+      "test": 236
+    },
+    "speaker_deltas": {
+      "train": 0,
+      "dev": 0,
+      "test": 0
+    },
+    "all_claimed_counts_reproduced_exactly": true
+  },
+  "single_target_policy_counts": {
+    "HiXiaowen": {
+      "train": {
+        "positive": 21825,
+        "excluded_other_wake_word": 21800,
+        "negative": 130967
+      },
+      "dev": {
+        "positive": 3680,
+        "excluded_other_wake_word": 3677,
+        "negative": 31173
+      },
+      "test": {
+        "positive": 10641,
+        "excluded_other_wake_word": 10641,
+        "negative": 52177
+      }
+    },
+    "NihaoWenwen": {
+      "train": {
+        "positive": 21800,
+        "excluded_other_wake_word": 21825,
+        "negative": 130967
+      },
+      "dev": {
+        "positive": 3677,
+        "excluded_other_wake_word": 3680,
+        "negative": 31173
+      },
+      "test": {
+        "positive": 10641,
+        "excluded_other_wake_word": 10641,
+        "negative": 52177
+      }
+    }
+  },
+  "audio": {
+    "selection": {
+      "split": "official TRAIN positives only",
+      "rule": "all p_train IDs present in the bounded official-archive prefix extraction",
+      "clips": 316,
+      "unique_speakers": 220,
+      "sample_utterance_id_sha256_sorted": "05f0e3395d9334d3c47088972e02001a2a03a1c2e597242bdd17339de6f1d96c",
+      "keyword_counts": {
+        "HiXiaowen": 153,
+        "NihaoWenwen": 163
+      },
+      "distance_counts": {
+        "1m": 94,
+        "3m": 101,
+        "5m": 121
+      },
+      "noise_type_counts": {
+        "TV": 198,
+        "music": 118
+      },
+      "noise_volume_counts": {
+        "00db": 70,
+        "15db": 117,
+        "30db": 129
+      },
+      "condition_cell_count": 30,
+      "condition_cell_min_count": 5,
+      "condition_cell_counts": {
+        "HiXiaowen/1m/TV/00db": 7,
+        "HiXiaowen/1m/TV/15db": 9,
+        "HiXiaowen/1m/TV/30db": 11,
+        "HiXiaowen/1m/music/15db": 6,
+        "HiXiaowen/1m/music/30db": 7,
+        "HiXiaowen/3m/TV/00db": 8,
+        "HiXiaowen/3m/TV/15db": 10,
+        "HiXiaowen/3m/TV/30db": 14,
+        "HiXiaowen/3m/music/15db": 6,
+        "HiXiaowen/3m/music/30db": 14,
+        "HiXiaowen/5m/TV/00db": 10,
+        "HiXiaowen/5m/TV/15db": 14,
+        "HiXiaowen/5m/TV/30db": 10,
+        "HiXiaowen/5m/music/15db": 15,
+        "HiXiaowen/5m/music/30db": 12,
+        "NihaoWenwen/1m/TV/00db": 14,
+        "NihaoWenwen/1m/TV/15db": 14,
+        "NihaoWenwen/1m/TV/30db": 8,
+        "NihaoWenwen/1m/music/15db": 6,
+        "NihaoWenwen/1m/music/30db": 12,
+        "NihaoWenwen/3m/TV/00db": 16,
+        "NihaoWenwen/3m/TV/15db": 7,
+        "NihaoWenwen/3m/TV/30db": 6,
+        "NihaoWenwen/3m/music/15db": 9,
+        "NihaoWenwen/3m/music/30db": 11,
+        "NihaoWenwen/5m/TV/00db": 15,
+        "NihaoWenwen/5m/TV/15db": 16,
+        "NihaoWenwen/5m/TV/30db": 9,
+        "NihaoWenwen/5m/music/15db": 5,
+        "NihaoWenwen/5m/music/30db": 15
+      },
+      "official_train_condition_cell_count": 36,
+      "covered_official_train_condition_cells": 30,
+      "missing_official_train_condition_cells": {
+        "HiXiaowen/1m/music/00db": 4,
+        "HiXiaowen/3m/music/00db": 4,
+        "HiXiaowen/5m/music/00db": 4,
+        "NihaoWenwen/1m/music/00db": 4,
+        "NihaoWenwen/3m/music/00db": 3,
+        "NihaoWenwen/5m/music/00db": 4
+      },
+      "official_train_rows_in_missing_cells": 23
+    },
+    "native_audio_formats": {
+      "16000Hz/1ch/16bit": 316
+    },
+    "receptive_field_seconds": 0.605,
+    "full_clip_duration_seconds": {
+      "HiXiaowen": {
+        "count": 153,
+        "p10": 1.5842,
+        "p25": 1.712,
+        "median": 1.874,
+        "p75": 2.032,
+        "p90": 2.1678,
+        "p95": 2.3112,
+        "min": 1.117,
+        "max": 3.291,
+        "available_clips": 153,
+        "missing_proxy_clips": 0,
+        "fraction_at_or_below_rf": 0.0,
+        "by_distance": {
+          "1m": {
+            "count": 40,
+            "p10": 1.6352,
+            "p25": 1.7469999999999999,
+            "median": 1.9385,
+            "p75": 2.079,
+            "p90": 2.1564,
+            "p95": 2.2267,
+            "min": 1.474,
+            "max": 2.7925625,
+            "available_clips": 40,
+            "missing_proxy_clips": 0
+          },
+          "3m": {
+            "count": 52,
+            "p10": 1.5821,
+            "p25": 1.6675,
+            "median": 1.846,
+            "p75": 2.02825,
+            "p90": 2.2222,
+            "p95": 2.3118499999999997,
+            "min": 1.328,
+            "max": 2.544,
+            "available_clips": 52,
+            "missing_proxy_clips": 0
+          },
+          "5m": {
+            "count": 61,
+            "p10": 1.492,
+            "p25": 1.736,
+            "median": 1.874,
+            "p75": 2.027,
+            "p90": 2.167,
+            "p95": 2.352,
+            "min": 1.117,
+            "max": 3.291,
+            "available_clips": 61,
+            "missing_proxy_clips": 0
+          }
+        },
+        "by_noise_type": {
+          "TV": {
+            "count": 93,
+            "p10": 1.603,
+            "p25": 1.704,
+            "median": 1.84,
+            "p75": 2.0,
+            "p90": 2.16,
+            "p95": 2.2555999999999994,
+            "min": 1.117,
+            "max": 2.7925625,
+            "available_clips": 93,
+            "missing_proxy_clips": 0
+          },
+          "music": {
+            "count": 60,
+            "p10": 1.5797,
+            "p25": 1.75975,
+            "median": 1.9125,
+            "p75": 2.0620000000000003,
+            "p90": 2.2294,
+            "p95": 2.3206499999999997,
+            "min": 1.412,
+            "max": 3.291,
+            "available_clips": 60,
+            "missing_proxy_clips": 0
+          }
+        },
+        "by_noise_volume": {
+          "00db": {
+            "count": 25,
+            "p10": 1.53,
+            "p25": 1.705,
+            "median": 1.802,
+            "p75": 1.904,
+            "p90": 2.0424,
+            "p95": 2.1944,
+            "min": 1.328,
+            "max": 2.7925625,
+            "available_clips": 25,
+            "missing_proxy_clips": 0
+          },
+          "15db": {
+            "count": 60,
+            "p10": 1.5989,
+            "p25": 1.6744999999999999,
+            "median": 1.904,
+            "p75": 2.0469999999999997,
+            "p90": 2.1607000000000003,
+            "p95": 2.2794,
+            "min": 1.117,
+            "max": 3.291,
+            "available_clips": 60,
+            "missing_proxy_clips": 0
+          },
+          "30db": {
+            "count": 68,
+            "p10": 1.6136,
+            "p25": 1.714,
+            "median": 1.874,
+            "p75": 2.0484999999999998,
+            "p90": 2.224,
+            "p95": 2.32485,
+            "min": 1.38,
+            "max": 3.056,
+            "available_clips": 68,
+            "missing_proxy_clips": 0
+          }
+        }
+      },
+      "NihaoWenwen": {
+        "count": 163,
+        "p10": 1.52,
+        "p25": 1.687,
+        "median": 1.845,
+        "p75": 2.073,
+        "p90": 2.3728000000000002,
+        "p95": 2.5388,
+        "min": 1.264,
+        "max": 3.248,
+        "available_clips": 163,
+        "missing_proxy_clips": 0,
+        "fraction_at_or_below_rf": 0.0,
+        "by_distance": {
+          "1m": {
+            "count": 54,
+            "p10": 1.52,
+            "p25": 1.687,
+            "median": 1.8155000000000001,
+            "p75": 2.09025,
+            "p90": 2.2470000000000003,
+            "p95": 2.3905999999999996,
+            "min": 1.456,
+            "max": 2.544,
+            "available_clips": 54,
+            "missing_proxy_clips": 0
+          },
+          "3m": {
+            "count": 49,
+            "p10": 1.5917999999999999,
+            "p25": 1.674,
+            "median": 1.838,
+            "p75": 1.976,
+            "p90": 2.4312,
+            "p95": 2.5536,
+            "min": 1.392,
+            "max": 3.092,
+            "available_clips": 49,
+            "missing_proxy_clips": 0
+          },
+          "5m": {
+            "count": 60,
+            "p10": 1.5135,
+            "p25": 1.69775,
+            "median": 1.86,
+            "p75": 2.098,
+            "p90": 2.3481,
+            "p95": 2.5475,
+            "min": 1.264,
+            "max": 3.248,
+            "available_clips": 60,
+            "missing_proxy_clips": 0
+          }
+        },
+        "by_noise_type": {
+          "TV": {
+            "count": 105,
+            "p10": 1.466,
+            "p25": 1.649,
+            "median": 1.82,
+            "p75": 1.954,
+            "p90": 2.2264000000000004,
+            "p95": 2.3783999999999996,
+            "min": 1.264,
+            "max": 2.614,
+            "available_clips": 105,
+            "missing_proxy_clips": 0
+          },
+          "music": {
+            "count": 58,
+            "p10": 1.6560000000000001,
+            "p25": 1.7135,
+            "median": 1.8820000000000001,
+            "p75": 2.22675,
+            "p90": 2.544,
+            "p95": 2.7698499999999995,
+            "min": 1.543,
+            "max": 3.248,
+            "available_clips": 58,
+            "missing_proxy_clips": 0
+          }
+        },
+        "by_noise_volume": {
+          "00db": {
+            "count": 45,
+            "p10": 1.5056,
+            "p25": 1.669,
+            "median": 1.833,
+            "p75": 1.935,
+            "p90": 2.2724,
+            "p95": 2.4543999999999997,
+            "min": 1.264,
+            "max": 2.614,
+            "available_clips": 45,
+            "missing_proxy_clips": 0
+          },
+          "15db": {
+            "count": 57,
+            "p10": 1.5548,
+            "p25": 1.7,
+            "median": 1.845,
+            "p75": 2.099,
+            "p90": 2.3699999999999997,
+            "p95": 2.4439999999999995,
+            "min": 1.328,
+            "max": 2.713,
+            "available_clips": 57,
+            "missing_proxy_clips": 0
+          },
+          "30db": {
+            "count": 61,
+            "p10": 1.543,
+            "p25": 1.681,
+            "median": 1.854,
+            "p75": 2.089,
+            "p90": 2.416,
+            "p95": 2.56,
+            "min": 1.392,
+            "max": 3.248,
+            "available_clips": 61,
+            "missing_proxy_clips": 0
+          }
+        }
+      }
+    },
+    "active_speech_proxy": {
+      "method": "longest contiguous Silero VAD speech segment; not forced alignment",
+      "primary_threshold": 0.5,
+      "primary": {
+        "HiXiaowen": {
+          "count": 133,
+          "p10": 0.5784,
+          "p25": 0.764,
+          "median": 0.924,
+          "p75": 1.13,
+          "p90": 1.308,
+          "p95": 1.4674,
+          "min": 0.316,
+          "max": 2.176,
+          "available_clips": 153,
+          "missing_proxy_clips": 20,
+          "fraction_at_or_below_rf": 0.12030075187969924,
+          "by_distance": {
+            "1m": {
+              "count": 36,
+              "p10": 0.556,
+              "p25": 0.764,
+              "median": 0.956,
+              "p75": 1.084,
+              "p90": 1.308,
+              "p95": 1.324,
+              "min": 0.38,
+              "max": 1.583,
+              "available_clips": 40,
+              "missing_proxy_clips": 4
+            },
+            "3m": {
+              "count": 45,
+              "p10": 0.5208,
+              "p25": 0.764,
+              "median": 0.924,
+              "p75": 1.18,
+              "p90": 1.4336,
+              "p95": 1.6523999999999996,
+              "min": 0.316,
+              "max": 2.176,
+              "available_clips": 52,
+              "missing_proxy_clips": 7
+            },
+            "5m": {
+              "count": 52,
+              "p10": 0.636,
+              "p25": 0.732,
+              "median": 0.927,
+              "p75": 1.1389999999999998,
+              "p90": 1.212,
+              "p95": 1.3184999999999996,
+              "min": 0.38,
+              "max": 1.858,
+              "available_clips": 61,
+              "missing_proxy_clips": 9
+            }
+          },
+          "by_noise_type": {
+            "TV": {
+              "count": 80,
+              "p10": 0.5976,
+              "p25": 0.796,
+              "median": 0.956,
+              "p75": 1.18,
+              "p90": 1.3727000000000003,
+              "p95": 1.4737499999999997,
+              "min": 0.316,
+              "max": 1.858,
+              "available_clips": 93,
+              "missing_proxy_clips": 13
+            },
+            "music": {
+              "count": 53,
+              "p10": 0.5848,
+              "p25": 0.7,
+              "median": 0.892,
+              "p75": 1.052,
+              "p90": 1.1736,
+              "p95": 1.3237999999999999,
+              "min": 0.316,
+              "max": 2.176,
+              "available_clips": 60,
+              "missing_proxy_clips": 7
+            }
+          },
+          "by_noise_volume": {
+            "00db": {
+              "count": 20,
+              "p10": 0.6328,
+              "p25": 0.788,
+              "median": 0.892,
+              "p75": 1.02,
+              "p90": 1.1832,
+              "p95": 1.2168,
+              "min": 0.54,
+              "max": 1.308,
+              "available_clips": 25,
+              "missing_proxy_clips": 5
+            },
+            "15db": {
+              "count": 53,
+              "p10": 0.46320000000000006,
+              "p25": 0.732,
+              "median": 0.93,
+              "p75": 1.148,
+              "p90": 1.3066,
+              "p95": 1.5008,
+              "min": 0.316,
+              "max": 2.176,
+              "available_clips": 60,
+              "missing_proxy_clips": 7
+            },
+            "30db": {
+              "count": 60,
+              "p10": 0.6296,
+              "p25": 0.788,
+              "median": 0.9390000000000001,
+              "p75": 1.1389999999999998,
+              "p90": 1.372,
+              "p95": 1.4727999999999997,
+              "min": 0.316,
+              "max": 1.692,
+              "available_clips": 68,
+              "missing_proxy_clips": 8
+            }
+          }
+        },
+        "NihaoWenwen": {
+          "count": 153,
+          "p10": 0.7384000000000001,
+          "p25": 0.892,
+          "median": 1.02,
+          "p75": 1.151,
+          "p90": 1.3658000000000003,
+          "p95": 1.5768000000000002,
+          "min": 0.348,
+          "max": 2.898,
+          "available_clips": 163,
+          "missing_proxy_clips": 10,
+          "fraction_at_or_below_rf": 0.058823529411764705,
+          "by_distance": {
+            "1m": {
+              "count": 47,
+              "p10": 0.7704000000000001,
+              "p25": 0.892,
+              "median": 1.02,
+              "p75": 1.1495,
+              "p90": 1.3634,
+              "p95": 1.5255999999999994,
+              "min": 0.604,
+              "max": 1.82,
+              "available_clips": 54,
+              "missing_proxy_clips": 7
+            },
+            "3m": {
+              "count": 49,
+              "p10": 0.764,
+              "p25": 0.892,
+              "median": 1.02,
+              "p75": 1.116,
+              "p90": 1.1608,
+              "p95": 1.5063999999999977,
+              "min": 0.444,
+              "max": 2.898,
+              "available_clips": 49,
+              "missing_proxy_clips": 0
+            },
+            "5m": {
+              "count": 57,
+              "p10": 0.6872,
+              "p25": 0.924,
+              "median": 1.052,
+              "p75": 1.276,
+              "p90": 1.4116,
+              "p95": 1.5315999999999994,
+              "min": 0.348,
+              "max": 1.692,
+              "available_clips": 60,
+              "missing_proxy_clips": 3
+            }
+          },
+          "by_noise_type": {
+            "TV": {
+              "count": 100,
+              "p10": 0.7288,
+              "p25": 0.892,
+              "median": 1.02,
+              "p75": 1.148,
+              "p90": 1.34,
+              "p95": 1.42365,
+              "min": 0.348,
+              "max": 1.82,
+              "available_clips": 105,
+              "missing_proxy_clips": 5
+            },
+            "music": {
+              "count": 53,
+              "p10": 0.8024,
+              "p25": 0.892,
+              "median": 1.052,
+              "p75": 1.18,
+              "p90": 1.4960000000000002,
+              "p95": 1.6324,
+              "min": 0.508,
+              "max": 2.898,
+              "available_clips": 58,
+              "missing_proxy_clips": 5
+            }
+          },
+          "by_noise_volume": {
+            "00db": {
+              "count": 44,
+              "p10": 0.5592,
+              "p25": 0.764,
+              "median": 0.972,
+              "p75": 1.092,
+              "p90": 1.1928,
+              "p95": 1.2664000000000002,
+              "min": 0.348,
+              "max": 1.692,
+              "available_clips": 45,
+              "missing_proxy_clips": 1
+            },
+            "15db": {
+              "count": 55,
+              "p10": 0.8516,
+              "p25": 0.924,
+              "median": 1.052,
+              "p75": 1.212,
+              "p90": 1.3912,
+              "p95": 1.5735999999999999,
+              "min": 0.604,
+              "max": 1.82,
+              "available_clips": 57,
+              "missing_proxy_clips": 2
+            },
+            "30db": {
+              "count": 54,
+              "p10": 0.796,
+              "p25": 0.924,
+              "median": 1.084,
+              "p75": 1.24325,
+              "p90": 1.4321,
+              "p95": 1.6307999999999998,
+              "min": 0.508,
+              "max": 2.898,
+              "available_clips": 61,
+              "missing_proxy_clips": 7
+            }
+          }
+        }
+      },
+      "threshold_sensitivity": {
+        "0.35": {
+          "HiXiaowen": {
+            "count": 137,
+            "p10": 0.6552000000000001,
+            "p25": 0.891,
+            "median": 1.02,
+            "p75": 1.212,
+            "p90": 1.4268,
+            "p95": 1.583,
+            "min": 0.316,
+            "max": 2.53,
+            "available_clips": 153,
+            "missing_proxy_clips": 16,
+            "fraction_at_or_below_rf": 0.08759124087591241,
+            "by_distance": {
+              "1m": {
+                "count": 37,
+                "p10": 0.6232,
+                "p25": 0.86,
+                "median": 1.02,
+                "p75": 1.18,
+                "p90": 1.3528,
+                "p95": 1.534,
+                "min": 0.38,
+                "max": 1.583,
+                "available_clips": 40,
+                "missing_proxy_clips": 3
+              },
+              "3m": {
+                "count": 46,
+                "p10": 0.668,
+                "p25": 0.804,
+                "median": 1.0025,
+                "p75": 1.241,
+                "p90": 1.514,
+                "p95": 1.6885,
+                "min": 0.348,
+                "max": 2.176,
+                "available_clips": 52,
+                "missing_proxy_clips": 6
+              },
+              "5m": {
+                "count": 54,
+                "p10": 0.7,
+                "p25": 0.892,
+                "median": 0.988,
+                "p75": 1.212,
+                "p90": 1.4159,
+                "p95": 1.5283999999999995,
+                "min": 0.316,
+                "max": 2.53,
+                "available_clips": 61,
+                "missing_proxy_clips": 7
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 83,
+                "p10": 0.6424000000000001,
+                "p25": 0.8915,
+                "median": 1.02,
+                "p75": 1.244,
+                "p90": 1.4884,
+                "p95": 1.583,
+                "min": 0.316,
+                "max": 2.53,
+                "available_clips": 93,
+                "missing_proxy_clips": 10
+              },
+              "music": {
+                "count": 54,
+                "p10": 0.7,
+                "p25": 0.868,
+                "median": 0.9775,
+                "p75": 1.172,
+                "p90": 1.3409000000000002,
+                "p95": 1.4753999999999992,
+                "min": 0.38,
+                "max": 2.176,
+                "available_clips": 60,
+                "missing_proxy_clips": 6
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 21,
+                "p10": 0.668,
+                "p25": 0.796,
+                "median": 1.02,
+                "p75": 1.14,
+                "p90": 1.212,
+                "p95": 1.212,
+                "min": 0.412,
+                "max": 1.34,
+                "available_clips": 25,
+                "missing_proxy_clips": 4
+              },
+              "15db": {
+                "count": 54,
+                "p10": 0.5816,
+                "p25": 0.89125,
+                "median": 1.036,
+                "p75": 1.20675,
+                "p90": 1.5044000000000002,
+                "p95": 1.6596499999999987,
+                "min": 0.348,
+                "max": 2.53,
+                "available_clips": 60,
+                "missing_proxy_clips": 6
+              },
+              "30db": {
+                "count": 62,
+                "p10": 0.7031999999999999,
+                "p25": 0.892,
+                "median": 1.004,
+                "p75": 1.2435,
+                "p90": 1.4431999999999998,
+                "p95": 1.5809499999999999,
+                "min": 0.316,
+                "max": 1.934,
+                "available_clips": 68,
+                "missing_proxy_clips": 6
+              }
+            }
+          },
+          "NihaoWenwen": {
+            "count": 154,
+            "p10": 0.796,
+            "p25": 0.956,
+            "median": 1.1045,
+            "p75": 1.27525,
+            "p90": 1.468,
+            "p95": 1.6516999999999995,
+            "min": 0.412,
+            "max": 2.994,
+            "available_clips": 163,
+            "missing_proxy_clips": 9,
+            "fraction_at_or_below_rf": 0.025974025974025976,
+            "by_distance": {
+              "1m": {
+                "count": 47,
+                "p10": 0.8472,
+                "p25": 0.965,
+                "median": 1.116,
+                "p75": 1.244,
+                "p90": 1.4295999999999998,
+                "p95": 1.5799999999999992,
+                "min": 0.7,
+                "max": 1.948,
+                "available_clips": 54,
+                "missing_proxy_clips": 7
+              },
+              "3m": {
+                "count": 49,
+                "p10": 0.8536,
+                "p25": 0.988,
+                "median": 1.084,
+                "p75": 1.18,
+                "p90": 1.359600000000001,
+                "p95": 1.8071999999999988,
+                "min": 0.54,
+                "max": 2.994,
+                "available_clips": 49,
+                "missing_proxy_clips": 0
+              },
+              "5m": {
+                "count": 58,
+                "p10": 0.7,
+                "p25": 0.9357500000000001,
+                "median": 1.1045,
+                "p75": 1.311,
+                "p90": 1.5033,
+                "p95": 1.56045,
+                "min": 0.412,
+                "max": 1.756,
+                "available_clips": 60,
+                "missing_proxy_clips": 2
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 100,
+                "p10": 0.764,
+                "p25": 0.9695,
+                "median": 1.077,
+                "p75": 1.27375,
+                "p90": 1.436,
+                "p95": 1.5549499999999996,
+                "min": 0.412,
+                "max": 1.948,
+                "available_clips": 105,
+                "missing_proxy_clips": 5
+              },
+              "music": {
+                "count": 54,
+                "p10": 0.8376,
+                "p25": 0.956,
+                "median": 1.116,
+                "p75": 1.2745,
+                "p90": 1.5831000000000004,
+                "p95": 1.7591999999999988,
+                "min": 0.47,
+                "max": 2.994,
+                "available_clips": 58,
+                "missing_proxy_clips": 4
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 44,
+                "p10": 0.7096,
+                "p25": 0.884,
+                "median": 1.02,
+                "p75": 1.148,
+                "p90": 1.2344000000000002,
+                "p95": 1.3002,
+                "min": 0.412,
+                "max": 1.756,
+                "available_clips": 45,
+                "missing_proxy_clips": 1
+              },
+              "15db": {
+                "count": 55,
+                "p10": 0.924,
+                "p25": 0.988,
+                "median": 1.148,
+                "p75": 1.3405,
+                "p90": 1.59,
+                "p95": 1.7495999999999994,
+                "min": 0.668,
+                "max": 1.948,
+                "available_clips": 57,
+                "missing_proxy_clips": 2
+              },
+              "30db": {
+                "count": 55,
+                "p10": 0.828,
+                "p25": 0.956,
+                "median": 1.135,
+                "p75": 1.302,
+                "p90": 1.5066,
+                "p95": 1.638,
+                "min": 0.47,
+                "max": 2.994,
+                "available_clips": 61,
+                "missing_proxy_clips": 6
+              }
+            }
+          }
+        },
+        "0.50": {
+          "HiXiaowen": {
+            "count": 133,
+            "p10": 0.5784,
+            "p25": 0.764,
+            "median": 0.924,
+            "p75": 1.13,
+            "p90": 1.308,
+            "p95": 1.4674,
+            "min": 0.316,
+            "max": 2.176,
+            "available_clips": 153,
+            "missing_proxy_clips": 20,
+            "fraction_at_or_below_rf": 0.12030075187969924,
+            "by_distance": {
+              "1m": {
+                "count": 36,
+                "p10": 0.556,
+                "p25": 0.764,
+                "median": 0.956,
+                "p75": 1.084,
+                "p90": 1.308,
+                "p95": 1.324,
+                "min": 0.38,
+                "max": 1.583,
+                "available_clips": 40,
+                "missing_proxy_clips": 4
+              },
+              "3m": {
+                "count": 45,
+                "p10": 0.5208,
+                "p25": 0.764,
+                "median": 0.924,
+                "p75": 1.18,
+                "p90": 1.4336,
+                "p95": 1.6523999999999996,
+                "min": 0.316,
+                "max": 2.176,
+                "available_clips": 52,
+                "missing_proxy_clips": 7
+              },
+              "5m": {
+                "count": 52,
+                "p10": 0.636,
+                "p25": 0.732,
+                "median": 0.927,
+                "p75": 1.1389999999999998,
+                "p90": 1.212,
+                "p95": 1.3184999999999996,
+                "min": 0.38,
+                "max": 1.858,
+                "available_clips": 61,
+                "missing_proxy_clips": 9
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 80,
+                "p10": 0.5976,
+                "p25": 0.796,
+                "median": 0.956,
+                "p75": 1.18,
+                "p90": 1.3727000000000003,
+                "p95": 1.4737499999999997,
+                "min": 0.316,
+                "max": 1.858,
+                "available_clips": 93,
+                "missing_proxy_clips": 13
+              },
+              "music": {
+                "count": 53,
+                "p10": 0.5848,
+                "p25": 0.7,
+                "median": 0.892,
+                "p75": 1.052,
+                "p90": 1.1736,
+                "p95": 1.3237999999999999,
+                "min": 0.316,
+                "max": 2.176,
+                "available_clips": 60,
+                "missing_proxy_clips": 7
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 20,
+                "p10": 0.6328,
+                "p25": 0.788,
+                "median": 0.892,
+                "p75": 1.02,
+                "p90": 1.1832,
+                "p95": 1.2168,
+                "min": 0.54,
+                "max": 1.308,
+                "available_clips": 25,
+                "missing_proxy_clips": 5
+              },
+              "15db": {
+                "count": 53,
+                "p10": 0.46320000000000006,
+                "p25": 0.732,
+                "median": 0.93,
+                "p75": 1.148,
+                "p90": 1.3066,
+                "p95": 1.5008,
+                "min": 0.316,
+                "max": 2.176,
+                "available_clips": 60,
+                "missing_proxy_clips": 7
+              },
+              "30db": {
+                "count": 60,
+                "p10": 0.6296,
+                "p25": 0.788,
+                "median": 0.9390000000000001,
+                "p75": 1.1389999999999998,
+                "p90": 1.372,
+                "p95": 1.4727999999999997,
+                "min": 0.316,
+                "max": 1.692,
+                "available_clips": 68,
+                "missing_proxy_clips": 8
+              }
+            }
+          },
+          "NihaoWenwen": {
+            "count": 153,
+            "p10": 0.7384000000000001,
+            "p25": 0.892,
+            "median": 1.02,
+            "p75": 1.151,
+            "p90": 1.3658000000000003,
+            "p95": 1.5768000000000002,
+            "min": 0.348,
+            "max": 2.898,
+            "available_clips": 163,
+            "missing_proxy_clips": 10,
+            "fraction_at_or_below_rf": 0.058823529411764705,
+            "by_distance": {
+              "1m": {
+                "count": 47,
+                "p10": 0.7704000000000001,
+                "p25": 0.892,
+                "median": 1.02,
+                "p75": 1.1495,
+                "p90": 1.3634,
+                "p95": 1.5255999999999994,
+                "min": 0.604,
+                "max": 1.82,
+                "available_clips": 54,
+                "missing_proxy_clips": 7
+              },
+              "3m": {
+                "count": 49,
+                "p10": 0.764,
+                "p25": 0.892,
+                "median": 1.02,
+                "p75": 1.116,
+                "p90": 1.1608,
+                "p95": 1.5063999999999977,
+                "min": 0.444,
+                "max": 2.898,
+                "available_clips": 49,
+                "missing_proxy_clips": 0
+              },
+              "5m": {
+                "count": 57,
+                "p10": 0.6872,
+                "p25": 0.924,
+                "median": 1.052,
+                "p75": 1.276,
+                "p90": 1.4116,
+                "p95": 1.5315999999999994,
+                "min": 0.348,
+                "max": 1.692,
+                "available_clips": 60,
+                "missing_proxy_clips": 3
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 100,
+                "p10": 0.7288,
+                "p25": 0.892,
+                "median": 1.02,
+                "p75": 1.148,
+                "p90": 1.34,
+                "p95": 1.42365,
+                "min": 0.348,
+                "max": 1.82,
+                "available_clips": 105,
+                "missing_proxy_clips": 5
+              },
+              "music": {
+                "count": 53,
+                "p10": 0.8024,
+                "p25": 0.892,
+                "median": 1.052,
+                "p75": 1.18,
+                "p90": 1.4960000000000002,
+                "p95": 1.6324,
+                "min": 0.508,
+                "max": 2.898,
+                "available_clips": 58,
+                "missing_proxy_clips": 5
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 44,
+                "p10": 0.5592,
+                "p25": 0.764,
+                "median": 0.972,
+                "p75": 1.092,
+                "p90": 1.1928,
+                "p95": 1.2664000000000002,
+                "min": 0.348,
+                "max": 1.692,
+                "available_clips": 45,
+                "missing_proxy_clips": 1
+              },
+              "15db": {
+                "count": 55,
+                "p10": 0.8516,
+                "p25": 0.924,
+                "median": 1.052,
+                "p75": 1.212,
+                "p90": 1.3912,
+                "p95": 1.5735999999999999,
+                "min": 0.604,
+                "max": 1.82,
+                "available_clips": 57,
+                "missing_proxy_clips": 2
+              },
+              "30db": {
+                "count": 54,
+                "p10": 0.796,
+                "p25": 0.924,
+                "median": 1.084,
+                "p75": 1.24325,
+                "p90": 1.4321,
+                "p95": 1.6307999999999998,
+                "min": 0.508,
+                "max": 2.898,
+                "available_clips": 61,
+                "missing_proxy_clips": 7
+              }
+            }
+          }
+        },
+        "0.65": {
+          "HiXiaowen": {
+            "count": 126,
+            "p10": 0.556,
+            "p25": 0.7,
+            "median": 0.892,
+            "p75": 1.03525,
+            "p90": 1.19,
+            "p95": 1.3715,
+            "min": 0.316,
+            "max": 2.176,
+            "available_clips": 153,
+            "missing_proxy_clips": 27,
+            "fraction_at_or_below_rf": 0.1746031746031746,
+            "by_distance": {
+              "1m": {
+                "count": 34,
+                "p10": 0.5272,
+                "p25": 0.684,
+                "median": 0.876,
+                "p75": 1.012,
+                "p90": 1.1383999999999999,
+                "p95": 1.3192,
+                "min": 0.316,
+                "max": 1.455,
+                "available_clips": 40,
+                "missing_proxy_clips": 6
+              },
+              "3m": {
+                "count": 42,
+                "p10": 0.5751999999999999,
+                "p25": 0.7,
+                "median": 0.892,
+                "p75": 1.116,
+                "p90": 1.3778,
+                "p95": 1.4344,
+                "min": 0.348,
+                "max": 2.176,
+                "available_clips": 52,
+                "missing_proxy_clips": 10
+              },
+              "5m": {
+                "count": 50,
+                "p10": 0.5688,
+                "p25": 0.708,
+                "median": 0.86,
+                "p75": 1.02,
+                "p90": 1.148,
+                "p95": 1.1655999999999997,
+                "min": 0.38,
+                "max": 1.826,
+                "available_clips": 61,
+                "missing_proxy_clips": 11
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 78,
+                "p10": 0.5943999999999999,
+                "p25": 0.708,
+                "median": 0.908,
+                "p75": 1.116,
+                "p90": 1.3175999999999999,
+                "p95": 1.4087999999999996,
+                "min": 0.348,
+                "max": 1.826,
+                "available_clips": 93,
+                "missing_proxy_clips": 15
+              },
+              "music": {
+                "count": 48,
+                "p10": 0.4984,
+                "p25": 0.6657500000000001,
+                "median": 0.828,
+                "p75": 1.02,
+                "p90": 1.1375,
+                "p95": 1.1687999999999998,
+                "min": 0.316,
+                "max": 2.176,
+                "available_clips": 60,
+                "missing_proxy_clips": 12
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 20,
+                "p10": 0.6008,
+                "p25": 0.748,
+                "median": 0.876,
+                "p75": 0.996,
+                "p90": 1.0616,
+                "p95": 1.1560000000000001,
+                "min": 0.508,
+                "max": 1.308,
+                "available_clips": 25,
+                "missing_proxy_clips": 5
+              },
+              "15db": {
+                "count": 50,
+                "p10": 0.4728,
+                "p25": 0.676,
+                "median": 0.876,
+                "p75": 1.04575,
+                "p90": 1.1512,
+                "p95": 1.3581499999999995,
+                "min": 0.316,
+                "max": 2.176,
+                "available_clips": 60,
+                "missing_proxy_clips": 10
+              },
+              "30db": {
+                "count": 56,
+                "p10": 0.556,
+                "p25": 0.7,
+                "median": 0.892,
+                "p75": 1.092,
+                "p90": 1.3330000000000002,
+                "p95": 1.3875,
+                "min": 0.38,
+                "max": 1.692,
+                "available_clips": 68,
+                "missing_proxy_clips": 12
+              }
+            }
+          },
+          "NihaoWenwen": {
+            "count": 147,
+            "p10": 0.7,
+            "p25": 0.844,
+            "median": 0.988,
+            "p75": 1.116,
+            "p90": 1.3068,
+            "p95": 1.488499999999999,
+            "min": 0.316,
+            "max": 2.866,
+            "available_clips": 163,
+            "missing_proxy_clips": 16,
+            "fraction_at_or_below_rf": 0.05442176870748299,
+            "by_distance": {
+              "1m": {
+                "count": 45,
+                "p10": 0.7,
+                "p25": 0.86,
+                "median": 0.988,
+                "p75": 1.084,
+                "p90": 1.2894,
+                "p95": 1.4282,
+                "min": 0.412,
+                "max": 1.564,
+                "available_clips": 54,
+                "missing_proxy_clips": 9
+              },
+              "3m": {
+                "count": 47,
+                "p10": 0.7,
+                "p25": 0.812,
+                "median": 0.956,
+                "p75": 1.1105,
+                "p90": 1.1607999999999998,
+                "p95": 1.503199999999998,
+                "min": 0.412,
+                "max": 2.866,
+                "available_clips": 49,
+                "missing_proxy_clips": 2
+              },
+              "5m": {
+                "count": 55,
+                "p10": 0.6488,
+                "p25": 0.892,
+                "median": 0.988,
+                "p75": 1.18,
+                "p90": 1.323,
+                "p95": 1.4584999999999997,
+                "min": 0.316,
+                "max": 1.662,
+                "available_clips": 60,
+                "missing_proxy_clips": 5
+              }
+            },
+            "by_noise_type": {
+              "TV": {
+                "count": 94,
+                "p10": 0.7,
+                "p25": 0.868,
+                "median": 0.988,
+                "p75": 1.084,
+                "p90": 1.244,
+                "p95": 1.38075,
+                "min": 0.348,
+                "max": 1.662,
+                "available_clips": 105,
+                "missing_proxy_clips": 11
+              },
+              "music": {
+                "count": 53,
+                "p10": 0.7,
+                "p25": 0.828,
+                "median": 0.988,
+                "p75": 1.116,
+                "p90": 1.4104000000000005,
+                "p95": 1.5896,
+                "min": 0.316,
+                "max": 2.866,
+                "available_clips": 58,
+                "missing_proxy_clips": 5
+              }
+            },
+            "by_noise_volume": {
+              "00db": {
+                "count": 40,
+                "p10": 0.636,
+                "p25": 0.764,
+                "median": 0.956,
+                "p75": 1.084,
+                "p90": 1.1512,
+                "p95": 1.2484499999999998,
+                "min": 0.348,
+                "max": 1.66,
+                "available_clips": 45,
+                "missing_proxy_clips": 5
+              },
+              "15db": {
+                "count": 53,
+                "p10": 0.7592,
+                "p25": 0.892,
+                "median": 0.988,
+                "p75": 1.116,
+                "p90": 1.3344,
+                "p95": 1.4871999999999999,
+                "min": 0.316,
+                "max": 1.628,
+                "available_clips": 57,
+                "missing_proxy_clips": 4
+              },
+              "30db": {
+                "count": 54,
+                "p10": 0.7,
+                "p25": 0.86,
+                "median": 0.988,
+                "p75": 1.116,
+                "p90": 1.3607000000000005,
+                "p95": 1.563849999999999,
+                "min": 0.412,
+                "max": 2.866,
+                "available_clips": 61,
+                "missing_proxy_clips": 7
+              }
+            }
+          }
+        }
+      },
+      "all_clips_energy_sensitivity": {
+        "HiXiaowen": {
+          "count": 153,
+          "p10": 0.821,
+          "p25": 0.995,
+          "median": 1.215,
+          "p75": 1.445,
+          "p90": 1.6290000000000004,
+          "p95": 1.755,
+          "min": 0.245,
+          "max": 2.715,
+          "available_clips": 153,
+          "missing_proxy_clips": 0,
+          "fraction_at_or_below_rf": 0.0196078431372549,
+          "by_distance": {
+            "1m": {
+              "count": 40,
+              "p10": 0.75,
+              "p25": 0.9675,
+              "median": 1.175,
+              "p75": 1.3825,
+              "p90": 1.558,
+              "p95": 1.5975,
+              "min": 0.675,
+              "max": 1.955,
+              "available_clips": 40,
+              "missing_proxy_clips": 0
+            },
+            "3m": {
+              "count": 52,
+              "p10": 0.917,
+              "p25": 1.025,
+              "median": 1.2200000000000002,
+              "p75": 1.4375,
+              "p90": 1.72,
+              "p95": 1.7594999999999998,
+              "min": 0.745,
+              "max": 1.895,
+              "available_clips": 52,
+              "missing_proxy_clips": 0
+            },
+            "5m": {
+              "count": 61,
+              "p10": 0.765,
+              "p25": 1.035,
+              "median": 1.245,
+              "p75": 1.445,
+              "p90": 1.645,
+              "p95": 1.755,
+              "min": 0.245,
+              "max": 2.715,
+              "available_clips": 61,
+              "missing_proxy_clips": 0
+            }
+          },
+          "by_noise_type": {
+            "TV": {
+              "count": 93,
+              "p10": 0.769,
+              "p25": 0.945,
+              "median": 1.215,
+              "p75": 1.465,
+              "p90": 1.593,
+              "p95": 1.7109999999999996,
+              "min": 0.495,
+              "max": 1.915,
+              "available_clips": 93,
+              "missing_proxy_clips": 0
+            },
+            "music": {
+              "count": 60,
+              "p10": 0.928,
+              "p25": 1.0725,
+              "median": 1.24,
+              "p75": 1.3975,
+              "p90": 1.6630000000000003,
+              "p95": 1.898,
+              "min": 0.245,
+              "max": 2.715,
+              "available_clips": 60,
+              "missing_proxy_clips": 0
+            }
+          },
+          "by_noise_volume": {
+            "00db": {
+              "count": 25,
+              "p10": 0.7370000000000001,
+              "p25": 0.905,
+              "median": 1.015,
+              "p75": 1.195,
+              "p90": 1.297,
+              "p95": 1.313,
+              "min": 0.515,
+              "max": 1.445,
+              "available_clips": 25,
+              "missing_proxy_clips": 0
+            },
+            "15db": {
+              "count": 60,
+              "p10": 0.765,
+              "p25": 1.065,
+              "median": 1.265,
+              "p75": 1.46,
+              "p90": 1.659,
+              "p95": 1.755,
+              "min": 0.495,
+              "max": 2.715,
+              "available_clips": 60,
+              "missing_proxy_clips": 0
+            },
+            "30db": {
+              "count": 68,
+              "p10": 0.862,
+              "p25": 1.0825,
+              "median": 1.235,
+              "p75": 1.505,
+              "p90": 1.6380000000000001,
+              "p95": 1.8429999999999997,
+              "min": 0.245,
+              "max": 2.245,
+              "available_clips": 68,
+              "missing_proxy_clips": 0
+            }
+          }
+        },
+        "NihaoWenwen": {
+          "count": 163,
+          "p10": 0.845,
+          "p25": 0.995,
+          "median": 1.195,
+          "p75": 1.425,
+          "p90": 1.6030000000000002,
+          "p95": 1.705,
+          "min": 0.635,
+          "max": 2.175,
+          "available_clips": 163,
+          "missing_proxy_clips": 0,
+          "fraction_at_or_below_rf": 0.0,
+          "by_distance": {
+            "1m": {
+              "count": 54,
+              "p10": 0.848,
+              "p25": 1.025,
+              "median": 1.21,
+              "p75": 1.3725,
+              "p90": 1.6030000000000004,
+              "p95": 1.6724999999999997,
+              "min": 0.665,
+              "max": 2.175,
+              "available_clips": 54,
+              "missing_proxy_clips": 0
+            },
+            "3m": {
+              "count": 49,
+              "p10": 0.865,
+              "p25": 0.965,
+              "median": 1.115,
+              "p75": 1.295,
+              "p90": 1.5210000000000001,
+              "p95": 1.6889999999999998,
+              "min": 0.635,
+              "max": 2.065,
+              "available_clips": 49,
+              "missing_proxy_clips": 0
+            },
+            "5m": {
+              "count": 60,
+              "p10": 0.843,
+              "p25": 1.025,
+              "median": 1.2799999999999998,
+              "p75": 1.5299999999999998,
+              "p90": 1.608,
+              "p95": 1.7194999999999998,
+              "min": 0.655,
+              "max": 2.155,
+              "available_clips": 60,
+              "missing_proxy_clips": 0
+            }
+          },
+          "by_noise_type": {
+            "TV": {
+              "count": 105,
+              "p10": 0.825,
+              "p25": 0.945,
+              "median": 1.125,
+              "p75": 1.345,
+              "p90": 1.5670000000000002,
+              "p95": 1.653,
+              "min": 0.635,
+              "max": 2.175,
+              "available_clips": 105,
+              "missing_proxy_clips": 0
+            },
+            "music": {
+              "count": 58,
+              "p10": 0.947,
+              "p25": 1.1075,
+              "median": 1.2999999999999998,
+              "p75": 1.495,
+              "p90": 1.705,
+              "p95": 1.8559999999999999,
+              "min": 0.655,
+              "max": 2.155,
+              "available_clips": 58,
+              "missing_proxy_clips": 0
+            }
+          },
+          "by_noise_volume": {
+            "00db": {
+              "count": 45,
+              "p10": 0.741,
+              "p25": 0.915,
+              "median": 1.025,
+              "p75": 1.205,
+              "p90": 1.3450000000000002,
+              "p95": 1.5269999999999997,
+              "min": 0.635,
+              "max": 1.805,
+              "available_clips": 45,
+              "missing_proxy_clips": 0
+            },
+            "15db": {
+              "count": 57,
+              "p10": 0.837,
+              "p25": 0.965,
+              "median": 1.275,
+              "p75": 1.465,
+              "p90": 1.655,
+              "p95": 1.707,
+              "min": 0.655,
+              "max": 2.175,
+              "available_clips": 57,
+              "missing_proxy_clips": 0
+            },
+            "30db": {
+              "count": 61,
+              "p10": 1.015,
+              "p25": 1.095,
+              "median": 1.265,
+              "p75": 1.495,
+              "p90": 1.645,
+              "p95": 1.715,
+              "min": 0.795,
+              "max": 2.155,
+              "available_clips": 61,
+              "missing_proxy_clips": 0
+            }
+          }
+        }
+      },
+      "vad_provenance": {
+        "name": "Silero VAD JIT",
+        "upstream_commit": "76e3dc408eb2a5c655c34e230d2d5459b4439daa",
+        "model_sha256": "e1122837f4154c511485fe0b9c64455f7b929c96fbb8d79fbdb336383ebd3720",
+        "model_path": "/tmp/miniwakeword-mobvoi-phase0/silero_vad_76e3dc4.jit",
+        "forced_alignment": false
+      }
+    },
+    "bounded_download": {
+      "kind": "prefix-only range acquisition, not the full archive",
+      "bytes": 130441216,
+      "fraction_of_official_archive": 0.007299711236988857,
+      "sha256": "eaf62cf8059397998a687cecf96fc4e78ec1ebfb150a472df7d66128765f590c",
+      "full_archive_downloaded": false
+    },
+    "disk_projection": {
+      "sample_clips": 316,
+      "sample_positive_mean_wav_bytes": 60672.512658227846,
+      "projected_positive_wav_gib": 4.0833265099061435,
+      "official_approx_negative_hours": 220.0,
+      "projected_negative_wav_gib": 23.612221654504538,
+      "projected_all_wav_gib": 27.69554816441068,
+      "compressed_audio_archive_gib": 16.64214448723942,
+      "projected_archive_plus_extracted_gib": 44.3376926516501,
+      "recommended_free_space_gib": 55,
+      "note": "projection, not an exact tar inventory: positive mean from Phase-0 sample plus OpenSLR's ~220 h negative statement",
+      "measured_free_space_gib_before_any_full_download": 321.9195976257324
+    }
+  },
+  "repository_and_same_model": {
+    "reused_components": {
+      "frontend": {
+        "sample_rate": 16000,
+        "win_length": 400,
+        "hop_length": 160,
+        "n_fft": 400,
+        "n_mels": 40,
+        "f_min": 20.0,
+        "f_max": 8000.0,
+        "window": "hann_periodic",
+        "power": 2.0,
+        "log_epsilon": 1e-10,
+        "normalization_epsilon": 1e-05,
+        "center": false,
+        "mel_scale": "slaney",
+        "mel_norm": "slaney"
+      },
+      "model": {
+        "input_channels": 40,
+        "channels": 48,
+        "stem_kernel": 3,
+        "stem_stride": 2,
+        "block_kernel": 5,
+        "block_dilations": [
+          1,
+          2,
+          4
+        ],
+        "output_channels": 1
+      },
+      "pooling": {
+        "key": "topk_k3",
+        "label": "C. TOP-K (k=3)",
+        "kind": "topk",
+        "tau": null,
+        "top_k": 3
+      },
+      "sampler_reference": {
+        "batch_size": 64,
+        "positives_per_batch": 32
+      },
+      "training_recipe_reference": {
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "max_epochs": 30,
+        "early_stopping_patience": 6,
+        "early_stopping_min_delta": 0.0001,
+        "gradient_clip_norm": 1.0,
+        "validation_batch_size": 64,
+        "num_workers": 0,
+        "torch_threads": 4,
+        "top_k": 3
+      },
+      "checkpoint_selection": {
+        "metric": "validation clip max-valid-temporal-logit ROC AUC",
+        "direction": "maximize",
+        "patience": 6,
+        "min_delta": 0.0001
+      },
+      "postprocess": {
+        "smoothing_frames": 5,
+        "refractory_frames": 50,
+        "output_rate_hz": 50.0
+      }
+    },
+    "source_sha256": {
+      "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+      "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+      "src/miniwakeword/pooling.py": "93a2e3ad3adcbda17b3ebc574a0cefac50ba494e5b004a4eae3ddb9a8fb6926e",
+      "src/miniwakeword/checkpoint_diagnostic.py": "40f0f6cd1db7a95fae51d858788e2182d60bf891010c7720f3dc220c0eedc0cf",
+      "src/miniwakeword/evaluation.py": "ea46a9ac22b91194e19485839dd76e3dd6129d16188097b4c061782126108af5",
+      "src/miniwakeword/kanal_controlled.py": "dbcb75b48629a5b6f33fd38ffe19155dfa0d352ea859002900d87bad238a26b8"
+    },
+    "efficiency": {
+      "parameter_count": 40561,
+      "raw_fp32_parameter_bytes": 162244,
+      "estimated_int8_parameter_bytes": 40561,
+      "mmac_per_second": 2.0184,
+      "receptive_field": {
+        "input_frames": 59,
+        "output_stride_frames": 2,
+        "waveform_span_ms": 605.0,
+        "output_scores_per_second": 50.0
+      },
+      "algorithmic_receptive_field_latency_ms": 605.0,
+      "causal_smoothing_lookahead_ms": 0.0,
+      "causal_smoothing_evidence_window_ms": 100.0,
+      "batch1_streaming_like_latest_context_model_forward": {
+        "input_shape": [
+          1,
+          40,
+          59
+        ],
+        "represented_audio_seconds": 0.605,
+        "threads": 1,
+        "warmup": 100,
+        "repetitions": 1000,
+        "median_latency_ms": 0.104208,
+        "p95_latency_ms": 0.112084,
+        "rtf_median": 0.00017224462809917353
+      }
+    },
+    "runtime": {
+      "python": "3.14.6",
+      "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+      "machine": "arm64",
+      "numpy": "2.3.5",
+      "torch": "2.13.0"
+    }
+  },
+  "test_policy": {
+    "test_metadata_used_for_integrity_counts_only": true,
+    "test_audio_decoded_for_duration_or_vad": false,
+    "test_model_scores_computed": false,
+    "test_sealed_for_model_development": true
+  },
+  "training": {
+    "gradients_run": false,
+    "checkpoints_created": false,
+    "reason": "Phase-0 RF compatibility gate did not pass"
+  }
+}

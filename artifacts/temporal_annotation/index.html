@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MiniWakeWord · Phase 1E temporal annotation</title>
+  <style>
+    :root { color-scheme: light; --ink:#162033; --muted:#667085; --line:#d7dce5; --blue:#2457d6; --pale:#f5f7fb; --warn:#9a5b00; --bad:#b42318; --good:#11734b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:#eef1f6; }
+    header { position:sticky; top:0; z-index:20; padding:12px 18px; border-bottom:1px solid var(--line); background:rgba(255,255,255,.97); box-shadow:0 2px 12px rgba(17,24,39,.08); }
+    h1 { margin:0 0 5px; font-size:19px; }
+    .instruction { margin:0 0 10px; color:#344054; }
+    .toolbar,.summary { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .summary { margin-bottom:9px; font-variant-numeric:tabular-nums; }
+    .pill { padding:4px 8px; border:1px solid var(--line); border-radius:999px; background:var(--pale); }
+    button,select,input,textarea { font:inherit; }
+    button,select { min-height:32px; padding:5px 9px; border:1px solid #b8c0ce; border-radius:7px; background:#fff; color:var(--ink); cursor:pointer; }
+    button:hover { border-color:var(--blue); }
+    .primary { color:#fff; border-color:var(--blue); background:var(--blue); font-weight:650; }
+    #storage-state { color:var(--muted); }
+    main { width:min(1180px,100%); margin:0 auto; padding:12px; }
+    .sample { scroll-margin-top:145px; display:grid; grid-template-columns:minmax(245px,1fr) minmax(330px,1.6fr); gap:12px; margin-bottom:10px; padding:12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+    .sample.active { outline:2px solid #9bb5ff; }
+    .sample.invalid-card { border-color:#e08b84; }
+    .meta { min-width:0; }
+    .heading { display:flex; gap:7px; align-items:center; margin-bottom:5px; }
+    .number { min-width:28px; font-size:17px; font-weight:750; }
+    .split { padding:2px 7px; border-radius:999px; background:#e9efff; color:#1d46ad; font-size:12px; font-weight:750; }
+    .id { overflow-wrap:anywhere; color:var(--muted); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+    .transcript { margin:7px 0 4px; font-size:16px; font-weight:650; }
+    .duration { color:var(--muted); }
+    audio { width:100%; height:38px; margin-bottom:7px; }
+    .play-row,.time-row,.status-row { display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
+    .play-row { margin-bottom:8px; }
+    .clock { min-width:72px; font-variant-numeric:tabular-nums; font-weight:650; }
+    .time-row label { display:flex; align-items:center; gap:4px; }
+    .time-row input { width:94px; min-height:32px; padding:5px 7px; border:1px solid #b8c0ce; border-radius:6px; font-variant-numeric:tabular-nums; }
+    .computed { min-width:115px; font-variant-numeric:tabular-nums; }
+    .message { min-height:19px; margin:5px 0; color:var(--muted); }
+    .message.warn { color:var(--warn); font-weight:650; }
+    .message.error { color:var(--bad); font-weight:650; }
+    .status-row { padding-top:4px; border-top:1px solid #eceff4; }
+    .status-row label { cursor:pointer; white-space:nowrap; }
+    textarea { width:100%; min-height:42px; margin-top:7px; padding:6px 8px; resize:vertical; border:1px solid #b8c0ce; border-radius:6px; }
+    .empty { display:none; padding:30px; text-align:center; color:var(--muted); }
+    @media (max-width:760px) { header { position:static; } .sample { grid-template-columns:1fr; scroll-margin-top:10px; } }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Phase 1E · ручные границы слова «Алиса»</h1>
+  <p class="instruction">Поставьте START на начале акустического произнесения слова и END на его конце; паузу после слова не включайте. Если граница неточна — выберите UNCERTAIN. Автоматической коррекции timestamps нет.</p>
+  <div class="summary" aria-live="polite">
+    <span class="pill"><strong id="reviewed">Reviewed 0 / 84</strong></span>
+    <span class="pill">LABELED <strong id="count-labeled">0</strong></span>
+    <span class="pill">UNCERTAIN <strong id="count-uncertain">0</strong></span>
+    <span class="pill">INVALID <strong id="count-invalid">0</strong></span>
+    <span class="pill">UNREVIEWED <strong id="count-unreviewed">84</strong></span>
+  </div>
+  <div class="toolbar">
+    <button id="next" class="primary" type="button">NEXT UNREVIEWED</button>
+    <button id="export" type="button">Export CSV</button>
+    <label>Показать <select id="filter"><option value="ALL">ALL</option><option value="UNREVIEWED">UNREVIEWED</option><option value="TRAIN">TRAIN</option><option value="VALIDATION">VALIDATION</option></select></label>
+    <span id="storage-state">Progress: localStorage</span>
+  </div>
+</header>
+<main id="samples"></main>
+<div id="empty" class="empty">Нет записей для выбранного фильтра.</div>
+<script>
+"use strict";
+const SAMPLES = [{"sample_number":1,"split":"TRAIN","utterance_id":"farfield:train:355","transcription":"сбер алиса сколько у меня денег на счету на золотой карте втб","audio_filename":"audio/train_train_000355.wav","audio_duration_sec":3.7620625},{"sample_number":2,"split":"TRAIN","utterance_id":"farfield:train:458","transcription":"сбер алиса во сколько начнется дождь","audio_filename":"audio/train_train_000458.wav","audio_duration_sec":5.8935625},{"sample_number":3,"split":"TRAIN","utterance_id":"farfield:train:672","transcription":"афина алиса разбуди меня в семь утра","audio_filename":"audio/train_train_000672.wav","audio_duration_sec":4.20925},{"sample_number":4,"split":"TRAIN","utterance_id":"farfield:train:809","transcription":"сбер алиса включи историю игрушек четыре","audio_filename":"audio/train_train_000809.wav","audio_duration_sec":3.203125},{"sample_number":5,"split":"TRAIN","utterance_id":"farfield:train:1224","transcription":"джой алиса какой остаток на моей карте тинькофф","audio_filename":"audio/train_train_001224.wav","audio_duration_sec":3.0325},{"sample_number":6,"split":"TRAIN","utterance_id":"farfield:train:1344","transcription":"сбер алиса мне нужно перевести три тысячи рублей на счет антенна служба плюс","audio_filename":"audio/train_train_001344.wav","audio_duration_sec":4.09725},{"sample_number":7,"split":"TRAIN","utterance_id":"farfield:train:1365","transcription":"джой алиса у меня есть активные будильники","audio_filename":"audio/train_train_001365.wav","audio_duration_sec":3.0496875},{"sample_number":8,"split":"TRAIN","utterance_id":"farfield:train:1844","transcription":"салют алиса какая валюта в киеве","audio_filename":"audio/train_train_001844.wav","audio_duration_sec":5.176625},{"sample_number":9,"split":"TRAIN","utterance_id":"farfield:train:1941","transcription":"салют алиса сколько осталось денег на дебетовой карте альфа банка","audio_filename":"audio/train_train_001941.wav","audio_duration_sec":6.4011875},{"sample_number":10,"split":"TRAIN","utterance_id":"farfield:train:1990","transcription":"салют алиса есть трейлер фильма капитан врунгель","audio_filename":"audio/train_train_001990.wav","audio_duration_sec":3.7155},{"sample_number":11,"split":"TRAIN","utterance_id":"farfield:train:2133","transcription":"афина останови будильник алиса","audio_filename":"audio/train_train_002133.wav","audio_duration_sec":3.63325},{"sample_number":12,"split":"TRAIN","utterance_id":"farfield:train:2235","transcription":"джой алиса включи пожалуйста романтические песни рикардо","audio_filename":"audio/train_train_002235.wav","audio_duration_sec":5.3341875},{"sample_number":13,"split":"TRAIN","utterance_id":"farfield:train:2401","transcription":"сбер алиса кто был режиссером фильма хоббиты","audio_filename":"audio/train_train_002401.wav","audio_duration_sec":5.08275},{"sample_number":14,"split":"TRAIN","utterance_id":"farfield:train:2529","transcription":"сбер алиса найди комедию две тысячи двенадцатого года да посмешнее","audio_filename":"audio/train_train_002529.wav","audio_duration_sec":6.1750625},{"sample_number":15,"split":"TRAIN","utterance_id":"farfield:train:2643","transcription":"афина алиса переставь будильник с восьми утра на десять дня","audio_filename":"audio/train_train_002643.wav","audio_duration_sec":6.5555625},{"sample_number":16,"split":"TRAIN","utterance_id":"farfield:train:2662","transcription":"джой алиса открой мне баланс моих карт","audio_filename":"audio/train_train_002662.wav","audio_duration_sec":4.734125},{"sample_number":17,"split":"TRAIN","utterance_id":"farfield:train:2680","transcription":"алиса какая валюта используется в городе вильнюс","audio_filename":"audio/train_train_002680.wav","audio_duration_sec":3.1073125},{"sample_number":18,"split":"TRAIN","utterance_id":"farfield:train:2704","transcription":"афина алиса установи пожалуйста мне будильник на каждый день на пол одиннадцатого вечера","audio_filename":"audio/train_train_002704.wav","audio_duration_sec":8.0500625},{"sample_number":19,"split":"TRAIN","utterance_id":"farfield:train:2976","transcription":"алиса сколько будет шестьдесят четыре в пятой степени","audio_filename":"audio/train_train_002976.wav","audio_duration_sec":5.14575},{"sample_number":20,"split":"TRAIN","utterance_id":"farfield:train:3361","transcription":"сбер алиса назови валюту словакии","audio_filename":"audio/train_train_003361.wav","audio_duration_sec":4.8428125},{"sample_number":21,"split":"TRAIN","utterance_id":"farfield:train:3705","transcription":"алиса сколько денег у меня на счету на карте","audio_filename":"audio/train_train_003705.wav","audio_duration_sec":3.4755625},{"sample_number":22,"split":"TRAIN","utterance_id":"farfield:train:3715","transcription":"сбер алиса соверши перевод денег маме","audio_filename":"audio/train_train_003715.wav","audio_duration_sec":3.298875},{"sample_number":23,"split":"TRAIN","utterance_id":"farfield:train:3875","transcription":"сбер алиса включи фильм с человеком пауком","audio_filename":"audio/train_train_003875.wav","audio_duration_sec":5.575375},{"sample_number":24,"split":"TRAIN","utterance_id":"farfield:train:4094","transcription":"афина алиса включи музыку на два часа","audio_filename":"audio/train_train_004094.wav","audio_duration_sec":7.2756875},{"sample_number":25,"split":"TRAIN","utterance_id":"farfield:train:4130","transcription":"джой алиса я собираюсь ехать в будапешт узнай какая там валюта","audio_filename":"audio/train_train_004130.wav","audio_duration_sec":5.008875},{"sample_number":26,"split":"TRAIN","utterance_id":"farfield:train:4290","transcription":"афина алиса заплати за ростелеком","audio_filename":"audio/train_train_004290.wav","audio_duration_sec":3.833125},{"sample_number":27,"split":"TRAIN","utterance_id":"farfield:train:4492","transcription":"афина алиса какая валюта в тбилиси","audio_filename":"audio/train_train_004492.wav","audio_duration_sec":3.252625},{"sample_number":28,"split":"TRAIN","utterance_id":"farfield:train:4678","transcription":"джой алиса какая валюта в италии","audio_filename":"audio/train_train_004678.wav","audio_duration_sec":4.5085625},{"sample_number":29,"split":"TRAIN","utterance_id":"farfield:train:4921","transcription":"джой алиса сколько осталось до звонка будильника","audio_filename":"audio/train_train_004921.wav","audio_duration_sec":3.7795},{"sample_number":30,"split":"TRAIN","utterance_id":"farfield:train:5116","transcription":"сбер алиса включи титаник с леонардо ди каприо","audio_filename":"audio/train_train_005116.wav","audio_duration_sec":3.6841875},{"sample_number":31,"split":"TRAIN","utterance_id":"farfield:train:5123","transcription":"алиса подскажи пожалуйста какую валюту использует народ в стране эквадор","audio_filename":"audio/train_train_005123.wav","audio_duration_sec":4.842625},{"sample_number":32,"split":"TRAIN","utterance_id":"farfield:train:5298","transcription":"алиса какая валюта используется в египте","audio_filename":"audio/train_train_005298.wav","audio_duration_sec":3.22725},{"sample_number":33,"split":"TRAIN","utterance_id":"farfield:train:5522","transcription":"сбер алиса найди новый сериал про метрикс про фантастику чудовищ там охота на чудовищ","audio_filename":"audio/train_train_005522.wav","audio_duration_sec":10.0059375},{"sample_number":34,"split":"TRAIN","utterance_id":"farfield:train:5779","transcription":"алиса скажи какая валюта используется в стокгольме","audio_filename":"audio/train_train_005779.wav","audio_duration_sec":3.9949375},{"sample_number":35,"split":"TRAIN","utterance_id":"farfield:train:5856","transcription":"алиса найди мне ларса фон триера антихрист","audio_filename":"audio/train_train_005856.wav","audio_duration_sec":4.5490625},{"sample_number":36,"split":"TRAIN","utterance_id":"farfield:train:6002","transcription":"алиса какая валюта используется в аргентине","audio_filename":"audio/train_train_006002.wav","audio_duration_sec":4.41925},{"sample_number":37,"split":"TRAIN","utterance_id":"farfield:train:6389","transcription":"алиса пополни счет мобильного телефона","audio_filename":"audio/train_train_006389.wav","audio_duration_sec":3.138375},{"sample_number":38,"split":"TRAIN","utterance_id":"farfield:train:6398","transcription":"алиса сколько денег у меня на счету","audio_filename":"audio/train_train_006398.wav","audio_duration_sec":2.944625},{"sample_number":39,"split":"TRAIN","utterance_id":"farfield:train:6408","transcription":"алиса какая валюта в вильнюсе","audio_filename":"audio/train_train_006408.wav","audio_duration_sec":3.3636875},{"sample_number":40,"split":"TRAIN","utterance_id":"farfield:train:6471","transcription":"афина алиса в австралии сейчас зима или лето","audio_filename":"audio/train_train_006471.wav","audio_duration_sec":3.6053125},{"sample_number":41,"split":"TRAIN","utterance_id":"farfield:train:6780","transcription":"афина алиса в австралии сейчас зима или лето","audio_filename":"audio/train_train_006780.wav","audio_duration_sec":4.6059375},{"sample_number":42,"split":"TRAIN","utterance_id":"farfield:train:6960","transcription":"салют алиса настрой таймер своего отключения на полчаса вперед","audio_filename":"audio/train_train_006960.wav","audio_duration_sec":5.1564375},{"sample_number":43,"split":"TRAIN","utterance_id":"farfield:train:7063","transcription":"джой алиса сколько будет девяносто девять плюс семьдесят шесть","audio_filename":"audio/train_train_007063.wav","audio_duration_sec":7.8986875},{"sample_number":44,"split":"TRAIN","utterance_id":"farfield:train:7325","transcription":"салют алиса таймер отключения два часа","audio_filename":"audio/train_train_007325.wav","audio_duration_sec":3.144},{"sample_number":45,"split":"TRAIN","utterance_id":"farfield:train:7338","transcription":"джой алиса открой мне баланс моих карт","audio_filename":"audio/train_train_007338.wav","audio_duration_sec":3.0419375},{"sample_number":46,"split":"TRAIN","utterance_id":"farfield:train:7540","transcription":"сбер алиса сколько денег на карте втб","audio_filename":"audio/train_train_007540.wav","audio_duration_sec":3.706125},{"sample_number":47,"split":"TRAIN","utterance_id":"farfield:train:7956","transcription":"сбер алиса во сколько начинается дождь","audio_filename":"audio/train_train_007956.wav","audio_duration_sec":5.33075},{"sample_number":48,"split":"TRAIN","utterance_id":"farfield:train:8045","transcription":"алиса поставь таймер на час больше","audio_filename":"audio/train_train_008045.wav","audio_duration_sec":3.57625},{"sample_number":49,"split":"TRAIN","utterance_id":"farfield:train:8173","transcription":"афина алиса найди пожалуйста фильм елки вторая часть","audio_filename":"audio/train_train_008173.wav","audio_duration_sec":5.731875},{"sample_number":50,"split":"TRAIN","utterance_id":"farfield:train:8185","transcription":"ты алиса от сбера","audio_filename":"audio/train_train_008185.wav","audio_duration_sec":3.719625},{"sample_number":51,"split":"TRAIN","utterance_id":"farfield:train:8274","transcription":"джой алиса переведи сестре пять тысяч рублей","audio_filename":"audio/train_train_008274.wav","audio_duration_sec":3.97475},{"sample_number":52,"split":"TRAIN","utterance_id":"farfield:train:8301","transcription":"афина алиса мелани гриффит является матерью дакоты джонсон","audio_filename":"audio/train_train_008301.wav","audio_duration_sec":3.4608125},{"sample_number":53,"split":"TRAIN","utterance_id":"farfield:train:8315","transcription":"джой алиса на этой неделе будет потепление","audio_filename":"audio/train_train_008315.wav","audio_duration_sec":3.1120625},{"sample_number":54,"split":"TRAIN","utterance_id":"farfield:train:8888","transcription":"салют алиса какая валюта в юар","audio_filename":"audio/train_train_008888.wav","audio_duration_sec":3.060375},{"sample_number":55,"split":"TRAIN","utterance_id":"farfield:train:8950","transcription":"афина алиса какие валюты в китае","audio_filename":"audio/train_train_008950.wav","audio_duration_sec":3.726375},{"sample_number":56,"split":"TRAIN","utterance_id":"farfield:train:8964","transcription":"салют алиса мультфильм ну погоди смотреть","audio_filename":"audio/train_train_008964.wav","audio_duration_sec":4.070125},{"sample_number":57,"split":"TRAIN","utterance_id":"farfield:train:9436","transcription":"алиса отключи таймер","audio_filename":"audio/train_train_009436.wav","audio_duration_sec":2.9046875},{"sample_number":58,"split":"TRAIN","utterance_id":"farfield:validation:121","transcription":"алиса какая валюта используется в манчестере","audio_filename":"audio/train_validation_000121.wav","audio_duration_sec":3.2010625},{"sample_number":59,"split":"TRAIN","utterance_id":"farfield:validation:316","transcription":"сбер алиса зайди в приложение будильник семь ноль ноль вторник","audio_filename":"audio/train_validation_000316.wav","audio_duration_sec":4.7895625},{"sample_number":60,"split":"TRAIN","utterance_id":"farfield:validation:368","transcription":"джой алиса какая валюта используется в париже","audio_filename":"audio/train_validation_000368.wav","audio_duration_sec":2.8051875},{"sample_number":61,"split":"TRAIN","utterance_id":"farfield:validation:518","transcription":"салют алиса какой баланс по моей карте которая заканчивается на семнадцать семьдесят шесть","audio_filename":"audio/train_validation_000518.wav","audio_duration_sec":4.6489375},{"sample_number":62,"split":"TRAIN","utterance_id":"farfield:validation:742","transcription":"алиса посчитай сколько будет двести пятьдесят пять в квадрате","audio_filename":"audio/train_validation_000742.wav","audio_duration_sec":8.35175},{"sample_number":63,"split":"TRAIN","utterance_id":"farfield:validation:774","transcription":"алиса какая валюта в зимбабве","audio_filename":"audio/train_validation_000774.wav","audio_duration_sec":2.7033125},{"sample_number":64,"split":"TRAIN","utterance_id":"farfield:validation:836","transcription":"афина алиса какая валюта используется в аргентине","audio_filename":"audio/train_validation_000836.wav","audio_duration_sec":5.13275},{"sample_number":65,"split":"TRAIN","utterance_id":"farfield:validation:916","transcription":"джой алиса какая валюта используется в афинах","audio_filename":"audio/train_validation_000916.wav","audio_duration_sec":5.8485},{"sample_number":66,"split":"VALIDATION","utterance_id":"farfield:train:8","transcription":"алиса найди фильм призрачный гонщик два","audio_filename":"audio/validation_train_000008.wav","audio_duration_sec":3.01975},{"sample_number":67,"split":"VALIDATION","utterance_id":"farfield:train:390","transcription":"салют алиса подскажи пожалуйста курс доллара в россии в альфа","audio_filename":"audio/validation_train_000390.wav","audio_duration_sec":4.4506875},{"sample_number":68,"split":"VALIDATION","utterance_id":"farfield:train:453","transcription":"сбер алиса баланс кредитной карты альфа банка","audio_filename":"audio/validation_train_000453.wav","audio_duration_sec":6.6816875},{"sample_number":69,"split":"VALIDATION","utterance_id":"farfield:train:1588","transcription":"сбер алиса поставь мне будильник на двадцать два ноль ноль на каждый день","audio_filename":"audio/validation_train_001588.wav","audio_duration_sec":4.960625},{"sample_number":70,"split":"VALIDATION","utterance_id":"farfield:train:2263","transcription":"салют алиса машина","audio_filename":"audio/validation_train_002263.wav","audio_duration_sec":4.085625},{"sample_number":71,"split":"VALIDATION","utterance_id":"farfield:train:2645","transcription":"алиса оплати связь другу","audio_filename":"audio/validation_train_002645.wav","audio_duration_sec":2.3488125},{"sample_number":72,"split":"VALIDATION","utterance_id":"farfield:train:2983","transcription":"салют алиса найди мне все фильмы стивена спилберга","audio_filename":"audio/validation_train_002983.wav","audio_duration_sec":3.2216875},{"sample_number":73,"split":"VALIDATION","utterance_id":"farfield:train:3566","transcription":"джой алиса стоит ли смотреть фильм елки последние","audio_filename":"audio/validation_train_003566.wav","audio_duration_sec":4.58425},{"sample_number":74,"split":"VALIDATION","utterance_id":"farfield:train:3843","transcription":"салют алиса какой рейтинг у сериала хороший доктор","audio_filename":"audio/validation_train_003843.wav","audio_duration_sec":4.3098125},{"sample_number":75,"split":"VALIDATION","utterance_id":"farfield:train:5336","transcription":"джой алиса порекомендуй мне фильмы две тысячи девятнадцатого года","audio_filename":"audio/validation_train_005336.wav","audio_duration_sec":5.4905625},{"sample_number":76,"split":"VALIDATION","utterance_id":"farfield:train:5782","transcription":"джой алиса помоги мне пополнить счет на три тысячи рублей лоцман дополнительное питание","audio_filename":"audio/validation_train_005782.wav","audio_duration_sec":6.87625},{"sample_number":77,"split":"VALIDATION","utterance_id":"farfield:train:6510","transcription":"сбер алиса закрой приложение видеосвязи","audio_filename":"audio/validation_train_006510.wav","audio_duration_sec":6.158375},{"sample_number":78,"split":"VALIDATION","utterance_id":"farfield:train:7752","transcription":"джой алиса поставь таймер на час больше","audio_filename":"audio/validation_train_007752.wav","audio_duration_sec":5.446},{"sample_number":79,"split":"VALIDATION","utterance_id":"farfield:train:7838","transcription":"афина алиса включи линдеман юкон","audio_filename":"audio/validation_train_007838.wav","audio_duration_sec":4.9454375},{"sample_number":80,"split":"VALIDATION","utterance_id":"farfield:train:8051","transcription":"афина алиса включи музыку для завтрака","audio_filename":"audio/validation_train_008051.wav","audio_duration_sec":7.23475},{"sample_number":81,"split":"VALIDATION","utterance_id":"farfield:train:8191","transcription":"сбер алиса какая валюта действует в каире","audio_filename":"audio/validation_train_008191.wav","audio_duration_sec":3.9568125},{"sample_number":82,"split":"VALIDATION","utterance_id":"farfield:train:8563","transcription":"алиса какая валюта используется в нью йорке","audio_filename":"audio/validation_train_008563.wav","audio_duration_sec":3.3616875},{"sample_number":83,"split":"VALIDATION","utterance_id":"farfield:train:8585","transcription":"сбер алиса подскажи пожалуйста курс доллара тайвань","audio_filename":"audio/validation_train_008585.wav","audio_duration_sec":3.853875},{"sample_number":84,"split":"VALIDATION","utterance_id":"farfield:train:9483","transcription":"алиса найди мне комедию","audio_filename":"audio/validation_train_009483.wav","audio_duration_sec":2.6434375}];
+const STORAGE_KEY = "miniwakeword_phase1e_temporal_annotations_v1";
+const STATUSES = ["UNREVIEWED", "LABELED", "UNCERTAIN", "INVALID"];
+const state = Object.create(null);
+let activeIndex = -1;
+
+function blankState() { return { start:"", end:"", status:"UNREVIEWED", comment:"" }; }
+function finiteNumber(value) { const number = Number(value); return value !== "" && Number.isFinite(number) ? number : null; }
+function escapeHtml(value) { return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]); }
+function csvCell(value) { const text=String(value ?? ""); return /[",\r\n]/.test(text) ? '"'+text.replaceAll('"','""')+'"' : text; }
+function fmt(value) { return Number(value).toFixed(3); }
+
+function loadProgress() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    for (const sample of SAMPLES) {
+      const value = saved[sample.utterance_id];
+      state[sample.utterance_id] = value && STATUSES.includes(value.status)
+        ? { start:String(value.start ?? ""), end:String(value.end ?? ""), status:value.status, comment:String(value.comment ?? "") }
+        : blankState();
+    }
+  } catch (error) {
+    for (const sample of SAMPLES) state[sample.utterance_id] = blankState();
+    document.getElementById("storage-state").textContent = "localStorage недоступен: " + error.message;
+  }
+}
+
+function saveProgress() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); document.getElementById("storage-state").textContent="Progress saved locally"; }
+  catch (error) { document.getElementById("storage-state").textContent="Не удалось сохранить: "+error.message; }
+}
+
+function bounds(sample, value) {
+  const start=finiteNumber(value.start), end=finiteNumber(value.end), duration=Number(sample.audio_duration_sec);
+  if (start === null && end === null) return { valid:false, empty:true, message:"Границы ещё не заданы." };
+  if (start === null || end === null) return { valid:false, empty:false, message:"Нужны обе границы START и END." };
+  if (!(0 <= start && start < end && end <= duration)) return { valid:false, empty:false, message:`Ошибка: требуется 0 ≤ START < END ≤ ${duration.toFixed(3)} s.` };
+  const keywordDuration=end-start;
+  if (keywordDuration < 0.2 || keywordDuration > 1.2) return { valid:true, empty:false, duration:keywordDuration, message:`Warning: длительность ${keywordDuration.toFixed(3)} s вне sanity range 0.2–1.2 s.` };
+  return { valid:true, empty:false, duration:keywordDuration, message:"Границы валидны." };
+}
+
+function render() {
+  const host=document.getElementById("samples");
+  host.innerHTML=SAMPLES.map((sample,index) => {
+    const value=state[sample.utterance_id];
+    return `<article class="sample" id="sample-${index}" data-index="${index}" data-split="${sample.split}">
+      <section class="meta"><div class="heading"><span class="number">${sample.sample_number}</span><span class="split">${sample.split}</span></div>
+      <div class="id">${escapeHtml(sample.utterance_id)}</div><div class="transcript">${escapeHtml(sample.transcription)}</div>
+      <div class="duration">Audio duration: ${Number(sample.audio_duration_sec).toFixed(6)} s · ${escapeHtml(sample.audio_filename)}</div></section>
+      <section><audio controls preload="metadata" src="${escapeHtml(sample.audio_filename)}"></audio>
+      <div class="play-row"><span class="clock">0.000 s</span><label>Speed <select class="speed"><option value="0.75">0.75×</option><option value="1" selected>1.0×</option><option value="1.25">1.25×</option></select></label></div>
+      <div class="time-row"><button class="set-start" type="button">SET START</button><label>start <input class="start" type="number" min="0" max="${sample.audio_duration_sec}" step="0.001" value="${escapeHtml(value.start)}"></label>
+      <button class="set-end" type="button">SET END</button><label>end <input class="end" type="number" min="0" max="${sample.audio_duration_sec}" step="0.001" value="${escapeHtml(value.end)}"></label>
+      <button class="clear" type="button">CLEAR</button><span class="computed">keyword: —</span></div>
+      <div class="message"></div><div class="status-row">${STATUSES.map(status => `<label><input type="radio" name="status-${index}" value="${status}" ${value.status===status?"checked":""}> ${status}</label>`).join("")}</div>
+      <textarea class="comment" placeholder="Comment (optional)">${escapeHtml(value.comment)}</textarea></section></article>`;
+  }).join("");
+  wireCards(); updateAll();
+}
+
+function wireCards() {
+  document.querySelectorAll(".sample").forEach(card => {
+    const index=Number(card.dataset.index), sample=SAMPLES[index], value=state[sample.utterance_id];
+    const audio=card.querySelector("audio"), start=card.querySelector(".start"), end=card.querySelector(".end");
+    card.addEventListener("pointerdown",()=>setActive(index));
+    audio.addEventListener("play",()=>{ document.querySelectorAll("audio").forEach(other=>{if(other!==audio) other.pause();}); setActive(index); });
+    audio.addEventListener("timeupdate",()=>card.querySelector(".clock").textContent=fmt(audio.currentTime)+" s");
+    audio.addEventListener("loadedmetadata",()=>{ if(Math.abs(audio.duration-sample.audio_duration_sec)>0.002){card.classList.add("invalid-card"); card.querySelector(".message").textContent="Audio metadata duration mismatch.";} });
+    card.querySelector(".speed").addEventListener("change",event=>audio.playbackRate=Number(event.target.value));
+    card.querySelector(".set-start").addEventListener("click",()=>{ start.value=fmt(audio.currentTime); value.start=start.value; changed(card,sample,value); });
+    card.querySelector(".set-end").addEventListener("click",()=>{ end.value=fmt(audio.currentTime); value.end=end.value; changed(card,sample,value); });
+    card.querySelector(".clear").addEventListener("click",()=>{ start.value=""; end.value=""; value.start=""; value.end=""; value.status="UNREVIEWED"; card.querySelector('input[value="UNREVIEWED"]').checked=true; changed(card,sample,value); });
+    start.addEventListener("input",()=>{value.start=start.value; changed(card,sample,value);});
+    end.addEventListener("input",()=>{value.end=end.value; changed(card,sample,value);});
+    card.querySelectorAll('input[type="radio"]').forEach(input=>input.addEventListener("change",()=>{value.status=input.value; changed(card,sample,value);}));
+    card.querySelector(".comment").addEventListener("input",event=>{value.comment=event.target.value; saveProgress();});
+  });
+}
+
+function setActive(index) { activeIndex=index; document.querySelectorAll(".sample").forEach((card,i)=>card.classList.toggle("active",i===index)); }
+function changed(card,sample,value) { updateCard(card,sample,value); updateSummary(); saveProgress(); applyFilter(); }
+function updateCard(card,sample,value) {
+  const result=bounds(sample,value), message=card.querySelector(".message"), computed=card.querySelector(".computed");
+  computed.textContent=result.valid ? `keyword: ${result.duration.toFixed(3)} s` : "keyword: —";
+  message.textContent=result.message;
+  message.className="message" + (!result.valid&&!result.empty?" error":result.valid&&(result.duration<.2||result.duration>1.2)?" warn":"");
+  const statusNeedsBounds=value.status==="LABELED"||value.status==="UNCERTAIN";
+  card.classList.toggle("invalid-card",statusNeedsBounds&&!result.valid);
+}
+function updateAll() { document.querySelectorAll(".sample").forEach((card,i)=>updateCard(card,SAMPLES[i],state[SAMPLES[i].utterance_id])); updateSummary(); applyFilter(); }
+function updateSummary() {
+  const counts=Object.fromEntries(STATUSES.map(status=>[status,0]));
+  for(const sample of SAMPLES) counts[state[sample.utterance_id].status]++;
+  document.getElementById("reviewed").textContent=`Reviewed ${SAMPLES.length-counts.UNREVIEWED} / ${SAMPLES.length}`;
+  for(const status of STATUSES) document.getElementById("count-"+status.toLowerCase()).textContent=counts[status];
+}
+function applyFilter() {
+  const filter=document.getElementById("filter").value; let visible=0;
+  document.querySelectorAll(".sample").forEach((card,index)=>{const sample=SAMPLES[index], show=filter==="ALL"||sample.split===filter||state[sample.utterance_id].status===filter; card.hidden=!show; if(show) visible++;});
+  document.getElementById("empty").style.display=visible?"none":"block";
+}
+function nextUnreviewed() {
+  for(let step=1;step<=SAMPLES.length;step++){const index=(activeIndex+step+SAMPLES.length)%SAMPLES.length, sample=SAMPLES[index]; if(state[sample.utterance_id].status==="UNREVIEWED"){
+    document.getElementById("filter").value="ALL"; applyFilter(); const card=document.getElementById("sample-"+index); setActive(index); card.scrollIntoView({behavior:"smooth",block:"center"}); card.querySelector("audio").play().catch(()=>{}); return;
+  }} alert("Все 84 записи имеют review status.");
+}
+function exportCsv() {
+  const errors=[];
+  const header=["utterance_id","split","transcription","audio_filename","audio_duration_sec","keyword_start_sec","keyword_end_sec","keyword_duration_sec","status","comment"];
+  const rows=SAMPLES.map(sample=>{const value=state[sample.utterance_id], result=bounds(sample,value), supplied=value.start!==""||value.end!=="";
+    if(supplied&&!result.valid) errors.push(`${sample.utterance_id}: ${result.message}`);
+    if((value.status==="LABELED"||value.status==="UNCERTAIN")&&!result.valid) errors.push(`${sample.utterance_id}: ${value.status} requires valid START/END`);
+    return [sample.utterance_id,sample.split,sample.transcription,sample.audio_filename,Number(sample.audio_duration_sec).toFixed(6),value.start,value.end,result.valid?result.duration.toFixed(6):"",value.status,value.comment];
+  });
+  if(errors.length){alert("CSV не экспортирован. Исправьте timestamps:\n\n"+errors.slice(0,12).join("\n")+(errors.length>12?`\n… ещё ${errors.length-12}`:"")); return;}
+  const csv="\ufeff"+[header,...rows].map(row=>row.map(csvCell).join(",")).join("\r\n")+"\r\n";
+  const link=document.createElement("a"); link.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})); link.download="alisa_temporal_annotations.csv"; document.body.appendChild(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+}
+
+loadProgress(); render();
+document.getElementById("next").addEventListener("click",nextUnreviewed);
+document.getElementById("export").addEventListener("click",exportCsv);
+document.getElementById("filter").addEventListener("change",applyFilter);
+</script>
+</body>
+</html>

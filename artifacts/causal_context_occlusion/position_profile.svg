@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="74" y="26" font-size="15" font-weight="600" fill="#1f2328">CONTROL — constant 100 ms mask swept across the receptive field</text>
+<line x1="74" y1="364.0" x2="702" y2="364.0" stroke="#e6e8eb"/>
+<text x="66" y="368.0" text-anchor="end" fill="#57606a">-10.8</text>
+<line x1="74" y1="300.4" x2="702" y2="300.4" stroke="#e6e8eb"/>
+<text x="66" y="304.4" text-anchor="end" fill="#57606a">-8.4</text>
+<line x1="74" y1="236.8" x2="702" y2="236.8" stroke="#e6e8eb"/>
+<text x="66" y="240.8" text-anchor="end" fill="#57606a">-6.0</text>
+<line x1="74" y1="173.2" x2="702" y2="173.2" stroke="#e6e8eb"/>
+<text x="66" y="177.2" text-anchor="end" fill="#57606a">-3.5</text>
+<line x1="74" y1="109.6" x2="702" y2="109.6" stroke="#e6e8eb"/>
+<text x="66" y="113.6" text-anchor="end" fill="#57606a">-1.1</text>
+<line x1="74" y1="46.0" x2="702" y2="46.0" stroke="#e6e8eb"/>
+<text x="66" y="50.0" text-anchor="end" fill="#57606a">1.3</text>
+<line x1="74" y1="79.8" x2="702" y2="79.8" stroke="#8c959f" stroke-dasharray="4 3"/>
+<line x1="702.0" y1="46" x2="702.0" y2="364" stroke="#f2f4f6"/>
+<text x="702.0" y="384" text-anchor="middle" fill="#57606a">535</text>
+<line x1="637.9" y1="46" x2="637.9" y2="364" stroke="#f2f4f6"/>
+<text x="637.9" y="384" text-anchor="middle" fill="#57606a">485</text>
+<line x1="573.8" y1="46" x2="573.8" y2="364" stroke="#f2f4f6"/>
+<text x="573.8" y="384" text-anchor="middle" fill="#57606a">435</text>
+<line x1="509.8" y1="46" x2="509.8" y2="364" stroke="#f2f4f6"/>
+<text x="509.8" y="384" text-anchor="middle" fill="#57606a">385</text>
+<line x1="445.7" y1="46" x2="445.7" y2="364" stroke="#f2f4f6"/>
+<text x="445.7" y="384" text-anchor="middle" fill="#57606a">335</text>
+<line x1="381.6" y1="46" x2="381.6" y2="364" stroke="#f2f4f6"/>
+<text x="381.6" y="384" text-anchor="middle" fill="#57606a">285</text>
+<line x1="317.5" y1="46" x2="317.5" y2="364" stroke="#f2f4f6"/>
+<text x="317.5" y="384" text-anchor="middle" fill="#57606a">235</text>
+<line x1="253.4" y1="46" x2="253.4" y2="364" stroke="#f2f4f6"/>
+<text x="253.4" y="384" text-anchor="middle" fill="#57606a">185</text>
+<line x1="189.3" y1="46" x2="189.3" y2="364" stroke="#f2f4f6"/>
+<text x="189.3" y="384" text-anchor="middle" fill="#57606a">135</text>
+<line x1="125.3" y1="46" x2="125.3" y2="364" stroke="#f2f4f6"/>
+<text x="125.3" y="384" text-anchor="middle" fill="#57606a">85</text>
+<line x1="74.0" y1="46" x2="74.0" y2="364" stroke="#f2f4f6"/>
+<text x="74.0" y="384" text-anchor="middle" fill="#57606a">45</text>
+<text x="388" y="404" text-anchor="middle" fill="#1f2328">mask centre (ms before the peak output time) — older left, newer right</text>
+<text x="18" y="205" text-anchor="middle" fill="#1f2328" transform="rotate(-90 18 205)">delta_logit  (occluded − original)</text>
+<polyline points="702.0,215.3 637.9,248.5 573.8,282.5 509.8,329.2 445.7,327.0 381.6,246.6 317.5,190.6 253.4,127.2 189.3,122.0 125.3,106.8 74.0,76.3" fill="none" stroke="#1f6feb" stroke-width="2.2"/>
+<circle cx="702.0" cy="215.3" r="3" fill="#1f6feb"/>
+<circle cx="637.9" cy="248.5" r="3" fill="#1f6feb"/>
+<circle cx="573.8" cy="282.5" r="3" fill="#1f6feb"/>
+<circle cx="509.8" cy="329.2" r="3" fill="#1f6feb"/>
+<circle cx="445.7" cy="327.0" r="3" fill="#1f6feb"/>
+<circle cx="381.6" cy="246.6" r="3" fill="#1f6feb"/>
+<circle cx="317.5" cy="190.6" r="3" fill="#1f6feb"/>
+<circle cx="253.4" cy="127.2" r="3" fill="#1f6feb"/>
+<circle cx="189.3" cy="122.0" r="3" fill="#1f6feb"/>
+<circle cx="125.3" cy="106.8" r="3" fill="#1f6feb"/>
+<circle cx="74.0" cy="76.3" r="3" fill="#1f6feb"/>
+<rect x="86" y="54" width="11" height="11" fill="#1f6feb"/>
+<text x="103" y="64" fill="#1f2328">TP median</text>
+<polyline points="702.0,220.4 637.9,255.9 573.8,292.2 509.8,322.0 445.7,322.3 381.6,241.9 317.5,180.3 253.4,133.3 189.3,110.8 125.3,97.4 74.0,67.9" fill="none" stroke="#d1242f" stroke-width="2.2"/>
+<circle cx="702.0" cy="220.4" r="3" fill="#d1242f"/>
+<circle cx="637.9" cy="255.9" r="3" fill="#d1242f"/>
+<circle cx="573.8" cy="292.2" r="3" fill="#d1242f"/>
+<circle cx="509.8" cy="322.0" r="3" fill="#d1242f"/>
+<circle cx="445.7" cy="322.3" r="3" fill="#d1242f"/>
+<circle cx="381.6" cy="241.9" r="3" fill="#d1242f"/>
+<circle cx="317.5" cy="180.3" r="3" fill="#d1242f"/>
+<circle cx="253.4" cy="133.3" r="3" fill="#d1242f"/>
+<circle cx="189.3" cy="110.8" r="3" fill="#d1242f"/>
+<circle cx="125.3" cy="97.4" r="3" fill="#d1242f"/>
+<circle cx="74.0" cy="67.9" r="3" fill="#d1242f"/>
+<rect x="254" y="54" width="11" height="11" fill="#d1242f"/>
+<text x="271" y="64" fill="#1f2328">TELEKANAL median</text>
+<polyline points="702.0,221.9 637.9,236.7 573.8,278.3 509.8,338.5 445.7,342.1 381.6,256.1 317.5,207.8 253.4,142.5 189.3,119.0 125.3,105.0 74.0,76.0" fill="none" stroke="#1a7f37" stroke-width="2.2"/>
+<circle cx="702.0" cy="221.9" r="3" fill="#1a7f37"/>
+<circle cx="637.9" cy="236.7" r="3" fill="#1a7f37"/>
+<circle cx="573.8" cy="278.3" r="3" fill="#1a7f37"/>
+<circle cx="509.8" cy="338.5" r="3" fill="#1a7f37"/>
+<circle cx="445.7" cy="342.1" r="3" fill="#1a7f37"/>
+<circle cx="381.6" cy="256.1" r="3" fill="#1a7f37"/>
+<circle cx="317.5" cy="207.8" r="3" fill="#1a7f37"/>
+<circle cx="253.4" cy="142.5" r="3" fill="#1a7f37"/>
+<circle cx="189.3" cy="119.0" r="3" fill="#1a7f37"/>
+<circle cx="125.3" cy="105.0" r="3" fill="#1a7f37"/>
+<circle cx="74.0" cy="76.0" r="3" fill="#1a7f37"/>
+<rect x="422" y="54" width="11" height="11" fill="#1a7f37"/>
+<text x="439" y="64" fill="#1f2328">OTHER_FP median</text>
+</svg>

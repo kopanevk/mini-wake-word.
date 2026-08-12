@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="650" viewBox="0 0 1180 650">
+<rect width="100%" height="100%" fill="#f8faf8"/>
+<text x="55" y="35" font-family="sans-serif" font-size="23">Phase 1E frame-supervised learning curves</text>
+<text x="55" y="63" font-family="sans-serif" font-size="13" fill="#475467">loss: dashed TRAIN batch / solid VALIDATION; AUC: VALIDATION target-frame discrimination</text>
+<line x1="55" y1="85" x2="80" y2="85" stroke="#2457d6" stroke-width="3"/>
+<text x="86" y="90" font-family="sans-serif" font-size="13">seed 17</text>
+<line x1="175" y1="85" x2="200" y2="85" stroke="#d16b38" stroke-width="3"/>
+<text x="206" y="90" font-family="sans-serif" font-size="13">seed 29</text>
+<line x1="295" y1="85" x2="320" y2="85" stroke="#187454" stroke-width="3"/>
+<text x="326" y="90" font-family="sans-serif" font-size="13">seed 43</text>
+<text x="80" y="132" font-family="sans-serif" font-size="17">Balanced frame BCE</text>
+<rect x="80" y="150" width="465" height="380" fill="white" stroke="#aeb8b1"/>
+<text x="70" y="155" text-anchor="end" font-family="sans-serif" font-size="12">3.75</text>
+<text x="70" y="535" text-anchor="end" font-family="sans-serif" font-size="12">0</text>
+<polyline points="80.00,484.14 157.50,508.56 235.00,519.54 312.50,525.09 390.00,526.53 467.50,527.60 545.00,527.92" fill="none" stroke="#2457d6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="80.00,486.64 157.50,475.31 235.00,432.35 312.50,381.02 390.00,318.83 467.50,256.43 545.00,233.03" fill="none" stroke="#2457d6" stroke-width="2.2"/>
+<polyline points="80.00,488.52 157.50,513.42 235.00,522.49 312.50,525.30 390.00,526.83 467.50,527.99 545.00,528.50" fill="none" stroke="#d16b38" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="80.00,470.66 157.50,421.28 235.00,374.34 312.50,295.31 390.00,272.18 467.50,233.25 545.00,168.10" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="80.00,486.35 157.50,512.42 235.00,523.63 312.50,526.05 390.00,527.17 467.50,528.08 545.00,527.81" fill="none" stroke="#187454" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="80.00,484.16 157.50,458.48 235.00,357.87 312.50,324.45 390.00,275.71 467.50,222.82 545.00,227.23" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="650" y="132" font-family="sans-serif" font-size="17">Frame ROC AUC</text>
+<rect x="650" y="150" width="465" height="380" fill="white" stroke="#aeb8b1"/>
+<text x="640" y="155" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="640" y="535" text-anchor="end" font-family="sans-serif" font-size="12">0</text>
+<polyline points="650.00,192.49 727.50,176.17 805.00,175.18 882.50,178.70 960.00,176.74 1037.50,176.37 1115.00,179.78" fill="none" stroke="#2457d6" stroke-width="2.2"/>
+<polyline points="650.00,202.23 727.50,195.84 805.00,190.64 882.50,190.81 960.00,193.30 1037.50,192.16 1115.00,193.95" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="650.00,194.31 727.50,181.24 805.00,182.93 882.50,183.21 960.00,184.95 1037.50,180.32 1115.00,184.14" fill="none" stroke="#187454" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,597 @@
+{
+  "metadata_groups": {
+    "p_train": {
+      "rows": 43625,
+      "utterance_id_sha256_sorted": "da7d96a3b5d574acc539b46f8addca92b3b56f60b1a41d420400290e47323d64",
+      "canonical_rows_sha256": "bf8352687b01b4837fa85aa12583f07efeff6f10993a40a41ca7d1364461ce21",
+      "keyword_id_counts": {
+        "0": 21825,
+        "1": 21800
+      },
+      "known_speakers": 474,
+      "missing_speaker_id_rows": 0,
+      "raw_file_sha256": "baf5b1ad0a3449504a60b765060ebf965dd25e61bda8938f2ccb3fb12c4661da",
+      "raw_file_bytes": 13705902,
+      "target_speakers": {
+        "0": 474,
+        "1": 474
+      },
+      "distance_counts": {
+        "1m": 14527,
+        "3m": 14540,
+        "5m": 14558
+      },
+      "angle_counts": {
+        "000": 7346,
+        "030": 7262,
+        "060": 7262,
+        "090": 4,
+        "120": 7270,
+        "150": 7244,
+        "180": 7237
+      },
+      "noise_type_counts": {
+        "TV": 26533,
+        "music": 17092
+      },
+      "noise_volume_counts": {
+        "00db": 9183,
+        "15db": 17593,
+        "30db": 16849
+      },
+      "gender_counts": {
+        "f": 21084,
+        "m": 22541
+      },
+      "age_counts": {
+        "003": 1334,
+        "004": 96,
+        "005": 5914,
+        "006": 120,
+        "007": 1683,
+        "008": 14240,
+        "009": 765,
+        "010": 1243,
+        "011": 2066,
+        "012": 2324,
+        "018": 479,
+        "019": 384,
+        "020": 1415,
+        "021": 697,
+        "022": 240,
+        "023": 1281,
+        "024": 1208,
+        "025": 964,
+        "026": 959,
+        "027": 243,
+        "028": 719,
+        "029": 120,
+        "031": 914,
+        "032": 485,
+        "034": 240,
+        "036": 120,
+        "037": 359,
+        "039": 120,
+        "040": 480,
+        "043": 360,
+        "045": 205,
+        "046": 120,
+        "048": 128,
+        "049": 478,
+        "050": 464,
+        "051": 312,
+        "052": 96,
+        "054": 60,
+        "055": 48,
+        "060": 48,
+        "064": 48,
+        "065": 46
+      }
+    },
+    "n_train": {
+      "rows": 130967,
+      "utterance_id_sha256_sorted": "f81a7b5b8e4b4a56c7ba4c108392e687e3bb3148a0f0bf14f24a5f97f5b04e45",
+      "canonical_rows_sha256": "e11d5a232924a259d40fc985d5aa4dd86445f7e5af9ee05db37145d859ecfccd",
+      "keyword_id_counts": {
+        "-1": 130967
+      },
+      "known_speakers": 38,
+      "missing_speaker_id_rows": 110241,
+      "raw_file_sha256": "c9fa28b7d93bbaee0f99c3d2dc0c109bd8b0991ef6e99bef6eccf51a33eaaf6c",
+      "raw_file_bytes": 16730722
+    },
+    "p_dev": {
+      "rows": 7357,
+      "utterance_id_sha256_sorted": "38afec7466d1f1c9135be337669c0b283772a909bc71dff6492a256bed3dbe63",
+      "canonical_rows_sha256": "93ef0d42f6a23329c4eec0bf9c6c775ef738b05fb6f537811eec237ed3d74c61",
+      "keyword_id_counts": {
+        "0": 3680,
+        "1": 3677
+      },
+      "known_speakers": 78,
+      "missing_speaker_id_rows": 0,
+      "raw_file_sha256": "4664b633203ee68f32682e9bf7fa1f42d3027fa39880f3e0d94bd544ea417aff",
+      "raw_file_bytes": 2311388,
+      "target_speakers": {
+        "0": 78,
+        "1": 78
+      },
+      "distance_counts": {
+        "1m": 2450,
+        "3m": 2454,
+        "5m": 2453
+      },
+      "angle_counts": {
+        "000": 1248,
+        "030": 1222,
+        "060": 1223,
+        "120": 1219,
+        "150": 1223,
+        "180": 1222
+      },
+      "noise_type_counts": {
+        "TV": 4475,
+        "music": 2882
+      },
+      "noise_volume_counts": {
+        "00db": 1454,
+        "15db": 3045,
+        "30db": 2858
+      },
+      "gender_counts": {
+        "f": 4524,
+        "m": 2833
+      },
+      "age_counts": {
+        "003": 264,
+        "005": 1131,
+        "007": 246,
+        "008": 2840,
+        "009": 4,
+        "010": 144,
+        "011": 72,
+        "012": 239,
+        "018": 96,
+        "019": 286,
+        "020": 192,
+        "022": 358,
+        "024": 240,
+        "025": 120,
+        "026": 120,
+        "029": 120,
+        "030": 120,
+        "031": 119,
+        "032": 120,
+        "035": 120,
+        "038": 119,
+        "046": 120,
+        "049": 119,
+        "055": 48
+      }
+    },
+    "n_dev": {
+      "rows": 31173,
+      "utterance_id_sha256_sorted": "be7c81f0f73597377118fc8fc4bdf86953a8487b20b06204bebde31e02df45f2",
+      "canonical_rows_sha256": "deb10025d110ab53193cac9504707aa15febfce9f34f8fc3e11e1dd58785450a",
+      "keyword_id_counts": {
+        "-1": 31173
+      },
+      "known_speakers": 6,
+      "missing_speaker_id_rows": 28468,
+      "raw_file_sha256": "6fce5f87d5749d269b26aad16118a359ffc3c6e75deb59282005d22f5a396526",
+      "raw_file_bytes": 3915430
+    },
+    "p_test": {
+      "rows": 21282,
+      "utterance_id_sha256_sorted": "e617843555cebe7aa790ffd8fc025200b9b4beff9f4ac3b83f4773a7cece3f2e",
+      "canonical_rows_sha256": "369d35814a0e88ef76a11bdefa57e8a1ff0f1a0fc0a80cc9fc1063ac66d5e7ab",
+      "keyword_id_counts": {
+        "0": 10641,
+        "1": 10641
+      },
+      "known_speakers": 236,
+      "missing_speaker_id_rows": 0,
+      "raw_file_sha256": "933bc77a626f2f373d9cf7a7d3d5ed791cd5c4f6863b247e51766e94b9a79fd0",
+      "raw_file_bytes": 6686159,
+      "target_speakers": {
+        "0": 236,
+        "1": 236
+      },
+      "distance_counts": {
+        "1m": 7095,
+        "3m": 7110,
+        "5m": 7077
+      },
+      "angle_counts": {
+        "000": 3605,
+        "003": 4,
+        "030": 3550,
+        "060": 3536,
+        "1150": 4,
+        "120": 3535,
+        "150": 3529,
+        "180": 3519
+      },
+      "noise_type_counts": {
+        "TV": 12986,
+        "music": 8296
+      },
+      "noise_volume_counts": {
+        "00db": 4543,
+        "15db": 8522,
+        "30db": 8217
+      },
+      "gender_counts": {
+        "f": 9678,
+        "m": 11604
+      },
+      "age_counts": {
+        "003": 777,
+        "004": 87,
+        "005": 3173,
+        "007": 495,
+        "008": 6620,
+        "009": 176,
+        "010": 660,
+        "011": 857,
+        "012": 1274,
+        "018": 96,
+        "020": 1037,
+        "021": 839,
+        "022": 240,
+        "023": 240,
+        "024": 360,
+        "025": 155,
+        "026": 702,
+        "027": 120,
+        "030": 376,
+        "031": 596,
+        "032": 359,
+        "034": 239,
+        "036": 120,
+        "038": 360,
+        "039": 120,
+        "040": 364,
+        "042": 120,
+        "045": 216,
+        "050": 120,
+        "052": 144,
+        "054": 48,
+        "055": 144,
+        "060": 48
+      }
+    },
+    "n_test": {
+      "rows": 52177,
+      "utterance_id_sha256_sorted": "4d72c9ed806fc287448af367d6dfbdd97653141380b07f67b9daa84564baeb38",
+      "canonical_rows_sha256": "41da99b0607cd7daa54588e8148f0b540f49e317cc7a40436f1f58564d46fabf",
+      "keyword_id_counts": {
+        "-1": 52177
+      },
+      "known_speakers": 11,
+      "missing_speaker_id_rows": 46055,
+      "raw_file_sha256": "55ea88708f2abd8cd507f4ae516ac62b810a68c4a34a395b50c12c151afdd145",
+      "raw_file_bytes": 6601432
+    }
+  },
+  "total_rows": 286581,
+  "total_positive_rows": 72264,
+  "total_negative_rows": 214317,
+  "utterance_id_pairwise_overlap": {
+    "p_train__n_train": 0,
+    "p_train__p_dev": 0,
+    "p_train__n_dev": 0,
+    "p_train__p_test": 0,
+    "p_train__n_test": 0,
+    "n_train__p_dev": 0,
+    "n_train__n_dev": 0,
+    "n_train__p_test": 0,
+    "n_train__n_test": 0,
+    "p_dev__n_dev": 0,
+    "p_dev__p_test": 0,
+    "p_dev__n_test": 0,
+    "n_dev__p_test": 0,
+    "n_dev__n_test": 0,
+    "p_test__n_test": 0
+  },
+  "known_speaker_id_pairwise_overlap": {
+    "p_train__n_train": 0,
+    "p_train__p_dev": 0,
+    "p_train__n_dev": 0,
+    "p_train__p_test": 0,
+    "p_train__n_test": 0,
+    "n_train__p_dev": 0,
+    "n_train__n_dev": 0,
+    "n_train__p_test": 0,
+    "n_train__n_test": 0,
+    "p_dev__n_dev": 0,
+    "p_dev__p_test": 0,
+    "p_dev__n_test": 0,
+    "n_dev__p_test": 0,
+    "n_dev__n_test": 0,
+    "p_test__n_test": 0
+  },
+  "positive_speakers_by_split": {
+    "train": 474,
+    "dev": 78,
+    "test": 236
+  },
+  "positive_speakers_union": 788,
+  "demographics": {
+    "unique_positive_speakers": 788,
+    "speaker_modal_age_years": {
+      "count": 788,
+      "p10": 3.0,
+      "p25": 5.0,
+      "median": 8.0,
+      "p75": 20.0,
+      "p90": 31.0,
+      "p95": 44.299999999999955,
+      "min": 3.0,
+      "max": 65.0
+    },
+    "speaker_modal_age_group_counts": {
+      "03-05": 212,
+      "06-12": 356,
+      "18-29": 126,
+      "30-49": 67,
+      "50-65": 27
+    },
+    "speaker_modal_gender_counts": {
+      "f": 387,
+      "m": 401
+    },
+    "child_speakers_age_le_12": 568,
+    "speaker_ids_with_inconsistent_age_or_gender": 21,
+    "rows_disagreeing_with_speaker_modal_demographics": 335,
+    "inconsistencies": [
+      {
+        "speaker_id": "0293bcc138061ae4688efc8c52b18339",
+        "value_counts": {
+          "f/012": 24,
+          "m/012": 72
+        },
+        "nonmodal_rows": 24
+      },
+      {
+        "speaker_id": "048b09738e60c2a3b4aeb0ac521e3fe6",
+        "value_counts": {
+          "f/018": 99,
+          "m/008": 4
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "06cf4b08d238ea492da0f7ff779722a1",
+        "value_counts": {
+          "f/012": 48,
+          "m/012": 25
+        },
+        "nonmodal_rows": 25
+      },
+      {
+        "speaker_id": "105e822ef784bff30e3f74079e618f33",
+        "value_counts": {
+          "f/005": 96,
+          "m/005": 8
+        },
+        "nonmodal_rows": 8
+      },
+      {
+        "speaker_id": "1ebf7a90c0492f37f9593a7cfdb0872b",
+        "value_counts": {
+          "f/005": 72,
+          "m/025": 24
+        },
+        "nonmodal_rows": 24
+      },
+      {
+        "speaker_id": "21e166e740f997e13b823f8c51d58de3",
+        "value_counts": {
+          "f/005": 8,
+          "m/005": 96
+        },
+        "nonmodal_rows": 8
+      },
+      {
+        "speaker_id": "535782782f961b559038e6fcba68f982",
+        "value_counts": {
+          "f/023": 72,
+          "m/008": 14
+        },
+        "nonmodal_rows": 14
+      },
+      {
+        "speaker_id": "5ffc4b35b2dab811ffd9d63c85b84c24",
+        "value_counts": {
+          "f/005": 98,
+          "m/005": 4
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "6ce44c8f29c538408c91f7c5241d1dcd",
+        "value_counts": {
+          "m/031": 4,
+          "m/032": 120
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "6d44a35c33713ce50b6a004198aa6196",
+        "value_counts": {
+          "f/005": 4,
+          "m/005": 96
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "729311d3d872267a4c15b8216dfcce75",
+        "value_counts": {
+          "m/005": 72,
+          "m/008": 24
+        },
+        "nonmodal_rows": 24
+      },
+      {
+        "speaker_id": "73ed40079bd3bff0e31bbccc27908769",
+        "value_counts": {
+          "m/025": 4,
+          "m/026": 120
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "7e3510f8dc36b9f0100fdf4bb1ef8fad",
+        "value_counts": {
+          "f/005": 3,
+          "m/005": 94
+        },
+        "nonmodal_rows": 3
+      },
+      {
+        "speaker_id": "82767a5a439d30c6edb6329da83b574b",
+        "value_counts": {
+          "f/007": 4,
+          "f/008": 120
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "8b1da073f99862a279be0499f9ae8c27",
+        "value_counts": {
+          "m/012": 96,
+          "m/025": 3
+        },
+        "nonmodal_rows": 3
+      },
+      {
+        "speaker_id": "92d172c9994adde693b2e215b75ef910",
+        "value_counts": {
+          "f/005": 46,
+          "m/005": 96
+        },
+        "nonmodal_rows": 46
+      },
+      {
+        "speaker_id": "97c32115c6c7fd765fe59e77a92fe968",
+        "value_counts": {
+          "m/008": 96,
+          "m/009": 24
+        },
+        "nonmodal_rows": 24
+      },
+      {
+        "speaker_id": "a780dec1cb5ce1d9226c7884be157234",
+        "value_counts": {
+          "m/011": 96,
+          "m/012": 48
+        },
+        "nonmodal_rows": 48
+      },
+      {
+        "speaker_id": "ae6cf0fd4d46fe7bd1190afac6ce1606",
+        "value_counts": {
+          "f/008": 116,
+          "m/008": 4
+        },
+        "nonmodal_rows": 4
+      },
+      {
+        "speaker_id": "ba493f9998da4f0890847e8f5bb2fa4e",
+        "value_counts": {
+          "f/008": 20,
+          "f/040": 124
+        },
+        "nonmodal_rows": 20
+      },
+      {
+        "speaker_id": "fa2f81cc44af7c64e9a867f68a4e1b51",
+        "value_counts": {
+          "f/025": 4,
+          "f/026": 104,
+          "f/030": 16,
+          "f/031": 16
+        },
+        "nonmodal_rows": 36
+      }
+    ]
+  },
+  "schemas": {
+    "positive_fields": [
+      "age",
+      "angle",
+      "distance",
+      "gender",
+      "keyword_id",
+      "noise_type",
+      "noise_volume",
+      "speaker_id",
+      "utt_id"
+    ],
+    "negative_fields": [
+      "keyword_id",
+      "speaker_id",
+      "utt_id"
+    ],
+    "has_timestamp_or_alignment_fields": false
+  },
+  "claim_reproduction": {
+    "claimed_counts": {
+      "p_train": 43625,
+      "n_train": 130967,
+      "p_dev": 7357,
+      "n_dev": 31173,
+      "p_test": 21282,
+      "n_test": 52177
+    },
+    "measured_counts": {
+      "p_train": 43625,
+      "n_train": 130967,
+      "p_dev": 7357,
+      "n_dev": 31173,
+      "p_test": 21282,
+      "n_test": 52177
+    },
+    "count_deltas": {
+      "p_train": 0,
+      "n_train": 0,
+      "p_dev": 0,
+      "n_dev": 0,
+      "p_test": 0,
+      "n_test": 0
+    },
+    "claimed_positive_speakers": {
+      "train": 474,
+      "dev": 78,
+      "test": 236
+    },
+    "measured_positive_speakers": {
+      "train": 474,
+      "dev": 78,
+      "test": 236
+    },
+    "speaker_deltas": {
+      "train": 0,
+      "dev": 0,
+      "test": 0
+    },
+    "all_claimed_counts_reproduced_exactly": true
+  },
+  "source": {
+    "dataset": "MobvoiHotwords / OpenSLR SLR87",
+    "official_url": "https://www.openslr.org/87/",
+    "license": "Apache License v2.0",
+    "official_audio_archive_bytes": 17869366577,
+    "official_resources_archive_bytes": 6398136,
+    "official_audio_archive_md5": "fa01b74800c7c50194e4beb9fbc86a32",
+    "official_resources_archive_md5": "4a0e92a90f27155f747a0926e3cc62da",
+    "downloaded_resources_archive": {
+      "path": "/tmp/miniwakeword-mobvoi-phase0/mobvoi_hotword_dataset_resources.tgz",
+      "bytes": 6398136,
+      "md5": "4a0e92a90f27155f747a0926e3cc62da",
+      "sha256": "b6b83fcf038fc73337bf2a9dcf23c38a0c2f989aa8d87dd389efca99b5e5b432",
+      "official_md5_match": true
+    }
+  }
+}

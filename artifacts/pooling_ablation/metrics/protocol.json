@@ -1,0 +1,83 @@
+{
+  "experiment": "phase1d-pooling-only-ablation-v1",
+  "protocol": "full 4 pooling variants x 3 deterministic seeds",
+  "pooling_variants_frozen_before_training": [
+    {
+      "key": "current_lse_tau_0_5",
+      "label": "A. CURRENT LSE (tau=0.5)",
+      "kind": "lse",
+      "tau": 0.5,
+      "top_k": null
+    },
+    {
+      "key": "sharper_lse_tau_0_1",
+      "label": "B. SHARPER LSE (tau=0.1)",
+      "kind": "lse",
+      "tau": 0.1,
+      "top_k": null
+    },
+    {
+      "key": "topk_k3",
+      "label": "C. TOP-K (k=3)",
+      "kind": "topk",
+      "tau": null,
+      "top_k": 3
+    },
+    {
+      "key": "max",
+      "label": "D. MAX",
+      "kind": "max",
+      "tau": null,
+      "top_k": null
+    }
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "model_config": {
+    "input_channels": 40,
+    "channels": 48,
+    "stem_kernel": 3,
+    "stem_stride": 2,
+    "block_kernel": 5,
+    "block_dilations": [
+      1,
+      2,
+      4
+    ],
+    "output_channels": 1
+  },
+  "model_source_sha256": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+  "training_config": {
+    "batch_size": 64,
+    "positives_per_batch": 32,
+    "tau": 0.5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "early_stopping_min_delta": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "validation_batch_size": 64,
+    "num_workers": 0,
+    "torch_threads": 4
+  },
+  "postprocess": {
+    "smoothing_frames": 5,
+    "refractory_frames": 50,
+    "output_rate_hz": 50.0
+  },
+  "threshold_selection_rule": "nextafter(max validation-negative causal-smoothed probability, +inf)",
+  "threshold_selection_scope": "VALIDATION only",
+  "current_diagnosis_sha256": "f4192428686ee457f4b4ff43ae149cdeb05ed76e141cb2dc092411951e7513c7",
+  "frozen_input_sha256": {
+    "data/splits/train_ids.txt": "9901b365208a7384caaf40094b1349b0759b6bab901c0960d5df3ae2939a720e",
+    "data/splits/val_ids.txt": "6f0b3a755a04401c55342ebed82469d22db1d44be42a3c8901e362a445db3912",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "artifacts/frontend/train_logmel_stats.npz": "91e1a9105dd37fd663fc29ed8dc006c037b407c9e6ae8a6138e5b881501c59b9",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1"
+  },
+  "scope_guarantee": "Only TRAIN and VALIDATION manifests/audio are loaded; no TEST, FA holdout, or confusable evaluation."
+}

@@ -1,0 +1,249 @@
+{
+  "arm": "ACOUSTIC_AUGMENTATION",
+  "seed": 17,
+  "checkpoint": "artifacts/kanal_controlled/augmented/checkpoints/seed_17.pt",
+  "checkpoint_sha256": "5795810c8f879d92f32f8bf0f54784f8c80db938850d6886c851f33ea836ddad",
+  "selected_epoch": 2,
+  "epochs_ran": 8,
+  "best_validation_max_frame_roc_auc": 0.586438188494492,
+  "sampler_first_epoch": {
+    "epoch": 1,
+    "total_batches": 9,
+    "unique_positives": 267,
+    "available_positives": 267,
+    "positive_presentations": 288,
+    "presentations_per_positive_mean": 1.0786516853932584,
+    "presentations_per_positive_p50": 1.0,
+    "presentations_per_positive_p95": 2.0,
+    "unique_negatives": 288,
+    "available_negatives": 4638,
+    "negative_presentations": 288,
+    "negative_coverage_fraction": 0.062095730918499355
+  },
+  "sampler_last_epoch": {
+    "epoch": 8,
+    "total_batches": 9,
+    "unique_positives": 267,
+    "available_positives": 267,
+    "positive_presentations": 288,
+    "presentations_per_positive_mean": 1.0786516853932584,
+    "presentations_per_positive_p50": 1.0,
+    "presentations_per_positive_p95": 2.0,
+    "unique_negatives": 288,
+    "available_negatives": 4638,
+    "negative_presentations": 288,
+    "negative_coverage_fraction": 0.062095730918499355
+  },
+  "augmentation_presentations_by_label_and_category": {
+    "0": {
+      "background_only": 468,
+      "clean": 669,
+      "gain_and_background": 684,
+      "gain_only": 483
+    },
+    "1": {
+      "background_only": 457,
+      "clean": 680,
+      "gain_and_background": 699,
+      "gain_only": 468
+    }
+  },
+  "peak_rescales_by_label": {
+    "1": 166,
+    "0": 239
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_balanced_sampler_loss": 0.6937849124272665,
+      "validation_loss": 0.7117776653521094,
+      "validation_balanced_loss": 0.6926203627238123,
+      "validation_clip_roc_auc": 0.5764885080919353,
+      "validation_max_frame_roc_auc": 0.5676540187678498,
+      "sampler": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.836819207994267,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "train_balanced_sampler_loss": 0.6919616394572787,
+      "validation_loss": 0.7362793557604662,
+      "validation_balanced_loss": 0.6915209164438516,
+      "validation_clip_roc_auc": 0.5894084047327621,
+      "validation_max_frame_roc_auc": 0.586438188494492,
+      "sampler": {
+        "epoch": 2,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.791408375022002,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "train_balanced_sampler_loss": 0.6927890181541443,
+      "validation_loss": 0.696607593735277,
+      "validation_balanced_loss": 0.6920310702254848,
+      "validation_clip_roc_auc": 0.5555229158166735,
+      "validation_max_frame_roc_auc": 0.5587107303141575,
+      "sampler": {
+        "epoch": 3,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.679168624919839,
+      "best": false
+    },
+    {
+      "epoch": 4,
+      "train_balanced_sampler_loss": 0.6925751368204752,
+      "validation_loss": 0.6835961140633211,
+      "validation_balanced_loss": 0.6923411460236013,
+      "validation_clip_roc_auc": 0.5319896640826873,
+      "validation_max_frame_roc_auc": 0.5255052359581124,
+      "sampler": {
+        "epoch": 4,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.99854816601146,
+      "best": false
+    },
+    {
+      "epoch": 5,
+      "train_balanced_sampler_loss": 0.6922412978278266,
+      "validation_loss": 0.7196941523745175,
+      "validation_balanced_loss": 0.6907294953579515,
+      "validation_clip_roc_auc": 0.57859377124983,
+      "validation_max_frame_roc_auc": 0.5757595539235686,
+      "sampler": {
+        "epoch": 5,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.778969125007279,
+      "best": false
+    },
+    {
+      "epoch": 6,
+      "train_balanced_sampler_loss": 0.6904028124279447,
+      "validation_loss": 0.7192134675385384,
+      "validation_balanced_loss": 0.6900629765843431,
+      "validation_clip_roc_auc": 0.5753515571875425,
+      "validation_max_frame_roc_auc": 0.5745246838025296,
+      "sampler": {
+        "epoch": 6,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.578707583015785,
+      "best": false
+    },
+    {
+      "epoch": 7,
+      "train_balanced_sampler_loss": 0.6885781950420804,
+      "validation_loss": 0.7546306268279688,
+      "validation_balanced_loss": 0.6893643290862314,
+      "validation_clip_roc_auc": 0.5741656466748266,
+      "validation_max_frame_roc_auc": 0.5724738202094384,
+      "sampler": {
+        "epoch": 7,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.622278250055388,
+      "best": false
+    },
+    {
+      "epoch": 8,
+      "train_balanced_sampler_loss": 0.6949719389279684,
+      "validation_loss": 0.659333134954256,
+      "validation_balanced_loss": 0.6900253666813935,
+      "validation_clip_roc_auc": 0.5533523731810146,
+      "validation_max_frame_roc_auc": 0.5492397660818713,
+      "sampler": {
+        "epoch": 8,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "epoch_seconds": 5.643653417006135,
+      "best": false
+    }
+  ]
+}

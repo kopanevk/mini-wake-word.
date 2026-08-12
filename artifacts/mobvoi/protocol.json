@@ -1,0 +1,134 @@
+{
+  "experiment": "mobvoi-same-model-v1",
+  "status": "STOPPED_AT_PHASE_B_BEFORE_GRADIENTS",
+  "dataset": "MobvoiHotwords / OpenSLR SLR87",
+  "phase0_verdict": {
+    "verdict": "STOP_RF_OR_DATA_MISMATCH",
+    "selected_target_id": null,
+    "selected_target": null,
+    "decision_rule": "primary active-speech proxy median must be <= 605 ms single-output RF",
+    "targets": {
+      "HiXiaowen": {
+        "median_seconds": 0.924,
+        "p25_seconds": 0.764,
+        "median_over_rf": 1.5272727272727273,
+        "p25_over_rf": 1.262809917355372,
+        "median_fits_single_output_rf": false
+      },
+      "NihaoWenwen": {
+        "median_seconds": 1.02,
+        "p25_seconds": 0.892,
+        "median_over_rf": 1.6859504132231407,
+        "p25_over_rf": 1.4743801652892563,
+        "median_fits_single_output_rf": false
+      }
+    }
+  },
+  "target_policy": {
+    "one_target_only": true,
+    "other_wake_word_role": "excluded from the primary binary experiment",
+    "ordinary_n_utterance_role": "negative",
+    "selected_target": null,
+    "reason_not_frozen": "neither target passed the 605 ms single-output RF gate"
+  },
+  "same_model": {
+    "frontend": {
+      "sample_rate": 16000,
+      "win_length": 400,
+      "hop_length": 160,
+      "n_fft": 400,
+      "n_mels": 40,
+      "f_min": 20.0,
+      "f_max": 8000.0,
+      "window": "hann_periodic",
+      "power": 2.0,
+      "log_epsilon": 1e-10,
+      "normalization_epsilon": 1e-05,
+      "center": false,
+      "mel_scale": "slaney",
+      "mel_norm": "slaney"
+    },
+    "model": {
+      "input_channels": 40,
+      "channels": 48,
+      "stem_kernel": 3,
+      "stem_stride": 2,
+      "block_kernel": 5,
+      "block_dilations": [
+        1,
+        2,
+        4
+      ],
+      "output_channels": 1
+    },
+    "pooling": {
+      "key": "topk_k3",
+      "label": "C. TOP-K (k=3)",
+      "kind": "topk",
+      "tau": null,
+      "top_k": 3
+    },
+    "sampler_reference": {
+      "batch_size": 64,
+      "positives_per_batch": 32
+    },
+    "training_recipe_reference": {
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "early_stopping_patience": 6,
+      "early_stopping_min_delta": 0.0001,
+      "gradient_clip_norm": 1.0,
+      "validation_batch_size": 64,
+      "num_workers": 0,
+      "torch_threads": 4,
+      "top_k": 3
+    },
+    "checkpoint_selection": {
+      "metric": "validation clip max-valid-temporal-logit ROC AUC",
+      "direction": "maximize",
+      "patience": 6,
+      "min_delta": 0.0001
+    },
+    "postprocess": {
+      "smoothing_frames": 5,
+      "refractory_frames": 50,
+      "output_rate_hz": 50.0
+    }
+  },
+  "seeds_if_phase0_had_passed": [
+    17,
+    29,
+    43
+  ],
+  "primary_fa_per_hour_if_phase0_had_passed": 1.0,
+  "interpretation_gates_if_phase0_had_passed": {
+    "STRONG_DATASET_RECOVERY": "mean FRR <= 30% and healthy training in >=2/3 seeds",
+    "WORKING_KWS": "mean FRR <= 50% and clear improvement direction versus kanal",
+    "PARTIAL_RECOVERY": "substantially better than kanal but mean FRR > 50%",
+    "NO_RECOVERY": "FRR remains near the old catastrophic regime"
+  },
+  "phase_status": {
+    "A_repo_and_metadata_audit": "COMPLETE",
+    "B_target_duration_rf_audit": "STOP",
+    "C_dataset_integration": "NOT_STARTED",
+    "D_compute_protocol": "NOT_FROZEN",
+    "E_three_seed_training": "NOT_RUN",
+    "F_validation_report": "NOT_RUN"
+  },
+  "test_policy": {
+    "test_metadata_used_for_integrity_counts_only": true,
+    "test_audio_decoded_for_duration_or_vad": false,
+    "test_model_scores_computed": false,
+    "test_sealed_for_model_development": true
+  },
+  "segmented_audio_metric_label": "SEGMENTED-AUDIO FA/hour SURROGATE",
+  "forbidden_after_stop": [
+    "full audio archive download",
+    "Mobvoi gradients",
+    "Mobvoi checkpoints",
+    "DEV threshold selection",
+    "TEST model evaluation",
+    "architecture changes inside this same-model experiment"
+  ]
+}

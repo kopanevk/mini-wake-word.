@@ -1,0 +1,674 @@
+[
+  {
+    "sample_number": 1,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:355",
+    "transcription": "сбер алиса сколько у меня денег на счету на золотой карте втб",
+    "audio_filename": "audio/train_train_000355.wav",
+    "audio_duration_sec": 3.7620625
+  },
+  {
+    "sample_number": 2,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:458",
+    "transcription": "сбер алиса во сколько начнется дождь",
+    "audio_filename": "audio/train_train_000458.wav",
+    "audio_duration_sec": 5.8935625
+  },
+  {
+    "sample_number": 3,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:672",
+    "transcription": "афина алиса разбуди меня в семь утра",
+    "audio_filename": "audio/train_train_000672.wav",
+    "audio_duration_sec": 4.20925
+  },
+  {
+    "sample_number": 4,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:809",
+    "transcription": "сбер алиса включи историю игрушек четыре",
+    "audio_filename": "audio/train_train_000809.wav",
+    "audio_duration_sec": 3.203125
+  },
+  {
+    "sample_number": 5,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1224",
+    "transcription": "джой алиса какой остаток на моей карте тинькофф",
+    "audio_filename": "audio/train_train_001224.wav",
+    "audio_duration_sec": 3.0325
+  },
+  {
+    "sample_number": 6,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1344",
+    "transcription": "сбер алиса мне нужно перевести три тысячи рублей на счет антенна служба плюс",
+    "audio_filename": "audio/train_train_001344.wav",
+    "audio_duration_sec": 4.09725
+  },
+  {
+    "sample_number": 7,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1365",
+    "transcription": "джой алиса у меня есть активные будильники",
+    "audio_filename": "audio/train_train_001365.wav",
+    "audio_duration_sec": 3.0496875
+  },
+  {
+    "sample_number": 8,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1844",
+    "transcription": "салют алиса какая валюта в киеве",
+    "audio_filename": "audio/train_train_001844.wav",
+    "audio_duration_sec": 5.176625
+  },
+  {
+    "sample_number": 9,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1941",
+    "transcription": "салют алиса сколько осталось денег на дебетовой карте альфа банка",
+    "audio_filename": "audio/train_train_001941.wav",
+    "audio_duration_sec": 6.4011875
+  },
+  {
+    "sample_number": 10,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:1990",
+    "transcription": "салют алиса есть трейлер фильма капитан врунгель",
+    "audio_filename": "audio/train_train_001990.wav",
+    "audio_duration_sec": 3.7155
+  },
+  {
+    "sample_number": 11,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2133",
+    "transcription": "афина останови будильник алиса",
+    "audio_filename": "audio/train_train_002133.wav",
+    "audio_duration_sec": 3.63325
+  },
+  {
+    "sample_number": 12,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2235",
+    "transcription": "джой алиса включи пожалуйста романтические песни рикардо",
+    "audio_filename": "audio/train_train_002235.wav",
+    "audio_duration_sec": 5.3341875
+  },
+  {
+    "sample_number": 13,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2401",
+    "transcription": "сбер алиса кто был режиссером фильма хоббиты",
+    "audio_filename": "audio/train_train_002401.wav",
+    "audio_duration_sec": 5.08275
+  },
+  {
+    "sample_number": 14,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2529",
+    "transcription": "сбер алиса найди комедию две тысячи двенадцатого года да посмешнее",
+    "audio_filename": "audio/train_train_002529.wav",
+    "audio_duration_sec": 6.1750625
+  },
+  {
+    "sample_number": 15,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2643",
+    "transcription": "афина алиса переставь будильник с восьми утра на десять дня",
+    "audio_filename": "audio/train_train_002643.wav",
+    "audio_duration_sec": 6.5555625
+  },
+  {
+    "sample_number": 16,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2662",
+    "transcription": "джой алиса открой мне баланс моих карт",
+    "audio_filename": "audio/train_train_002662.wav",
+    "audio_duration_sec": 4.734125
+  },
+  {
+    "sample_number": 17,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2680",
+    "transcription": "алиса какая валюта используется в городе вильнюс",
+    "audio_filename": "audio/train_train_002680.wav",
+    "audio_duration_sec": 3.1073125
+  },
+  {
+    "sample_number": 18,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2704",
+    "transcription": "афина алиса установи пожалуйста мне будильник на каждый день на пол одиннадцатого вечера",
+    "audio_filename": "audio/train_train_002704.wav",
+    "audio_duration_sec": 8.0500625
+  },
+  {
+    "sample_number": 19,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:2976",
+    "transcription": "алиса сколько будет шестьдесят четыре в пятой степени",
+    "audio_filename": "audio/train_train_002976.wav",
+    "audio_duration_sec": 5.14575
+  },
+  {
+    "sample_number": 20,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:3361",
+    "transcription": "сбер алиса назови валюту словакии",
+    "audio_filename": "audio/train_train_003361.wav",
+    "audio_duration_sec": 4.8428125
+  },
+  {
+    "sample_number": 21,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:3705",
+    "transcription": "алиса сколько денег у меня на счету на карте",
+    "audio_filename": "audio/train_train_003705.wav",
+    "audio_duration_sec": 3.4755625
+  },
+  {
+    "sample_number": 22,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:3715",
+    "transcription": "сбер алиса соверши перевод денег маме",
+    "audio_filename": "audio/train_train_003715.wav",
+    "audio_duration_sec": 3.298875
+  },
+  {
+    "sample_number": 23,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:3875",
+    "transcription": "сбер алиса включи фильм с человеком пауком",
+    "audio_filename": "audio/train_train_003875.wav",
+    "audio_duration_sec": 5.575375
+  },
+  {
+    "sample_number": 24,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4094",
+    "transcription": "афина алиса включи музыку на два часа",
+    "audio_filename": "audio/train_train_004094.wav",
+    "audio_duration_sec": 7.2756875
+  },
+  {
+    "sample_number": 25,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4130",
+    "transcription": "джой алиса я собираюсь ехать в будапешт узнай какая там валюта",
+    "audio_filename": "audio/train_train_004130.wav",
+    "audio_duration_sec": 5.008875
+  },
+  {
+    "sample_number": 26,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4290",
+    "transcription": "афина алиса заплати за ростелеком",
+    "audio_filename": "audio/train_train_004290.wav",
+    "audio_duration_sec": 3.833125
+  },
+  {
+    "sample_number": 27,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4492",
+    "transcription": "афина алиса какая валюта в тбилиси",
+    "audio_filename": "audio/train_train_004492.wav",
+    "audio_duration_sec": 3.252625
+  },
+  {
+    "sample_number": 28,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4678",
+    "transcription": "джой алиса какая валюта в италии",
+    "audio_filename": "audio/train_train_004678.wav",
+    "audio_duration_sec": 4.5085625
+  },
+  {
+    "sample_number": 29,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:4921",
+    "transcription": "джой алиса сколько осталось до звонка будильника",
+    "audio_filename": "audio/train_train_004921.wav",
+    "audio_duration_sec": 3.7795
+  },
+  {
+    "sample_number": 30,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5116",
+    "transcription": "сбер алиса включи титаник с леонардо ди каприо",
+    "audio_filename": "audio/train_train_005116.wav",
+    "audio_duration_sec": 3.6841875
+  },
+  {
+    "sample_number": 31,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5123",
+    "transcription": "алиса подскажи пожалуйста какую валюту использует народ в стране эквадор",
+    "audio_filename": "audio/train_train_005123.wav",
+    "audio_duration_sec": 4.842625
+  },
+  {
+    "sample_number": 32,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5298",
+    "transcription": "алиса какая валюта используется в египте",
+    "audio_filename": "audio/train_train_005298.wav",
+    "audio_duration_sec": 3.22725
+  },
+  {
+    "sample_number": 33,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5522",
+    "transcription": "сбер алиса найди новый сериал про метрикс про фантастику чудовищ там охота на чудовищ",
+    "audio_filename": "audio/train_train_005522.wav",
+    "audio_duration_sec": 10.0059375
+  },
+  {
+    "sample_number": 34,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5779",
+    "transcription": "алиса скажи какая валюта используется в стокгольме",
+    "audio_filename": "audio/train_train_005779.wav",
+    "audio_duration_sec": 3.9949375
+  },
+  {
+    "sample_number": 35,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:5856",
+    "transcription": "алиса найди мне ларса фон триера антихрист",
+    "audio_filename": "audio/train_train_005856.wav",
+    "audio_duration_sec": 4.5490625
+  },
+  {
+    "sample_number": 36,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6002",
+    "transcription": "алиса какая валюта используется в аргентине",
+    "audio_filename": "audio/train_train_006002.wav",
+    "audio_duration_sec": 4.41925
+  },
+  {
+    "sample_number": 37,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6389",
+    "transcription": "алиса пополни счет мобильного телефона",
+    "audio_filename": "audio/train_train_006389.wav",
+    "audio_duration_sec": 3.138375
+  },
+  {
+    "sample_number": 38,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6398",
+    "transcription": "алиса сколько денег у меня на счету",
+    "audio_filename": "audio/train_train_006398.wav",
+    "audio_duration_sec": 2.944625
+  },
+  {
+    "sample_number": 39,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6408",
+    "transcription": "алиса какая валюта в вильнюсе",
+    "audio_filename": "audio/train_train_006408.wav",
+    "audio_duration_sec": 3.3636875
+  },
+  {
+    "sample_number": 40,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6471",
+    "transcription": "афина алиса в австралии сейчас зима или лето",
+    "audio_filename": "audio/train_train_006471.wav",
+    "audio_duration_sec": 3.6053125
+  },
+  {
+    "sample_number": 41,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6780",
+    "transcription": "афина алиса в австралии сейчас зима или лето",
+    "audio_filename": "audio/train_train_006780.wav",
+    "audio_duration_sec": 4.6059375
+  },
+  {
+    "sample_number": 42,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:6960",
+    "transcription": "салют алиса настрой таймер своего отключения на полчаса вперед",
+    "audio_filename": "audio/train_train_006960.wav",
+    "audio_duration_sec": 5.1564375
+  },
+  {
+    "sample_number": 43,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:7063",
+    "transcription": "джой алиса сколько будет девяносто девять плюс семьдесят шесть",
+    "audio_filename": "audio/train_train_007063.wav",
+    "audio_duration_sec": 7.8986875
+  },
+  {
+    "sample_number": 44,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:7325",
+    "transcription": "салют алиса таймер отключения два часа",
+    "audio_filename": "audio/train_train_007325.wav",
+    "audio_duration_sec": 3.144
+  },
+  {
+    "sample_number": 45,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:7338",
+    "transcription": "джой алиса открой мне баланс моих карт",
+    "audio_filename": "audio/train_train_007338.wav",
+    "audio_duration_sec": 3.0419375
+  },
+  {
+    "sample_number": 46,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:7540",
+    "transcription": "сбер алиса сколько денег на карте втб",
+    "audio_filename": "audio/train_train_007540.wav",
+    "audio_duration_sec": 3.706125
+  },
+  {
+    "sample_number": 47,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:7956",
+    "transcription": "сбер алиса во сколько начинается дождь",
+    "audio_filename": "audio/train_train_007956.wav",
+    "audio_duration_sec": 5.33075
+  },
+  {
+    "sample_number": 48,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8045",
+    "transcription": "алиса поставь таймер на час больше",
+    "audio_filename": "audio/train_train_008045.wav",
+    "audio_duration_sec": 3.57625
+  },
+  {
+    "sample_number": 49,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8173",
+    "transcription": "афина алиса найди пожалуйста фильм елки вторая часть",
+    "audio_filename": "audio/train_train_008173.wav",
+    "audio_duration_sec": 5.731875
+  },
+  {
+    "sample_number": 50,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8185",
+    "transcription": "ты алиса от сбера",
+    "audio_filename": "audio/train_train_008185.wav",
+    "audio_duration_sec": 3.719625
+  },
+  {
+    "sample_number": 51,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8274",
+    "transcription": "джой алиса переведи сестре пять тысяч рублей",
+    "audio_filename": "audio/train_train_008274.wav",
+    "audio_duration_sec": 3.97475
+  },
+  {
+    "sample_number": 52,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8301",
+    "transcription": "афина алиса мелани гриффит является матерью дакоты джонсон",
+    "audio_filename": "audio/train_train_008301.wav",
+    "audio_duration_sec": 3.4608125
+  },
+  {
+    "sample_number": 53,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8315",
+    "transcription": "джой алиса на этой неделе будет потепление",
+    "audio_filename": "audio/train_train_008315.wav",
+    "audio_duration_sec": 3.1120625
+  },
+  {
+    "sample_number": 54,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8888",
+    "transcription": "салют алиса какая валюта в юар",
+    "audio_filename": "audio/train_train_008888.wav",
+    "audio_duration_sec": 3.060375
+  },
+  {
+    "sample_number": 55,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8950",
+    "transcription": "афина алиса какие валюты в китае",
+    "audio_filename": "audio/train_train_008950.wav",
+    "audio_duration_sec": 3.726375
+  },
+  {
+    "sample_number": 56,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:8964",
+    "transcription": "салют алиса мультфильм ну погоди смотреть",
+    "audio_filename": "audio/train_train_008964.wav",
+    "audio_duration_sec": 4.070125
+  },
+  {
+    "sample_number": 57,
+    "split": "TRAIN",
+    "utterance_id": "farfield:train:9436",
+    "transcription": "алиса отключи таймер",
+    "audio_filename": "audio/train_train_009436.wav",
+    "audio_duration_sec": 2.9046875
+  },
+  {
+    "sample_number": 58,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:121",
+    "transcription": "алиса какая валюта используется в манчестере",
+    "audio_filename": "audio/train_validation_000121.wav",
+    "audio_duration_sec": 3.2010625
+  },
+  {
+    "sample_number": 59,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:316",
+    "transcription": "сбер алиса зайди в приложение будильник семь ноль ноль вторник",
+    "audio_filename": "audio/train_validation_000316.wav",
+    "audio_duration_sec": 4.7895625
+  },
+  {
+    "sample_number": 60,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:368",
+    "transcription": "джой алиса какая валюта используется в париже",
+    "audio_filename": "audio/train_validation_000368.wav",
+    "audio_duration_sec": 2.8051875
+  },
+  {
+    "sample_number": 61,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:518",
+    "transcription": "салют алиса какой баланс по моей карте которая заканчивается на семнадцать семьдесят шесть",
+    "audio_filename": "audio/train_validation_000518.wav",
+    "audio_duration_sec": 4.6489375
+  },
+  {
+    "sample_number": 62,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:742",
+    "transcription": "алиса посчитай сколько будет двести пятьдесят пять в квадрате",
+    "audio_filename": "audio/train_validation_000742.wav",
+    "audio_duration_sec": 8.35175
+  },
+  {
+    "sample_number": 63,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:774",
+    "transcription": "алиса какая валюта в зимбабве",
+    "audio_filename": "audio/train_validation_000774.wav",
+    "audio_duration_sec": 2.7033125
+  },
+  {
+    "sample_number": 64,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:836",
+    "transcription": "афина алиса какая валюта используется в аргентине",
+    "audio_filename": "audio/train_validation_000836.wav",
+    "audio_duration_sec": 5.13275
+  },
+  {
+    "sample_number": 65,
+    "split": "TRAIN",
+    "utterance_id": "farfield:validation:916",
+    "transcription": "джой алиса какая валюта используется в афинах",
+    "audio_filename": "audio/train_validation_000916.wav",
+    "audio_duration_sec": 5.8485
+  },
+  {
+    "sample_number": 66,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:8",
+    "transcription": "алиса найди фильм призрачный гонщик два",
+    "audio_filename": "audio/validation_train_000008.wav",
+    "audio_duration_sec": 3.01975
+  },
+  {
+    "sample_number": 67,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:390",
+    "transcription": "салют алиса подскажи пожалуйста курс доллара в россии в альфа",
+    "audio_filename": "audio/validation_train_000390.wav",
+    "audio_duration_sec": 4.4506875
+  },
+  {
+    "sample_number": 68,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:453",
+    "transcription": "сбер алиса баланс кредитной карты альфа банка",
+    "audio_filename": "audio/validation_train_000453.wav",
+    "audio_duration_sec": 6.6816875
+  },
+  {
+    "sample_number": 69,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:1588",
+    "transcription": "сбер алиса поставь мне будильник на двадцать два ноль ноль на каждый день",
+    "audio_filename": "audio/validation_train_001588.wav",
+    "audio_duration_sec": 4.960625
+  },
+  {
+    "sample_number": 70,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:2263",
+    "transcription": "салют алиса машина",
+    "audio_filename": "audio/validation_train_002263.wav",
+    "audio_duration_sec": 4.085625
+  },
+  {
+    "sample_number": 71,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:2645",
+    "transcription": "алиса оплати связь другу",
+    "audio_filename": "audio/validation_train_002645.wav",
+    "audio_duration_sec": 2.3488125
+  },
+  {
+    "sample_number": 72,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:2983",
+    "transcription": "салют алиса найди мне все фильмы стивена спилберга",
+    "audio_filename": "audio/validation_train_002983.wav",
+    "audio_duration_sec": 3.2216875
+  },
+  {
+    "sample_number": 73,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:3566",
+    "transcription": "джой алиса стоит ли смотреть фильм елки последние",
+    "audio_filename": "audio/validation_train_003566.wav",
+    "audio_duration_sec": 4.58425
+  },
+  {
+    "sample_number": 74,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:3843",
+    "transcription": "салют алиса какой рейтинг у сериала хороший доктор",
+    "audio_filename": "audio/validation_train_003843.wav",
+    "audio_duration_sec": 4.3098125
+  },
+  {
+    "sample_number": 75,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:5336",
+    "transcription": "джой алиса порекомендуй мне фильмы две тысячи девятнадцатого года",
+    "audio_filename": "audio/validation_train_005336.wav",
+    "audio_duration_sec": 5.4905625
+  },
+  {
+    "sample_number": 76,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:5782",
+    "transcription": "джой алиса помоги мне пополнить счет на три тысячи рублей лоцман дополнительное питание",
+    "audio_filename": "audio/validation_train_005782.wav",
+    "audio_duration_sec": 6.87625
+  },
+  {
+    "sample_number": 77,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:6510",
+    "transcription": "сбер алиса закрой приложение видеосвязи",
+    "audio_filename": "audio/validation_train_006510.wav",
+    "audio_duration_sec": 6.158375
+  },
+  {
+    "sample_number": 78,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:7752",
+    "transcription": "джой алиса поставь таймер на час больше",
+    "audio_filename": "audio/validation_train_007752.wav",
+    "audio_duration_sec": 5.446
+  },
+  {
+    "sample_number": 79,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:7838",
+    "transcription": "афина алиса включи линдеман юкон",
+    "audio_filename": "audio/validation_train_007838.wav",
+    "audio_duration_sec": 4.9454375
+  },
+  {
+    "sample_number": 80,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:8051",
+    "transcription": "афина алиса включи музыку для завтрака",
+    "audio_filename": "audio/validation_train_008051.wav",
+    "audio_duration_sec": 7.23475
+  },
+  {
+    "sample_number": 81,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:8191",
+    "transcription": "сбер алиса какая валюта действует в каире",
+    "audio_filename": "audio/validation_train_008191.wav",
+    "audio_duration_sec": 3.9568125
+  },
+  {
+    "sample_number": 82,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:8563",
+    "transcription": "алиса какая валюта используется в нью йорке",
+    "audio_filename": "audio/validation_train_008563.wav",
+    "audio_duration_sec": 3.3616875
+  },
+  {
+    "sample_number": 83,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:8585",
+    "transcription": "сбер алиса подскажи пожалуйста курс доллара тайвань",
+    "audio_filename": "audio/validation_train_008585.wav",
+    "audio_duration_sec": 3.853875
+  },
+  {
+    "sample_number": 84,
+    "split": "VALIDATION",
+    "utterance_id": "farfield:train:9483",
+    "transcription": "алиса найди мне комедию",
+    "audio_filename": "audio/validation_train_009483.wav",
+    "audio_duration_sec": 2.6434375
+  }
+]

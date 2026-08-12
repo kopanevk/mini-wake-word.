@@ -1,0 +1,797 @@
+{
+  "experiment": "posthoc-checkpoint-selection-diagnostic-v1",
+  "status": "post-hoc checkpoint-selection diagnostic; final model experiment",
+  "protocol": {
+    "experiment": "posthoc-checkpoint-selection-diagnostic-v1",
+    "status": "post-hoc checkpoint-selection diagnostic; final model experiment",
+    "protocol_frozen_before_training": true,
+    "branches": {
+      "topk_k3": {
+        "source": "Phase 1D TOP-K(k=3)",
+        "training_objective": "unchanged TOP-K clip BCE"
+      },
+      "frame_supervised": {
+        "source": "Phase 1E frame-supervised",
+        "training_objective": "unchanged balanced frame BCE"
+      }
+    },
+    "exact_run_matrix": {
+      "topk_k3": [
+        17,
+        29,
+        43
+      ],
+      "frame_supervised": [
+        17,
+        29,
+        43
+      ],
+      "total_runs": 6
+    },
+    "only_changed_factor": "checkpoint selection and early stopping metric",
+    "checkpoint_selection": {
+      "metric": "validation clip max-valid-temporal-logit ROC AUC",
+      "direction": "maximize",
+      "patience": 6,
+      "min_delta": 0.0001,
+      "utterance_score": "max over valid (unpadded) temporal logits",
+      "classes": "positive vs negative VALIDATION utterances",
+      "identical_function_for_both_branches": "miniwakeword.checkpoint_diagnostic.clip_max_frame_metrics"
+    },
+    "frozen_training_config": {
+      "batch_size": 64,
+      "positives_per_batch": 32,
+      "tau": 0.5,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "early_stopping_patience": 6,
+      "early_stopping_min_delta": 0.0001,
+      "gradient_clip_norm": 1.0,
+      "validation_batch_size": 64,
+      "num_workers": 0,
+      "torch_threads": 4
+    },
+    "frozen_model_config": {
+      "input_channels": 40,
+      "channels": 48,
+      "stem_kernel": 3,
+      "stem_stride": 2,
+      "block_kernel": 5,
+      "block_dilations": [
+        1,
+        2,
+        4
+      ],
+      "output_channels": 1
+    },
+    "frozen_temporal_alignment": {
+      "sample_rate": 16000,
+      "frontend_win_samples": 400,
+      "frontend_hop_samples": 160,
+      "frontend_center": false,
+      "model_stem_stride": 2,
+      "model_receptive_field_frontend_frames": 59,
+      "endpoint_window_ms_each_side": 100,
+      "endpoint_window_samples_each_side": 1600,
+      "output_hop_samples": 320,
+      "output_rate_hz": 50.0,
+      "waveform_receptive_field_samples": 9680,
+      "waveform_receptive_field_ms": 605.0
+    },
+    "frozen_postprocess": {
+      "smoothing_frames": 5,
+      "refractory_frames": 50,
+      "output_rate_hz": 50.0
+    },
+    "operating_points": {
+      "fa_budgets_per_hour": [
+        0.0,
+        1.0,
+        3.663,
+        10.0
+      ],
+      "extraction": "minimum FRR among points on the frozen validation DET construction whose observed FA/hour does not exceed the named budget; ties prefer fewer FA then the higher threshold",
+      "threshold_scope": "VALIDATION only",
+      "primary_budget_fa_per_hour": 3.663,
+      "primary_budget_reason": "current ~1.007 h validation negatives: exact two-sided Poisson 95% upper rate for zero observed events is ~3.663/h"
+    },
+    "predeclared_decision": {
+      "comparison": "mean event FRR at 3.663 FA/hour",
+      "artifact_if": "frame-supervised improves over TOP-K by >= 10.0 percentage points",
+      "artifact_verdict": "CHECKPOINT_SELECTION_ARTIFACT",
+      "otherwise_verdict": "STOP_NEGATIVE_RESULT",
+      "required_improvement_percentage_points": 10.0,
+      "terminal": "STOP after this diagnostic in either case; no subsequent model experiments"
+    },
+    "preserved_original_phase1e_result": {
+      "status": "pre-specified Phase 1E result; not replaced by this diagnostic",
+      "mean_frr": 0.9824561403508771,
+      "sample_std_frr": 0.030386856273138228,
+      "mean_frr_percent": 98.24561403508771,
+      "sample_std_percentage_points": 3.0386856273138227
+    },
+    "old_selected_epochs": {
+      "topk_k3": {
+        "17": 1,
+        "29": 1,
+        "43": 1
+      },
+      "frame_supervised": {
+        "17": 1,
+        "29": 1,
+        "43": 1
+      }
+    },
+    "frozen_input_sha256": {
+      "data/splits/train_ids.txt": "9901b365208a7384caaf40094b1349b0759b6bab901c0960d5df3ae2939a720e",
+      "data/splits/val_ids.txt": "6f0b3a755a04401c55342ebed82469d22db1d44be42a3c8901e362a445db3912",
+      "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+      "artifacts/frontend/train_logmel_stats.npz": "91e1a9105dd37fd663fc29ed8dc006c037b407c9e6ae8a6138e5b881501c59b9",
+      "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+      "src/miniwakeword/pooling.py": "93a2e3ad3adcbda17b3ebc574a0cefac50ba494e5b004a4eae3ddb9a8fb6926e",
+      "src/miniwakeword/pooling_training.py": "7ae4c90fcb81108f918166f0a1dcc90f2b1ca0745e3dd9f3e0a4b06c8acaa266",
+      "src/miniwakeword/frame_supervised.py": "af1bbe30d741919f1bf78052893eba7bc487b7e0f7b18144dc0227aad8bf31c7",
+      "src/miniwakeword/evaluation.py": "ea46a9ac22b91194e19485839dd76e3dd6129d16188097b4c061782126108af5",
+      "src/miniwakeword/checkpoint_diagnostic.py": "40f0f6cd1db7a95fae51d858788e2182d60bf891010c7720f3dc220c0eedc0cf",
+      "scripts/run_checkpoint_selection_diagnostic.py": "5b02111ffd4355dabf8a2b6830c98647e6ba88bfe6ecf335e6e22c987eb84b69",
+      "reports/alisa_temporal_annotations.csv": "324cdec0fca687054d4197494f4bd2b66dd80dc82b7b635b2c22e14c56a75339"
+    },
+    "old_artifact_sha256": {
+      "artifacts/pooling_ablation/metrics/summary.json": "135b965a1c21cea11d9d90d03a62fb5f3abbcfb5c60f768f14762da7b9ced001",
+      "artifacts/frame_supervised/metrics/summary.json": "b496675dd9b45f5c50bc5ee33dade02e15d3c32b4b9689c84841ed4487c977af",
+      "artifacts/pooling_ablation/metrics/topk_k3/seed_17.json": "e8ebfd7efa7aaa485ad99119b95f59bb5ffb0af274abd2c1d4c67a0327580a81",
+      "artifacts/pooling_ablation/metrics/topk_k3/history_seed_17.json": "71c1608bfc30597f540a8a679283f585912e9bdd2abf753e39dfe22a68dddb2b",
+      "artifacts/pooling_ablation/metrics/topk_k3/seed_29.json": "a055f81ed3203f03f39e267fa61b6e2657f9d357af90166a81acee544af78fc2",
+      "artifacts/pooling_ablation/metrics/topk_k3/history_seed_29.json": "dec65181a124129f6483a99b1d2dc66e01fc8ec8adfc7f11a8ffe61c90904d59",
+      "artifacts/pooling_ablation/metrics/topk_k3/seed_43.json": "391694d9297c5daf452996560f5fee3ff0734dab5b91575a264863d4d6425126",
+      "artifacts/pooling_ablation/metrics/topk_k3/history_seed_43.json": "88674006550303ff54ee39e12df1d2ceada35649e25c20d158327896e30af42f",
+      "artifacts/frame_supervised/metrics/seed_17.json": "0246e47678b52f1de089bdba5e88d199ab43c8ad63b85b65cad8a9704fab8b6f",
+      "artifacts/frame_supervised/metrics/history_seed_17.json": "1325e9353dd4a4fe81e93021a434f64132282955f31d6d57a19a9eb3a8a1f37e",
+      "artifacts/frame_supervised/metrics/seed_29.json": "c43035aae1468abcdc47f71a1c03d4f87dfcf3a799f7a9d9b63bb541307f4a93",
+      "artifacts/frame_supervised/metrics/history_seed_29.json": "ae5bda5506684211574bc81811f7692947b5d835ad4e31a093d65617ff1a6233",
+      "artifacts/frame_supervised/metrics/seed_43.json": "ca632fab61c57a6649abb874e99c76752bd625d30d5e2b546228865029654e3a",
+      "artifacts/frame_supervised/metrics/history_seed_43.json": "f0983b61891428a1c9e14af899d419a0fc7f96472896b7f14253780a93c0e5bb"
+    },
+    "scope_guarantee": "Only frozen TRAIN and VALIDATION manifests, train/validation metadata, cached audio, and human TRAIN/VALIDATION annotations may be loaded. TEST, FA HOLDOUT, and CONFUSABLE data are not opened.",
+    "explicitly_forbidden": [
+      "TEST evaluation",
+      "FA HOLDOUT evaluation",
+      "CONFUSABLE evaluation",
+      "architecture/pooling/loss/target/threshold-rule changes",
+      "augmentation",
+      "additional seeds or runs"
+    ]
+  },
+  "train_inventory": {
+    "total_count": 4770,
+    "total_hours": 5.114482604166667,
+    "positive_count": 65,
+    "positive_hours": 0.08074637152777778,
+    "negative_count": 4705,
+    "negative_hours": 5.033736232638889,
+    "one_event_fa_per_hour_step": 0.1986595947391863,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 0.5959787842175589,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 0.7328312973959847
+  },
+  "validation_inventory": {
+    "total_count": 944,
+    "total_hours": 1.031362204861111,
+    "positive_count": 19,
+    "positive_hours": 0.024341701388888887,
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "one_event_fa_per_hour_step": 0.9930284403862529,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+  },
+  "seed_results": [
+    {
+      "branch": "topk_k3",
+      "seed": 17,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 1,
+      "epochs_ran_new": 7,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/topk_k3/seed_17.pt",
+      "checkpoint_sha256": "38e68557c2f6ceacc3083a9534b842f75119848972d9e67034598da7ccbc6f04",
+      "validation_bce": 0.37484145348576314,
+      "validation_bce_definition": "balanced clip BCE for TOP-K(k=3) pooled logits",
+      "validation_frame_roc_auc": 0.5794656991539486,
+      "validation_clip_max_frame_roc_auc": 0.9272830725462304,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.9272830725462304
+      },
+      "branch_validation_metrics": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "loss": 0.26231787773441145,
+        "positive_loss": 0.49208456111189564,
+        "negative_loss": 0.2575983458596307,
+        "balanced_loss": 0.37484145348576314,
+        "roc_auc": 0.9108961593172119,
+        "average_precision": 0.5318909343098107,
+        "positive_pooled_logit_mean": 2.1264920830726624,
+        "positive_pooled_logit_median": 2.647736072540283,
+        "negative_pooled_logit_mean": -2.2427976217483345,
+        "negative_pooled_logit_median": -2.4980547428131104,
+        "positive_pooled_probability_mean": 0.7622025242199371,
+        "negative_pooled_probability_mean": 0.16932521116285762
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.965,
+          "frr": 0.8421052631578947,
+          "false_rejects": 16,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.935,
+          "frr": 0.7894736842105263,
+          "false_rejects": 15,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "3.663": {
+          "threshold": 0.8815506696701051,
+          "frr": 0.7368421052631579,
+          "false_rejects": 14,
+          "fa_per_hour": 1.9860568807725059,
+          "false_activations": 2
+        },
+        "10": {
+          "threshold": 0.778087079524994,
+          "frr": 0.5263157894736842,
+          "false_rejects": 10,
+          "fa_per_hour": 4.965142201931265,
+          "false_activations": 5
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 112,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "71c1608bfc30597f540a8a679283f585912e9bdd2abf753e39dfe22a68dddb2b"
+      }
+    },
+    {
+      "branch": "topk_k3",
+      "seed": 29,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 8,
+      "epochs_ran_new": 14,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/topk_k3/seed_29.pt",
+      "checkpoint_sha256": "7468b8783de7c1fa77ffeabaf62eddc2b9f5b56d2b5f3a817d0029bae36d166c",
+      "validation_bce": 1.0261025936145847,
+      "validation_bce_definition": "balanced clip BCE for TOP-K(k=3) pooled logits",
+      "validation_frame_roc_auc": 0.34710140736978273,
+      "validation_clip_max_frame_roc_auc": 0.97524893314367,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.97524893314367
+      },
+      "branch_validation_metrics": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "loss": 0.05440032572146739,
+        "positive_loss": 2.0385605857681197,
+        "negative_loss": 0.013644601461049673,
+        "balanced_loss": 1.0261025936145847,
+        "roc_auc": 0.9682503556187767,
+        "average_precision": 0.7120538964432681,
+        "positive_pooled_logit_mean": 1.683827048853824,
+        "positive_pooled_logit_median": 1.4759364128112793,
+        "negative_pooled_logit_mean": -10.961024325731639,
+        "negative_pooled_logit_median": -11.326225280761719,
+        "positive_pooled_probability_mean": 0.5915277217804827,
+        "negative_pooled_probability_mean": 0.005851377782168878
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.6,
+          "frr": 0.6842105263157895,
+          "false_rejects": 13,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.6,
+          "frr": 0.6842105263157895,
+          "false_rejects": 13,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "3.663": {
+          "threshold": 0.53,
+          "frr": 0.5263157894736842,
+          "false_rejects": 10,
+          "fa_per_hour": 1.9860568807725059,
+          "false_activations": 2
+        },
+        "10": {
+          "threshold": 0.105,
+          "frr": 0.2631578947368421,
+          "false_rejects": 5,
+          "fa_per_hour": 9.93028440386253,
+          "false_activations": 10
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 112,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "dec65181a124129f6483a99b1d2dc66e01fc8ec8adfc7f11a8ffe61c90904d59"
+      }
+    },
+    {
+      "branch": "topk_k3",
+      "seed": 43,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 5,
+      "epochs_ran_new": 11,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/topk_k3/seed_43.pt",
+      "checkpoint_sha256": "12f4954fb7531d827f818322ec80af1d83b5c3143041288fe6613e9dabcda2d4",
+      "validation_bce": 0.7096209390523694,
+      "validation_bce_definition": "balanced clip BCE for TOP-K(k=3) pooled logits",
+      "validation_frame_roc_auc": 0.33835888143116827,
+      "validation_clip_max_frame_roc_auc": 0.963470839260313,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.963470839260313
+      },
+      "branch_validation_metrics": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "loss": 0.05738412777444323,
+        "positive_loss": 1.3892142611785971,
+        "negative_loss": 0.030027616926141688,
+        "balanced_loss": 0.7096209390523694,
+        "roc_auc": 0.9541394025604552,
+        "average_precision": 0.7444411144373466,
+        "positive_pooled_logit_mean": 3.4499169252812862,
+        "positive_pooled_logit_median": 4.915441036224365,
+        "negative_pooled_logit_mean": -10.762154130851094,
+        "negative_pooled_logit_median": -11.093527793884277,
+        "positive_pooled_probability_mean": 0.7433675425090222,
+        "negative_pooled_probability_mean": 0.013471837690012563
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.605,
+          "frr": 0.47368421052631576,
+          "false_rejects": 9,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.5563902258872987,
+          "frr": 0.3157894736842105,
+          "false_rejects": 6,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "3.663": {
+          "threshold": 0.5563902258872987,
+          "frr": 0.3157894736842105,
+          "false_rejects": 6,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "10": {
+          "threshold": 0.3305104076862336,
+          "frr": 0.21052631578947367,
+          "false_rejects": 4,
+          "fa_per_hour": 9.93028440386253,
+          "false_activations": 10
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 112,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "88674006550303ff54ee39e12df1d2ceada35649e25c20d158327896e30af42f"
+      }
+    },
+    {
+      "branch": "frame_supervised",
+      "seed": 17,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 3,
+      "epochs_ran_new": 9,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/frame_supervised/seed_17.pt",
+      "checkpoint_sha256": "c1794ebbbac067ee19eb0a430175b658ee6f867708b77f8ff515e61d99ebc3b7",
+      "validation_bce": 0.9634542407265865,
+      "validation_bce_definition": "balanced frame BCE",
+      "validation_frame_roc_auc": 0.9337427467170251,
+      "validation_clip_max_frame_roc_auc": 0.8557610241820768,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.8557610241820768
+      },
+      "branch_validation_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 1.8761863306949014,
+        "negative_frame_loss": 0.05072215075827169,
+        "balanced_frame_loss": 0.9634542407265865,
+        "unweighted_valid_frame_loss": 0.05259752962737168,
+        "frame_roc_auc": 0.9337427467170251,
+        "clip_max_frame_roc_auc": 0.8557610241820768
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.9994813799858094,
+          "frr": 0.8947368421052632,
+          "false_rejects": 17,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.9984246492385865,
+          "frr": 0.7368421052631579,
+          "false_rejects": 14,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "3.663": {
+          "threshold": 0.9984246492385865,
+          "frr": 0.7368421052631579,
+          "false_rejects": 14,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "10": {
+          "threshold": 0.9984246492385865,
+          "frr": 0.7368421052631579,
+          "false_rejects": 14,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 63,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "1325e9353dd4a4fe81e93021a434f64132282955f31d6d57a19a9eb3a8a1f37e"
+      }
+    },
+    {
+      "branch": "frame_supervised",
+      "seed": 29,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 12,
+      "epochs_ran_new": 18,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/frame_supervised/seed_29.pt",
+      "checkpoint_sha256": "c22753d1b970198abf509c39526b8ee6eb54fcee3113e9983c53a202dd857fda",
+      "validation_bce": 5.300982723651528,
+      "validation_bce_definition": "balanced frame BCE",
+      "validation_frame_roc_auc": 0.8771173860291992,
+      "validation_clip_max_frame_roc_auc": 0.8811948790896159,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.8811948790896159
+      },
+      "branch_validation_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 10.591963918585526,
+        "negative_frame_loss": 0.010001528717531767,
+        "balanced_frame_loss": 5.300982723651528,
+        "unweighted_valid_frame_loss": 0.020872840124979756,
+        "frame_roc_auc": 0.8771173860291992,
+        "clip_max_frame_roc_auc": 0.8811948790896159
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.9999091625213624,
+          "frr": 0.631578947368421,
+          "false_rejects": 12,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.9999091625213624,
+          "frr": 0.631578947368421,
+          "false_rejects": 12,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "3.663": {
+          "threshold": 0.9977257847785951,
+          "frr": 0.47368421052631576,
+          "false_rejects": 9,
+          "fa_per_hour": 2.9790853211587587,
+          "false_activations": 3
+        },
+        "10": {
+          "threshold": 0.9977257847785951,
+          "frr": 0.47368421052631576,
+          "false_rejects": 9,
+          "fa_per_hour": 2.9790853211587587,
+          "false_activations": 3
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 63,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "ae5bda5506684211574bc81811f7692947b5d835ad4e31a093d65617ff1a6233"
+      }
+    },
+    {
+      "branch": "frame_supervised",
+      "seed": 43,
+      "selected_epoch_old": 1,
+      "selected_epoch_new": 2,
+      "epochs_ran_new": 8,
+      "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/frame_supervised/seed_43.pt",
+      "checkpoint_sha256": "cae57335a64acab0d3ece8834825e983dec717210c59ce1a19fd7b22a2c56eb9",
+      "validation_bce": 0.7056336430327415,
+      "validation_bce_definition": "balanced frame BCE",
+      "validation_frame_roc_auc": 0.9177958366604403,
+      "validation_clip_max_frame_roc_auc": 0.8469985775248933,
+      "common_checkpoint_metric": {
+        "count": 944,
+        "positive_count": 19,
+        "negative_count": 925,
+        "roc_auc": 0.8469985775248933
+      },
+      "branch_validation_metrics": {
+        "positive_frame_count": 190,
+        "negative_frame_count": 184753,
+        "positive_frame_loss": 1.304165408485814,
+        "negative_frame_loss": 0.10710187757966887,
+        "balanced_frame_loss": 0.7056336430327415,
+        "unweighted_valid_frame_loss": 0.10833167350147241,
+        "frame_roc_auc": 0.9177958366604403,
+        "clip_max_frame_roc_auc": 0.8469985775248933
+      },
+      "validation_inventory": {
+        "positive_count": 19,
+        "positive_hours": 0.024341701388888887,
+        "negative_count": 925,
+        "negative_hours": 1.0070205034722222,
+        "one_event_fa_per_hour_step": 0.9930284403862529,
+        "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+        "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+      },
+      "operating_points": {
+        "0": {
+          "threshold": 0.999173939228058,
+          "frr": 0.8947368421052632,
+          "false_rejects": 17,
+          "fa_per_hour": 0.0,
+          "false_activations": 0
+        },
+        "1": {
+          "threshold": 0.9988843798637391,
+          "frr": 0.8421052631578947,
+          "false_rejects": 16,
+          "fa_per_hour": 0.9930284403862529,
+          "false_activations": 1
+        },
+        "3.663": {
+          "threshold": 0.9986073374748231,
+          "frr": 0.7894736842105263,
+          "false_rejects": 15,
+          "fa_per_hour": 2.9790853211587587,
+          "false_activations": 3
+        },
+        "10": {
+          "threshold": 0.9972828626632692,
+          "frr": 0.631578947368421,
+          "false_rejects": 12,
+          "fa_per_hour": 8.937255963476277,
+          "false_activations": 9
+        }
+      },
+      "trajectory_reproduction": {
+        "matches_original_for_all_originally_run_epochs": true,
+        "original_epochs_compared": 7,
+        "numeric_values_compared": 63,
+        "maximum_absolute_difference": 0.0,
+        "excluded_fields": [
+          "best",
+          "epoch_seconds"
+        ],
+        "old_history_sha256": "f0983b61891428a1c9e14af899d419a0fc7f96472896b7f14253780a93c0e5bb"
+      }
+    }
+  ],
+  "mean_and_sample_std_across_seeds": {
+    "topk_k3": {
+      "selected_epoch_new": {
+        "mean": 4.666666666666667,
+        "sample_std": 3.511884584284246
+      },
+      "validation_bce": {
+        "mean": 0.7035216620509058,
+        "sample_std": 0.3256734085635924
+      },
+      "validation_frame_roc_auc": {
+        "mean": 0.4216419959849665,
+        "sample_std": 0.1367492190157774
+      },
+      "validation_clip_max_frame_roc_auc": {
+        "mean": 0.9553342816500711,
+        "sample_std": 0.02499667223895692
+      },
+      "frr_at_0_fa_per_hour": {
+        "mean": 0.6666666666666666,
+        "sample_std": 0.18483603075180244
+      },
+      "attained_fa_per_hour_at_0_budget": {
+        "mean": 0.0,
+        "sample_std": 0.0
+      },
+      "frr_at_1_fa_per_hour": {
+        "mean": 0.5964912280701754,
+        "sample_std": 0.2487271382238215
+      },
+      "attained_fa_per_hour_at_1_budget": {
+        "mean": 0.662018960257502,
+        "sample_std": 0.5733252373699573
+      },
+      "frr_at_3.663_fa_per_hour": {
+        "mean": 0.5263157894736842,
+        "sample_std": 0.21052631578947367
+      },
+      "attained_fa_per_hour_at_3.663_budget": {
+        "mean": 1.655047400643755,
+        "sample_std": 0.5733252373699573
+      },
+      "frr_at_10_fa_per_hour": {
+        "mean": 0.3333333333333333,
+        "sample_std": 0.16918685545601675
+      },
+      "attained_fa_per_hour_at_10_budget": {
+        "mean": 8.275237003218775,
+        "sample_std": 2.866626186849787
+      }
+    },
+    "frame_supervised": {
+      "selected_epoch_new": {
+        "mean": 5.666666666666667,
+        "sample_std": 5.507570547286102
+      },
+      "validation_bce": {
+        "mean": 2.323356869136952,
+        "sample_std": 2.5819197629388193
+      },
+      "validation_frame_roc_auc": {
+        "mean": 0.9095519898022215,
+        "sample_std": 0.029198949065384467
+      },
+      "validation_clip_max_frame_roc_auc": {
+        "mean": 0.8613181602655287,
+        "sample_std": 0.017762547150222154
+      },
+      "frr_at_0_fa_per_hour": {
+        "mean": 0.8070175438596491,
+        "sample_std": 0.151934281365691
+      },
+      "attained_fa_per_hour_at_0_budget": {
+        "mean": 0.0,
+        "sample_std": 0.0
+      },
+      "frr_at_1_fa_per_hour": {
+        "mean": 0.7368421052631579,
+        "sample_std": 0.10526315789473684
+      },
+      "attained_fa_per_hour_at_1_budget": {
+        "mean": 0.662018960257502,
+        "sample_std": 0.5733252373699573
+      },
+      "frr_at_3.663_fa_per_hour": {
+        "mean": 0.6666666666666666,
+        "sample_std": 0.16918685545601678
+      },
+      "attained_fa_per_hour_at_3.663_budget": {
+        "mean": 2.3170663609012565,
+        "sample_std": 1.1466504747399147
+      },
+      "frr_at_10_fa_per_hour": {
+        "mean": 0.6140350877192983,
+        "sample_std": 0.13245323570650439
+      },
+      "attained_fa_per_hour_at_10_budget": {
+        "mean": 4.303123241673763,
+        "sample_std": 4.134307081709888
+      }
+    }
+  },
+  "primary_comparison": {
+    "fa_budget_per_hour": 3.663,
+    "topk_mean_frr": 0.5263157894736842,
+    "frame_supervised_mean_frr": 0.6666666666666666,
+    "frame_improvement_percentage_points": -14.035087719298245
+  },
+  "frame_improvement_at_3_663_percentage_points": -14.035087719298245,
+  "verdict": "STOP_NEGATIVE_RESULT",
+  "terminal": "STOP; no subsequent model experiments",
+  "scope_guarantee": "Only frozen TRAIN and VALIDATION manifests, train/validation metadata, cached audio, and human TRAIN/VALIDATION annotations may be loaded. TEST, FA HOLDOUT, and CONFUSABLE data are not opened."
+}

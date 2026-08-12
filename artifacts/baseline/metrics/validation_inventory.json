@@ -1,0 +1,26 @@
+{
+  "computed_before_threshold_selection": true,
+  "train": {
+    "total_count": 4770,
+    "total_hours": 5.114482604166667,
+    "positive_count": 65,
+    "positive_hours": 0.08074637152777778,
+    "negative_count": 4705,
+    "negative_hours": 5.033736232638889,
+    "one_event_fa_per_hour_step": 0.1986595947391863,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 0.5959787842175589,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 0.7328312973959847
+  },
+  "validation": {
+    "total_count": 944,
+    "total_hours": 1.031362204861111,
+    "positive_count": 19,
+    "positive_hours": 0.024341701388888887,
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "one_event_fa_per_hour_step": 0.9930284403862529,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+  },
+  "threshold_resolution_warning": "One validation negative event is the minimum non-zero empirical step; zero observed events must be reported with its Poisson upper bound."
+}

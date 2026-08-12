@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font:12px system-ui,sans-serif;fill:#344054}.title{font-weight:700;font-size:15px}.axis{stroke:#98a2b3;stroke-width:1}.train{fill:#2457d6}.validation{fill:#e6852f}</style>
+<text class="title" x="52" y="20">Keyword duration histogram (LABELED + UNCERTAIN)</text>
+<line class="axis" x1="52" y1="282" x2="842" y2="282"/>
+<line class="axis" x1="52" y1="30" x2="52" y2="282"/>
+<text x="45" y="286.0" text-anchor="end">0.0</text>
+<text x="45" y="223.0" text-anchor="end">7.5</text>
+<text x="45" y="160.0" text-anchor="end">15.0</text>
+<text x="45" y="97.0" text-anchor="end">22.5</text>
+<text x="45" y="34.0" text-anchor="end">30.0</text>
+<rect class="train" x="63.8" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="84.9" y="273.6" width="21.1" height="8.4"><title>VALIDATION: 1</title></rect>
+<text x="84.9" y="299" text-anchor="end" transform="rotate(-40 84.9 299)">&lt;0.2</text>
+<rect class="train" x="129.7" y="223.2" width="21.1" height="58.8"><title>TRAIN: 7</title></rect>
+<rect class="validation" x="150.8" y="273.6" width="21.1" height="8.4"><title>VALIDATION: 1</title></rect>
+<text x="150.8" y="299" text-anchor="end" transform="rotate(-40 150.8 299)">0.2–0.3</text>
+<rect class="train" x="195.5" y="214.8" width="21.1" height="67.2"><title>TRAIN: 8</title></rect>
+<rect class="validation" x="216.6" y="231.6" width="21.1" height="50.4"><title>VALIDATION: 6</title></rect>
+<text x="216.6" y="299" text-anchor="end" transform="rotate(-40 216.6 299)">0.3–0.4</text>
+<rect class="train" x="261.3" y="30.0" width="21.1" height="252.0"><title>TRAIN: 30</title></rect>
+<rect class="validation" x="282.4" y="223.2" width="21.1" height="58.8"><title>VALIDATION: 7</title></rect>
+<text x="282.4" y="299" text-anchor="end" transform="rotate(-40 282.4 299)">0.4–0.5</text>
+<rect class="train" x="327.2" y="156.0" width="21.1" height="126.0"><title>TRAIN: 15</title></rect>
+<rect class="validation" x="348.2" y="265.2" width="21.1" height="16.8"><title>VALIDATION: 2</title></rect>
+<text x="348.2" y="299" text-anchor="end" transform="rotate(-40 348.2 299)">0.5–0.6</text>
+<rect class="train" x="393.0" y="248.4" width="21.1" height="33.6"><title>TRAIN: 4</title></rect>
+<rect class="validation" x="414.1" y="265.2" width="21.1" height="16.8"><title>VALIDATION: 2</title></rect>
+<text x="414.1" y="299" text-anchor="end" transform="rotate(-40 414.1 299)">0.6–0.7</text>
+<rect class="train" x="458.8" y="273.6" width="21.1" height="8.4"><title>TRAIN: 1</title></rect>
+<rect class="validation" x="479.9" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="479.9" y="299" text-anchor="end" transform="rotate(-40 479.9 299)">0.7–0.8</text>
+<rect class="train" x="524.7" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="545.8" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="545.8" y="299" text-anchor="end" transform="rotate(-40 545.8 299)">0.8–0.9</text>
+<rect class="train" x="590.5" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="611.6" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="611.6" y="299" text-anchor="end" transform="rotate(-40 611.6 299)">0.9–1.0</text>
+<rect class="train" x="656.3" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="677.4" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="677.4" y="299" text-anchor="end" transform="rotate(-40 677.4 299)">1.0–1.1</text>
+<rect class="train" x="722.2" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="743.2" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="743.2" y="299" text-anchor="end" transform="rotate(-40 743.2 299)">1.1–1.2</text>
+<rect class="train" x="788.0" y="282.0" width="21.1" height="0.0"><title>TRAIN: 0</title></rect>
+<rect class="validation" x="809.1" y="282.0" width="21.1" height="0.0"><title>VALIDATION: 0</title></rect>
+<text x="809.1" y="299" text-anchor="end" transform="rotate(-40 809.1 299)">&gt;1.2</text>
+<rect class="train" x="625" y="10" width="12" height="12"/><text x="642" y="20">TRAIN</text>
+<rect class="validation" x="710" y="10" width="12" height="12"/><text x="727" y="20">VALIDATION</text>
+</svg>

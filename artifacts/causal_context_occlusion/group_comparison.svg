@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="74" y="26" font-size="15" font-weight="600" fill="#1f2328">Group comparison — median delta_logit vs retained causal context</text>
+<line x1="74" y1="364.0" x2="702" y2="364.0" stroke="#e6e8eb"/>
+<text x="66" y="368.0" text-anchor="end" fill="#57606a">-17.0</text>
+<line x1="74" y1="300.4" x2="702" y2="300.4" stroke="#e6e8eb"/>
+<text x="66" y="304.4" text-anchor="end" fill="#57606a">-13.4</text>
+<line x1="74" y1="236.8" x2="702" y2="236.8" stroke="#e6e8eb"/>
+<text x="66" y="240.8" text-anchor="end" fill="#57606a">-9.7</text>
+<line x1="74" y1="173.2" x2="702" y2="173.2" stroke="#e6e8eb"/>
+<text x="66" y="177.2" text-anchor="end" fill="#57606a">-6.1</text>
+<line x1="74" y1="109.6" x2="702" y2="109.6" stroke="#e6e8eb"/>
+<text x="66" y="113.6" text-anchor="end" fill="#57606a">-2.4</text>
+<line x1="74" y1="46.0" x2="702" y2="46.0" stroke="#e6e8eb"/>
+<text x="66" y="50.0" text-anchor="end" fill="#57606a">1.3</text>
+<line x1="74" y1="67.9" x2="702" y2="67.9" stroke="#8c959f" stroke-dasharray="4 3"/>
+<line x1="74.0" y1="46" x2="74.0" y2="364" stroke="#f2f4f6"/>
+<text x="74.0" y="384" text-anchor="middle" fill="#57606a">105</text>
+<line x1="136.8" y1="46" x2="136.8" y2="364" stroke="#f2f4f6"/>
+<text x="136.8" y="384" text-anchor="middle" fill="#57606a">155</text>
+<line x1="199.6" y1="46" x2="199.6" y2="364" stroke="#f2f4f6"/>
+<text x="199.6" y="384" text-anchor="middle" fill="#57606a">205</text>
+<line x1="262.4" y1="46" x2="262.4" y2="364" stroke="#f2f4f6"/>
+<text x="262.4" y="384" text-anchor="middle" fill="#57606a">255</text>
+<line x1="325.2" y1="46" x2="325.2" y2="364" stroke="#f2f4f6"/>
+<text x="325.2" y="384" text-anchor="middle" fill="#57606a">305</text>
+<line x1="450.8" y1="46" x2="450.8" y2="364" stroke="#f2f4f6"/>
+<text x="450.8" y="384" text-anchor="middle" fill="#57606a">405</text>
+<line x1="576.4" y1="46" x2="576.4" y2="364" stroke="#f2f4f6"/>
+<text x="576.4" y="384" text-anchor="middle" fill="#57606a">505</text>
+<line x1="702.0" y1="46" x2="702.0" y2="364" stroke="#f2f4f6"/>
+<text x="702.0" y="384" text-anchor="middle" fill="#57606a">605</text>
+<text x="388" y="404" text-anchor="middle" fill="#1f2328">retained causal context L (ms), receptive field = 605 ms</text>
+<text x="18" y="205" text-anchor="middle" fill="#1f2328" transform="rotate(-90 18 205)">delta_logit  (occluded − original)</text>
+<polyline points="74.0,326.1 136.8,333.7 199.6,342.1 262.4,318.2 325.2,318.8 450.8,263.8 576.4,157.1 702.0,67.9" fill="none" stroke="#1f6feb" stroke-width="2.2"/>
+<circle cx="74.0" cy="326.1" r="3" fill="#1f6feb"/>
+<circle cx="136.8" cy="333.7" r="3" fill="#1f6feb"/>
+<circle cx="199.6" cy="342.1" r="3" fill="#1f6feb"/>
+<circle cx="262.4" cy="318.2" r="3" fill="#1f6feb"/>
+<circle cx="325.2" cy="318.8" r="3" fill="#1f6feb"/>
+<circle cx="450.8" cy="263.8" r="3" fill="#1f6feb"/>
+<circle cx="576.4" cy="157.1" r="3" fill="#1f6feb"/>
+<circle cx="702.0" cy="67.9" r="3" fill="#1f6feb"/>
+<rect x="86" y="54" width="11" height="11" fill="#1f6feb"/>
+<text x="103" y="64" fill="#1f2328">TP median</text>
+<polyline points="74.0,313.3 136.8,318.3 199.6,329.0 262.4,315.3 325.2,314.3 450.8,260.5 576.4,158.3 702.0,67.9" fill="none" stroke="#d1242f" stroke-width="2.2"/>
+<circle cx="74.0" cy="313.3" r="3" fill="#d1242f"/>
+<circle cx="136.8" cy="318.3" r="3" fill="#d1242f"/>
+<circle cx="199.6" cy="329.0" r="3" fill="#d1242f"/>
+<circle cx="262.4" cy="315.3" r="3" fill="#d1242f"/>
+<circle cx="325.2" cy="314.3" r="3" fill="#d1242f"/>
+<circle cx="450.8" cy="260.5" r="3" fill="#d1242f"/>
+<circle cx="576.4" cy="158.3" r="3" fill="#d1242f"/>
+<circle cx="702.0" cy="67.9" r="3" fill="#d1242f"/>
+<rect x="254" y="54" width="11" height="11" fill="#d1242f"/>
+<text x="271" y="64" fill="#1f2328">TELEKANAL median</text>
+<polyline points="74.0,316.0 136.8,326.9 199.6,329.4 262.4,308.3 325.2,309.5 450.8,259.0 576.4,161.8 702.0,67.9" fill="none" stroke="#1a7f37" stroke-width="2.2"/>
+<circle cx="74.0" cy="316.0" r="3" fill="#1a7f37"/>
+<circle cx="136.8" cy="326.9" r="3" fill="#1a7f37"/>
+<circle cx="199.6" cy="329.4" r="3" fill="#1a7f37"/>
+<circle cx="262.4" cy="308.3" r="3" fill="#1a7f37"/>
+<circle cx="325.2" cy="309.5" r="3" fill="#1a7f37"/>
+<circle cx="450.8" cy="259.0" r="3" fill="#1a7f37"/>
+<circle cx="576.4" cy="161.8" r="3" fill="#1a7f37"/>
+<circle cx="702.0" cy="67.9" r="3" fill="#1a7f37"/>
+<rect x="422" y="54" width="11" height="11" fill="#1a7f37"/>
+<text x="439" y="64" fill="#1f2328">OTHER_FP median</text>
+</svg>

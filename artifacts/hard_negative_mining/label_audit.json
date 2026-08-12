@@ -1,0 +1,144 @@
+{
+  "scope": "frozen TRAIN_NEGATIVE transcripts only",
+  "total_train_negatives": 4638,
+  "eligible": 4638,
+  "label_suspects_excluded": 0,
+  "suspects": [],
+  "hard_negative_count": 464,
+  "hard_fraction_of_all_train_negatives": 0.10004312203536007,
+  "hardness_threshold": {
+    "aggregate_rank_hardness": 0.8772194666091582,
+    "mean_max_temporal_logit_tiebreak": 0.03201031684875488
+  },
+  "hard_category_counts": {
+    "ORDINARY_NEGATIVE": 428,
+    "FROZEN_NON_TARGET_TELEKANAL_COMPOUND": 35,
+    "OTHER_NON_TARGET_KANAL_STRING": 1
+  },
+  "telekanal_count": 35,
+  "telekanal_percentage": 7.543103448275862,
+  "top_tokens": [
+    [
+      "джой",
+      104
+    ],
+    [
+      "сбер",
+      94
+    ],
+    [
+      "на",
+      93
+    ],
+    [
+      "в",
+      88
+    ],
+    [
+      "салют",
+      80
+    ],
+    [
+      "афина",
+      77
+    ],
+    [
+      "как",
+      36
+    ],
+    [
+      "телеканал",
+      35
+    ],
+    [
+      "пожалуйста",
+      28
+    ],
+    [
+      "банкомат",
+      26
+    ],
+    [
+      "у",
+      24
+    ],
+    [
+      "и",
+      23
+    ],
+    [
+      "что",
+      22
+    ],
+    [
+      "когда",
+      20
+    ],
+    [
+      "я",
+      19
+    ],
+    [
+      "по",
+      19
+    ],
+    [
+      "какой",
+      19
+    ],
+    [
+      "где",
+      19
+    ],
+    [
+      "какая",
+      18
+    ],
+    [
+      "для",
+      17
+    ],
+    [
+      "с",
+      16
+    ],
+    [
+      "мне",
+      16
+    ],
+    [
+      "день",
+      15
+    ],
+    [
+      "ли",
+      15
+    ],
+    [
+      "какие",
+      15
+    ],
+    [
+      "сколько",
+      14
+    ],
+    [
+      "меня",
+      14
+    ],
+    [
+      "фильм",
+      14
+    ],
+    [
+      "включи",
+      13
+    ],
+    [
+      "не",
+      13
+    ]
+  ],
+  "target_definition_changed": false,
+  "transcript_only_limitation": "waveform/transcript agreement cannot be established without a new human audio audit"
+}

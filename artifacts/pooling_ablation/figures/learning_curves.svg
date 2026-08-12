@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="1220" viewBox="0 0 1330 1220">
+<rect width="100%" height="100%" fill="#f8faf8"/>
+<text x="65" y="42" font-family="sans-serif" font-size="24" fill="#17241c">Phase 1D learning curves</text>
+<text x="65" y="70" font-family="sans-serif" font-size="14" fill="#48574d">solid = validation; dashed = full TRAIN; color = deterministic seed</text>
+<line x1="65" y1="95" x2="90" y2="95" stroke="#2468a2" stroke-width="3"/>
+<text x="97" y="100" font-family="sans-serif" font-size="13">seed 17</text>
+<line x1="185" y1="95" x2="210" y2="95" stroke="#d16b38" stroke-width="3"/>
+<text x="217" y="100" font-family="sans-serif" font-size="13">seed 29</text>
+<line x1="305" y1="95" x2="330" y2="95" stroke="#187454" stroke-width="3"/>
+<text x="337" y="100" font-family="sans-serif" font-size="13">seed 43</text>
+<text x="95" y="130" font-family="sans-serif" font-size="16" fill="#17241c">A. CURRENT LSE (tau=0.5) — balanced BCE</text>
+<rect x="95" y="155" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="85" y="160" text-anchor="end" font-family="sans-serif" font-size="12">1.69</text>
+<text x="85" y="365" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="95" y="380" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="615" y="380" text-anchor="end" font-family="sans-serif" font-size="12">epoch 8</text>
+<polyline points="95.00,297.43 169.29,337.40 243.57,348.81 317.86,357.43 392.14,357.57 466.43,358.81 540.71,358.59 615.00,359.29" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,275.02 169.29,305.34 243.57,271.86 317.86,285.17 392.14,283.03 466.43,257.63 540.71,214.36 615.00,226.82" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="95.00,296.32 169.29,335.88 243.57,344.34 317.86,350.88 392.14,356.27 466.43,357.60 540.71,359.24 615.00,359.38" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,270.53 169.29,308.01 243.57,297.31 317.86,288.08 392.14,237.77 466.43,231.09 540.71,207.63 615.00,164.76" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="95.00,316.30 169.29,348.53 243.57,355.62 317.86,357.75 392.14,357.86 466.43,358.17 540.71,359.12 615.00,359.37" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,291.83 169.29,306.29 243.57,299.34 317.86,291.63 392.14,263.73 466.43,260.34 540.71,253.21 615.00,225.36" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="735" y="130" font-family="sans-serif" font-size="16" fill="#17241c">A. CURRENT LSE (tau=0.5) — ROC AUC</text>
+<rect x="735" y="155" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="725" y="160" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="725" y="365" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="735" y="380" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="1255" y="380" text-anchor="end" font-family="sans-serif" font-size="12">epoch 8</text>
+<polyline points="735.00,187.11 809.29,159.04 883.57,155.32 957.86,155.13 1032.14,155.12 1106.43,155.08 1180.71,155.07 1255.00,155.03" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,229.79 809.29,179.08 883.57,172.11 957.86,167.96 1032.14,163.67 1106.43,172.19 1180.71,174.02 1255.00,173.30" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="735.00,192.25 809.29,160.02 883.57,158.39 957.86,156.86 1032.14,155.12 1106.43,155.05 1180.71,155.02 1255.00,155.01" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,233.22 809.29,179.37 883.57,179.22 957.86,173.45 1032.14,191.50 1106.43,186.17 1180.71,177.43 1255.00,183.37" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="735.00,171.35 809.29,156.15 883.57,155.21 957.86,155.11 1032.14,155.09 1106.43,155.08 1180.71,155.05 1255.00,155.03" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,193.90 809.29,170.65 883.57,171.06 957.86,169.64 1032.14,173.06 1106.43,170.51 1180.71,168.06 1255.00,169.04" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="95" y="395" font-family="sans-serif" font-size="16" fill="#17241c">B. SHARPER LSE (tau=0.1) — balanced BCE</text>
+<rect x="95" y="420" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="85" y="425" text-anchor="end" font-family="sans-serif" font-size="12">2.29</text>
+<text x="85" y="630" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="95" y="645" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="615" y="645" text-anchor="end" font-family="sans-serif" font-size="12">epoch 10</text>
+<polyline points="95.00,591.15 152.78,611.36 210.56,620.46 268.33,621.75 326.11,621.19 383.89,618.03 441.67,624.54" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,581.48 152.78,567.85 210.56,573.15 268.33,538.03 326.11,544.02 383.89,434.15 441.67,434.22" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="95.00,591.64 152.78,615.86 210.56,619.83 268.33,620.75 326.11,622.51 383.89,623.04 441.67,623.66 499.44,623.41 557.22,624.15 615.00,624.55" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,583.94 152.78,576.53 210.56,573.30 268.33,584.63 326.11,542.56 383.89,539.47 441.67,502.96 499.44,522.17 557.22,430.79 615.00,429.76" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="95.00,600.12 152.78,619.41 210.56,621.75 268.33,623.02 326.11,622.48 383.89,624.13 441.67,624.51" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,585.96 152.78,583.73 210.56,539.16 268.33,552.28 326.11,563.44 383.89,527.86 441.67,515.66" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="735" y="395" font-family="sans-serif" font-size="16" fill="#17241c">B. SHARPER LSE (tau=0.1) — ROC AUC</text>
+<rect x="735" y="420" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="725" y="425" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="725" y="630" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="735" y="645" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="1255" y="645" text-anchor="end" font-family="sans-serif" font-size="12">epoch 10</text>
+<polyline points="735.00,433.70 792.78,422.38 850.56,420.38 908.33,420.25 966.11,420.33 1023.89,420.16 1081.67,420.05" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,451.58 792.78,442.14 850.56,437.81 908.33,439.05 966.11,434.41 1023.89,443.45 1081.67,444.37" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="735.00,433.40 792.78,422.88 850.56,420.54 908.33,420.14 966.11,420.03 1023.89,420.03 1081.67,420.01 1139.44,420.04 1197.22,420.01 1255.00,420.00" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,446.40 792.78,438.88 850.56,437.96 908.33,435.64 966.11,443.35 1023.89,440.14 1081.67,446.05 1139.44,440.86 1197.22,451.23 1255.00,447.71" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="735.00,428.50 792.78,420.49 850.56,420.22 908.33,420.15 966.11,420.06 1023.89,420.02 1081.67,420.01" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,443.92 792.78,436.78 850.56,437.43 908.33,433.89 966.11,432.48 1023.89,433.66 1081.67,432.90" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="95" y="660" font-family="sans-serif" font-size="16" fill="#17241c">C. TOP-K (k=3) — balanced BCE</text>
+<rect x="95" y="685" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="85" y="690" text-anchor="end" font-family="sans-serif" font-size="12">1.77</text>
+<text x="85" y="895" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="95" y="910" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="615" y="910" text-anchor="end" font-family="sans-serif" font-size="12">epoch 7</text>
+<polyline points="95.00,866.20 181.67,886.97 268.33,888.27 355.00,888.06 441.67,888.93 528.33,888.99 615.00,888.06" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,846.50 181.67,791.32 268.33,775.03 355.00,777.34 441.67,695.52 528.33,694.76 615.00,698.41" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="95.00,875.68 181.67,886.57 268.33,887.16 355.00,887.63 441.67,887.87 528.33,889.04 615.00,889.06" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,857.11 181.67,841.60 268.33,781.13 355.00,809.27 441.67,725.36 528.33,735.91 615.00,765.53" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="95.00,870.66 181.67,885.55 268.33,885.57 355.00,888.26 441.67,888.31 528.33,889.08 615.00,889.45" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,848.75 181.67,795.72 268.33,768.49 355.00,786.21 441.67,807.66 528.33,775.04 615.00,709.87" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="735" y="660" font-family="sans-serif" font-size="16" fill="#17241c">C. TOP-K (k=3) — ROC AUC</text>
+<rect x="735" y="685" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="725" y="690" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="725" y="895" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="735" y="910" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="1255" y="910" text-anchor="end" font-family="sans-serif" font-size="12">epoch 7</text>
+<polyline points="735.00,690.74 821.67,685.16 908.33,685.06 995.00,685.06 1081.67,685.04 1168.33,685.05 1255.00,685.06" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,703.27 821.67,698.99 908.33,698.74 995.00,698.34 1081.67,701.59 1168.33,699.60 1255.00,702.32" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="735.00,686.24 821.67,685.22 908.33,685.13 995.00,685.17 1081.67,685.05 1168.33,685.02 1255.00,685.06" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,695.96 821.67,692.87 908.33,693.95 995.00,691.82 1081.67,692.99 1168.33,695.51 1255.00,691.95" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="735.00,688.58 821.67,685.34 908.33,685.41 995.00,685.12 1081.67,685.09 1168.33,685.04 1255.00,685.04" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,697.01 821.67,702.71 908.33,703.58 995.00,696.19 1081.67,694.40 1168.33,695.23 1255.00,696.66" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="95" y="925" font-family="sans-serif" font-size="16" fill="#17241c">D. MAX — balanced BCE</text>
+<rect x="95" y="950" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="85" y="955" text-anchor="end" font-family="sans-serif" font-size="12">2.61</text>
+<text x="85" y="1160" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="95" y="1175" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="615" y="1175" text-anchor="end" font-family="sans-serif" font-size="12">epoch 7</text>
+<polyline points="95.00,1106.40 181.67,1118.20 268.33,1122.20 355.00,1131.93 441.67,1133.68 528.33,1140.03 615.00,1139.51" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,1100.87 181.67,1095.63 268.33,1060.18 355.00,1044.02 441.67,1021.90 528.33,980.27 615.00,959.76" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="95.00,1141.79 181.67,1152.33 268.33,1152.45 355.00,1152.42 441.67,1154.27 528.33,1154.46 615.00,1154.07" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,1132.08 181.67,1088.01 268.33,1101.81 355.00,1103.05 441.67,1053.38 528.33,1040.41 615.00,1083.79" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="95.00,1137.03 181.67,1151.49 268.33,1153.06 355.00,1153.98 441.67,1154.42 528.33,1154.44 615.00,1154.63" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="95.00,1122.72 181.67,1113.38 268.33,1103.04 355.00,1094.23 441.67,1069.33 528.33,1048.90 615.00,1040.55" fill="none" stroke="#187454" stroke-width="2.2"/>
+<text x="735" y="925" font-family="sans-serif" font-size="16" fill="#17241c">D. MAX — ROC AUC</text>
+<rect x="735" y="950" width="520" height="205" fill="#fff" stroke="#aeb8b1"/>
+<text x="725" y="955" text-anchor="end" font-family="sans-serif" font-size="12">1.00</text>
+<text x="725" y="1160" text-anchor="end" font-family="sans-serif" font-size="12">0.00</text>
+<text x="735" y="1175" font-family="sans-serif" font-size="12">epoch 1</text>
+<text x="1255" y="1175" text-anchor="end" font-family="sans-serif" font-size="12">epoch 7</text>
+<polyline points="735.00,1017.57 821.67,979.46 908.33,966.62 995.00,961.32 1081.67,959.18 1168.33,955.04 1255.00,954.81" fill="none" stroke="#2468a2" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,1034.38 821.67,1040.36 908.33,1050.97 995.00,1047.41 1081.67,1043.59 1168.33,1042.93 1255.00,1048.98" fill="none" stroke="#2468a2" stroke-width="2.2"/>
+<polyline points="735.00,953.55 821.67,950.33 908.33,950.20 995.00,950.11 1081.67,950.06 1168.33,950.01 1255.00,950.04" fill="none" stroke="#d16b38" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,961.79 821.67,968.28 908.33,961.71 995.00,960.78 1081.67,964.24 1168.33,958.68 1255.00,959.67" fill="none" stroke="#d16b38" stroke-width="2.2"/>
+<polyline points="735.00,956.29 821.67,950.36 908.33,950.16 995.00,950.09 1081.67,950.00 1168.33,950.02 1255.00,950.01" fill="none" stroke="#187454" stroke-width="1.6" stroke-dasharray="6 4" opacity="0.8"/>
+<polyline points="735.00,969.41 821.67,962.80 908.33,962.61 995.00,961.14 1081.67,962.81 1168.33,968.60 1255.00,967.82" fill="none" stroke="#187454" stroke-width="2.2"/>
+</svg>

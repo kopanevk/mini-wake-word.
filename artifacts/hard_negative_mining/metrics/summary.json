@@ -1,0 +1,5024 @@
+{
+  "experiment": "kanal-hard-negative-mining-v1",
+  "scope": "TRAIN mining/training plus VALIDATION evaluation only; sealed sets unread",
+  "protocol_sha256": "0c5c09a3a4d8853b71129e51ec452d2ef4e2ee5e1a3b819c43573edbf71d29a4",
+  "hard_pool_sha256": "f62c33962602a3a6a2829cd1f1aa0e6bda47bd063eff7f2a4936bfa923fb40a8",
+  "baseline_results": [
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 17,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_17.pt",
+      "checkpoint_sha256": "c75e522009bd5d0c9f4a2cf3a37b98f5a5a10ad8193c43d7a189043108d78bf6",
+      "selected_epoch": 30,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9655977152182783,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "1": 0,
+        "0": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.15794825268836346,
+        "balanced_loss": 0.2844960376648859,
+        "clip_roc_auc": 0.9629647762817898,
+        "clip_average_precision": 0.45965603717981374,
+        "max_frame_roc_auc": 0.9655977152182783
+      },
+      "primary_operating_point": {
+        "threshold": 0.9375301599502565,
+        "positive_count": 57,
+        "false_rejects": 46,
+        "frr": 0.8070175438596491,
+        "frr_wilson_95": [
+          0.6865930975223603,
+          0.8886725301994945
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 42,
+          "frr": 0.7924528301886793,
+          "wilson_95": [
+            0.6654225529835207,
+            0.8799540197358604
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9814941883087159,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9375301599502565,
+          "positive_count": 57,
+          "false_rejects": 46,
+          "frr": 0.8070175438596491,
+          "frr_wilson_95": [
+            0.6865930975223603,
+            0.8886725301994945
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9167048931121827,
+          "positive_count": 57,
+          "false_rejects": 44,
+          "frr": 0.7719298245614035,
+          "frr_wilson_95": [
+            0.6479398895432649,
+            0.8615810950103779
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8427439928054811,
+          "positive_count": 57,
+          "false_rejects": 39,
+          "frr": 0.6842105263157895,
+          "frr_wilson_95": [
+            0.5552022530213656,
+            0.7899571236117475
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.7449673414230348,
+          "positive_count": 57,
+          "false_rejects": 31,
+          "frr": 0.543859649122807,
+          "frr_wilson_95": [
+            0.41590685979119335,
+            0.6662739441690716
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5954761505126954,
+          "positive_count": 57,
+          "false_rejects": 18,
+          "frr": 0.3157894736842105,
+          "frr_wilson_95": [
+            0.21004287638825245,
+            0.4447977469786344
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.349187046289444,
+          "positive_count": 57,
+          "false_rejects": 10,
+          "frr": 0.17543859649122806,
+          "frr_wilson_95": [
+            0.0981885223970996,
+            0.29367352829693927
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 46
+      },
+      "reused_without_training": true,
+      "hash_and_metrics_exactly_verified": true
+    },
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 29,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_29.pt",
+      "checkpoint_sha256": "27bcbdfde5d16c4f779283830d0fc8ea1a5a0461b0ad55ff883c26a37a562a0a",
+      "selected_epoch": 30,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9659458724330205,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 0,
+        "1": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.3137819273654446,
+        "balanced_loss": 0.2560542088519577,
+        "clip_roc_auc": 0.9653311573507412,
+        "clip_average_precision": 0.5499997610571449,
+        "max_frame_roc_auc": 0.9659458724330205
+      },
+      "primary_operating_point": {
+        "threshold": 0.9922720193862916,
+        "positive_count": 57,
+        "false_rejects": 40,
+        "frr": 0.7017543859649122,
+        "frr_wilson_95": [
+          0.5733571989653998,
+          0.8046744992518191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 36,
+          "frr": 0.6792452830188679,
+          "wilson_95": [
+            0.545185201490326,
+            0.7890778592086491
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9986559748649598,
+          "positive_count": 57,
+          "false_rejects": 52,
+          "frr": 0.9122807017543859,
+          "frr_wilson_95": [
+            0.8105512290044132,
+            0.9619483282220778
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9922720193862916,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9841874837875367,
+          "positive_count": 57,
+          "false_rejects": 34,
+          "frr": 0.5964912280701754,
+          "frr_wilson_95": [
+            0.4669729242085391,
+            0.7138248445040439
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9651514291763307,
+          "positive_count": 57,
+          "false_rejects": 28,
+          "frr": 0.49122807017543857,
+          "frr_wilson_95": [
+            0.3661628241840743,
+            0.6174010150238727
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.92589008808136,
+          "positive_count": 57,
+          "false_rejects": 26,
+          "frr": 0.45614035087719296,
+          "frr_wilson_95": [
+            0.3337260558309283,
+            0.5840931402088065
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8659063577651979,
+          "positive_count": 57,
+          "false_rejects": 17,
+          "frr": 0.2982456140350877,
+          "frr_wilson_95": [
+            0.19532550074818086,
+            0.42664280103459995
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.6683638691902162,
+          "positive_count": 57,
+          "false_rejects": 9,
+          "frr": 0.15789473684210525,
+          "frr_wilson_95": [
+            0.0853579597035527,
+            0.2736317694063802
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 40
+      },
+      "reused_without_training": true,
+      "hash_and_metrics_exactly_verified": true
+    },
+    {
+      "arm": "CLEAN_BASELINE",
+      "seed": 43,
+      "checkpoint": "artifacts/kanal_controlled/clean/checkpoints/seed_43.pt",
+      "checkpoint_sha256": "9c53745439276abbe0b52661155658bf6706de3869239fa8dd6f482aaa942010",
+      "selected_epoch": 28,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9524058207534339,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "positive_presentations": 288,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "unique_negatives": 288,
+        "available_negatives": 4638,
+        "negative_presentations": 288,
+        "negative_coverage_fraction": 0.062095730918499355
+      },
+      "augmentation_presentations_by_label_and_category": {
+        "0": {
+          "clean": 8640
+        },
+        "1": {
+          "clean": 8640
+        }
+      },
+      "peak_rescales_by_label": {
+        "0": 0,
+        "1": 0
+      },
+      "scope": "VALIDATION only",
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.3490295848228739,
+        "balanced_loss": 0.3003401799505929,
+        "clip_roc_auc": 0.9542880456956344,
+        "clip_average_precision": 0.45896077351309417,
+        "max_frame_roc_auc": 0.9524058207534339
+      },
+      "primary_operating_point": {
+        "threshold": 0.9962537288665773,
+        "positive_count": 57,
+        "false_rejects": 50,
+        "frr": 0.8771929824561403,
+        "frr_wilson_95": [
+          0.7675355156482598,
+          0.9392193984100191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 46,
+          "frr": 0.8679245283018868,
+          "wilson_95": [
+            0.7515974469109508,
+            0.9345214671553674
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.9993909597396852,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9962537288665773,
+          "positive_count": 57,
+          "false_rejects": 50,
+          "frr": 0.8771929824561403,
+          "frr_wilson_95": [
+            0.7675355156482598,
+            0.9392193984100191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9944907426834108,
+          "positive_count": 57,
+          "false_rejects": 48,
+          "frr": 0.8421052631578947,
+          "frr_wilson_95": [
+            0.7263682305936197,
+            0.9146420402964472
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9855456948280336,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.9568974375724794,
+          "positive_count": 57,
+          "false_rejects": 28,
+          "frr": 0.49122807017543857,
+          "frr_wilson_95": [
+            0.3661628241840743,
+            0.6174010150238727
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.8825040459632875,
+          "positive_count": 57,
+          "false_rejects": 22,
+          "frr": 0.38596491228070173,
+          "frr_wilson_95": [
+            0.2706272388614066,
+            0.5157026708419042
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.6972028017044068,
+          "positive_count": 57,
+          "false_rejects": 13,
+          "frr": 0.22807017543859648,
+          "frr_wilson_95": [
+            0.13841890498962192,
+            0.3520601104567349
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ],
+      "error_counts": {
+        "false_positive_utterances": 3,
+        "false_negative_utterances": 50
+      },
+      "reused_without_training": true,
+      "hash_and_metrics_exactly_verified": true
+    }
+  ],
+  "hard_results": [
+    {
+      "arm": "HARD_NEGATIVE_SAMPLING",
+      "seed": 17,
+      "checkpoint": "artifacts/hard_negative_mining/checkpoints/seed_17.pt",
+      "checkpoint_sha256": "3e2b6f0a8fd59ac7afd287ea1dcdf09743991dc7a1ca84c74253e1d7467f5639",
+      "selected_epoch": 29,
+      "epochs_ran": 30,
+      "best_validation_max_frame_roc_auc": 0.9774459404324766,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 282,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "sampler_last_epoch": {
+        "epoch": 30,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 281,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.06676426355471077,
+        "balanced_loss": 0.3215881222636638,
+        "clip_roc_auc": 0.97578131374949,
+        "clip_average_precision": 0.6419092714591937,
+        "max_frame_roc_auc": 0.9774459404324766
+      },
+      "primary_operating_point": {
+        "threshold": 0.6096309423446656,
+        "positive_count": 57,
+        "false_rejects": 40,
+        "frr": 0.7017543859649122,
+        "frr_wilson_95": [
+          0.5733571989653998,
+          0.8046744992518191
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 36,
+          "frr": 0.6792452830188679,
+          "wilson_95": [
+            0.545185201490326,
+            0.7890778592086491
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.7208819389343263,
+          "positive_count": 57,
+          "false_rejects": 47,
+          "frr": 0.8245614035087719,
+          "frr_wilson_95": [
+            0.7063264717030607,
+            0.9018114776029004
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.6096309423446656,
+          "positive_count": 57,
+          "false_rejects": 40,
+          "frr": 0.7017543859649122,
+          "frr_wilson_95": [
+            0.5733571989653998,
+            0.8046744992518191
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5918438434600831,
+          "positive_count": 57,
+          "false_rejects": 38,
+          "frr": 0.6666666666666666,
+          "frr_wilson_95": [
+            0.5372251158005144,
+            0.7750619392484925
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.4934383630752564,
+          "positive_count": 57,
+          "false_rejects": 28,
+          "frr": 0.49122807017543857,
+          "frr_wilson_95": [
+            0.3661628241840743,
+            0.6174010150238727
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.3408309221267701,
+          "positive_count": 57,
+          "false_rejects": 19,
+          "frr": 0.3333333333333333,
+          "frr_wilson_95": [
+            0.2249380607515073,
+            0.4627748841994856
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.21275536715984347,
+          "positive_count": 57,
+          "false_rejects": 10,
+          "frr": 0.17543859649122806,
+          "frr_wilson_95": [
+            0.0981885223970996,
+            0.29367352829693927
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.13230350613594058,
+          "positive_count": 57,
+          "false_rejects": 7,
+          "frr": 0.12280701754385964,
+          "frr_wilson_95": [
+            0.060780601589980846,
+            0.23246448435174005
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ]
+    },
+    {
+      "arm": "HARD_NEGATIVE_SAMPLING",
+      "seed": 29,
+      "checkpoint": "artifacts/hard_negative_mining/checkpoints/seed_29.pt",
+      "checkpoint_sha256": "5e10a565b24b5edd69388633387524e6bfa303a4c27560de2e865142096114c4",
+      "selected_epoch": 1,
+      "epochs_ran": 7,
+      "best_validation_max_frame_roc_auc": 0.5902679178566571,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 283,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "sampler_last_epoch": {
+        "epoch": 7,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 280,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.7064790452383845,
+        "balanced_loss": 0.6904264292319129,
+        "clip_roc_auc": 0.590077519379845,
+        "clip_average_precision": 0.023041926897525045,
+        "max_frame_roc_auc": 0.5902679178566571
+      },
+      "primary_operating_point": {
+        "threshold": 0.5186854004859925,
+        "positive_count": 57,
+        "false_rejects": 57,
+        "frr": 1.0,
+        "frr_wilson_95": [
+          0.9368611651470209,
+          0.9999999999999998
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 53,
+          "frr": 1.0,
+          "wilson_95": [
+            0.932418011423458,
+            0.9999999999999999
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.518826723098755,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5186854004859925,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5184422731399537,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5182530879974366,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.518076241016388,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5178121924400331,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5172243118286134,
+          "positive_count": 57,
+          "false_rejects": 52,
+          "frr": 0.9122807017543859,
+          "frr_wilson_95": [
+            0.8105512290044132,
+            0.9619483282220778
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ]
+    },
+    {
+      "arm": "HARD_NEGATIVE_SAMPLING",
+      "seed": 43,
+      "checkpoint": "artifacts/hard_negative_mining/checkpoints/seed_43.pt",
+      "checkpoint_sha256": "22de844bfc7a61e9e212b4baffa36c45f0fb0ec014a8a0e9fbc353c0baa3cf19",
+      "selected_epoch": 1,
+      "epochs_ran": 7,
+      "best_validation_max_frame_roc_auc": 0.5751393988848089,
+      "sampler_first_epoch": {
+        "epoch": 1,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 284,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "sampler_last_epoch": {
+        "epoch": 7,
+        "total_batches": 9,
+        "positive_presentations": 288,
+        "unique_positives": 267,
+        "available_positives": 267,
+        "presentations_per_positive_mean": 1.0786516853932584,
+        "presentations_per_positive_p50": 1.0,
+        "presentations_per_positive_p95": 2.0,
+        "negative_presentations": 288,
+        "random_source_slots": 144,
+        "hard_source_slots": 144,
+        "random_source_slots_per_batch": 16,
+        "hard_source_slots_per_batch": 16,
+        "unique_random_source_negatives": 144,
+        "unique_hard_source_negatives": 144,
+        "unique_negative_utterances": 283,
+        "available_negatives": 4638,
+        "available_hard_negatives": 464
+      },
+      "clip_metrics": {
+        "count": 3282,
+        "positive_count": 57,
+        "negative_count": 3225,
+        "loss": 0.6926243123958781,
+        "balanced_loss": 0.6929763083173907,
+        "clip_roc_auc": 0.5695797633618931,
+        "clip_average_precision": 0.0301568166965093,
+        "max_frame_roc_auc": 0.5751393988848089
+      },
+      "primary_operating_point": {
+        "threshold": 0.5005646944046022,
+        "positive_count": 57,
+        "false_rejects": 57,
+        "frr": 1.0,
+        "frr_wilson_95": [
+          0.9368611651470209,
+          0.9999999999999998
+        ],
+        "negative_count": 3225,
+        "negative_hours": 3.4999017708333335,
+        "false_activations": 3,
+        "fa_per_hour": 0.8571669139404715,
+        "fa_per_hour_poisson_exact_95": [
+          0.17676842477447427,
+          2.5050054669548105
+        ],
+        "requested_fa_budget_per_hour": 1.0,
+        "maximum_allowed_events": 3,
+        "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+      },
+      "position_frr_at_primary": {
+        "first": {
+          "count": 4,
+          "false_rejects": 4,
+          "frr": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "middle": {
+          "count": 53,
+          "false_rejects": 53,
+          "frr": 1.0,
+          "wilson_95": [
+            0.932418011423458,
+            0.9999999999999999
+          ]
+        },
+        "last": {
+          "count": 0,
+          "false_rejects": 0,
+          "frr": null,
+          "wilson_95": null
+        }
+      },
+      "det_curve": [
+        {
+          "threshold": 0.5005852580070497,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 0,
+          "fa_per_hour": 0.0,
+          "fa_per_hour_poisson_exact_95": [
+            0.0,
+            1.0539951391937505
+          ],
+          "requested_fa_budget_per_hour": 0.0,
+          "maximum_allowed_events": 0,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5005646944046022,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 3,
+          "fa_per_hour": 0.8571669139404715,
+          "fa_per_hour_poisson_exact_95": [
+            0.17676842477447427,
+            2.5050054669548105
+          ],
+          "requested_fa_budget_per_hour": 0.8571669139404715,
+          "maximum_allowed_events": 3,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5005488395690919,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 6,
+          "fa_per_hour": 1.714333827880943,
+          "fa_per_hour_poisson_exact_95": [
+            0.6291303006960042,
+            3.731383015189365
+          ],
+          "requested_fa_budget_per_hour": 2.0,
+          "maximum_allowed_events": 6,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5005163550376893,
+          "positive_count": 57,
+          "false_rejects": 57,
+          "frr": 1.0,
+          "frr_wilson_95": [
+            0.9368611651470209,
+            0.9999999999999998
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 17,
+          "fa_per_hour": 4.857279178996006,
+          "fa_per_hour_poisson_exact_95": [
+            2.82954411810516,
+            7.776974497608764
+          ],
+          "requested_fa_budget_per_hour": 5.0,
+          "maximum_allowed_events": 17,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5004931688308717,
+          "positive_count": 57,
+          "false_rejects": 56,
+          "frr": 0.9824561403508771,
+          "frr_wilson_95": [
+            0.9070925082143229,
+            0.9968963353485918
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 34,
+          "fa_per_hour": 9.714558357992011,
+          "fa_per_hour_poisson_exact_95": [
+            6.727614066427334,
+            13.575121590881235
+          ],
+          "requested_fa_budget_per_hour": 10.0,
+          "maximum_allowed_events": 34,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5004733204841615,
+          "positive_count": 57,
+          "false_rejects": 54,
+          "frr": 0.9473684210526315,
+          "frr_wilson_95": [
+            0.8563044960283646,
+            0.9819397043663383
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 69,
+          "fa_per_hour": 19.714839020630844,
+          "fa_per_hour_poisson_exact_95": [
+            15.339321521604314,
+            24.950390557462207
+          ],
+          "requested_fa_budget_per_hour": 20.0,
+          "maximum_allowed_events": 69,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        },
+        {
+          "threshold": 0.5004399418830873,
+          "positive_count": 57,
+          "false_rejects": 49,
+          "frr": 0.8596491228070176,
+          "frr_wilson_95": [
+            0.746755353906559,
+            0.9271272385676139
+          ],
+          "negative_count": 3225,
+          "negative_hours": 3.4999017708333335,
+          "false_activations": 174,
+          "fa_per_hour": 49.71568100854735,
+          "fa_per_hour_poisson_exact_95": [
+            42.6029332450474,
+            57.67638020970802
+          ],
+          "requested_fa_budget_per_hour": 50.0,
+          "maximum_allowed_events": 174,
+          "selection_rule": "lowest threshold with observed validation FA events <= floor(budget*T_hours)"
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "RANDOM_NEGATIVE_BASELINE": {
+      "selected_epoch": {
+        "mean": 29.333333333333332,
+        "sample_std": 1.1547005383792515
+      },
+      "clip_roc_auc": {
+        "mean": 0.9608613264427218,
+        "sample_std": 0.005814288836641587
+      },
+      "max_frame_roc_auc": {
+        "mean": 0.9613164694682442,
+        "sample_std": 0.007718811356070793
+      },
+      "primary_frr": {
+        "mean": 0.7953216374269005,
+        "sample_std": 0.08830215713766958
+      },
+      "primary_fa_per_hour": {
+        "mean": 0.8571669139404715,
+        "sample_std": 0.0
+      }
+    },
+    "HARD_NEGATIVE_SAMPLING": {
+      "selected_epoch": {
+        "mean": 10.333333333333334,
+        "sample_std": 16.165807537309522
+      },
+      "clip_roc_auc": {
+        "mean": 0.711812865497076,
+        "sample_std": 0.228833008447281
+      },
+      "max_frame_roc_auc": {
+        "mean": 0.7142844190579809,
+        "sample_std": 0.2280300589191582
+      },
+      "primary_frr": {
+        "mean": 0.9005847953216374,
+        "sample_std": 0.17219218554778315
+      },
+      "primary_fa_per_hour": {
+        "mean": 0.8571669139404715,
+        "sample_std": 0.0
+      }
+    }
+  },
+  "verdict": {
+    "verdict": "REGRESSION",
+    "baseline_mean_frr": 0.7953216374269005,
+    "hard_mean_frr": 0.9005847953216374,
+    "paired_improvement_percentage_points": [
+      10.526315789473683,
+      -29.824561403508774,
+      -12.28070175438597
+    ],
+    "mean_improvement_percentage_points": -10.526315789473687,
+    "improvement_direction_seed_count": 1,
+    "rules": {
+      "STRONG_SUCCESS": "mean hard FRR <= 50%",
+      "HARD_NEGATIVE_SUCCESS": "mean FRR improvement >=15 pp and direction holds in >=2/3 seeds",
+      "PARTIAL_GAIN": "mean improvement >0 but strong/success rule not met",
+      "REGRESSION": "mean FRR worsens by >=5 pp",
+      "NO_GAIN": "remaining non-improving result"
+    }
+  },
+  "det_comparison": [
+    {
+      "requested_budget": 0.0,
+      "baseline_frr": 0.9590643274853801,
+      "baseline_actual_fa": 0.0,
+      "hard_frr": 0.9415204678362573,
+      "hard_actual_fa": 0.0
+    },
+    {
+      "requested_budget": 0.8571669139404715,
+      "baseline_frr": 0.7953216374269005,
+      "baseline_actual_fa": 0.8571669139404715,
+      "hard_frr": 0.9005847953216374,
+      "hard_actual_fa": 0.8571669139404715
+    },
+    {
+      "requested_budget": 2.0,
+      "baseline_frr": 0.7368421052631579,
+      "baseline_actual_fa": 1.714333827880943,
+      "hard_frr": 0.8888888888888888,
+      "hard_actual_fa": 1.714333827880943
+    },
+    {
+      "requested_budget": 5.0,
+      "baseline_frr": 0.6257309941520468,
+      "baseline_actual_fa": 4.857279178996006,
+      "hard_frr": 0.8304093567251462,
+      "hard_actual_fa": 4.857279178996006
+    },
+    {
+      "requested_budget": 10.0,
+      "baseline_frr": 0.49707602339181284,
+      "baseline_actual_fa": 9.714558357992011,
+      "hard_frr": 0.7660818713450293,
+      "hard_actual_fa": 9.714558357992011
+    },
+    {
+      "requested_budget": 20.0,
+      "baseline_frr": 0.3333333333333333,
+      "baseline_actual_fa": 19.714839020630844,
+      "hard_frr": 0.7017543859649122,
+      "hard_actual_fa": 19.714839020630844
+    },
+    {
+      "requested_budget": 50.0,
+      "baseline_frr": 0.1871345029239766,
+      "baseline_actual_fa": 49.71568100854735,
+      "hard_frr": 0.631578947368421,
+      "hard_actual_fa": 49.71568100854735
+    }
+  ],
+  "tails_by_seed": {
+    "baseline": {
+      "17": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.3600192248821253,
+            "p99": 0.755703854560852,
+            "p99.5": 0.8451199150085452,
+            "p99.9": 0.9355187253952012,
+            "mean": 0.06744880168671655,
+            "maximum": 0.9814941883087158,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.1505950689315796,
+            "p25": 0.5062023401260376,
+            "p50": 0.7114338278770447,
+            "mean": 0.6545329458946199,
+            "maximum": 0.998690664768219,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": 0.7726422071456905,
+            "p99": 3.511419429779038,
+            "p99.5": 5.029827995300299,
+            "p99.9": 6.250626205444284,
+            "mean": -3.6153495466755343,
+            "maximum": 7.600804328918457,
+            "count": 3225
+          },
+          "positive": {
+            "p10": -0.6148769974708557,
+            "p25": 2.025391101837158,
+            "p50": 3.546279191970825,
+            "mean": 3.3620189987776574,
+            "maximum": 9.475284576416016,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.6051087856292724,
+          "positive_p25_minus_negative_p99.5": -0.3389175748825076,
+          "positive_p50_minus_negative_p99.9": -0.22408489751815652
+        }
+      },
+      "29": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.6819854259490964,
+            "p99": 0.9291133642196648,
+            "p99.5": 0.9655444526672364,
+            "p99.9": 0.9921886796951294,
+            "mean": 0.12531681408447326,
+            "maximum": 0.9986559748649597,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.38550180792808536,
+            "p25": 0.8444949388504028,
+            "p50": 0.9659628868103027,
+            "mean": 0.8359394230994216,
+            "maximum": 0.999829113483429,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": 2.184504270553588,
+            "p99": 4.769311256408687,
+            "p99.5": 5.580583992004398,
+            "p99.9": 7.968237579345621,
+            "mean": -3.0680239531189897,
+            "maximum": 9.274582862854004,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.8507899999618533,
+            "p25": 3.1354684829711914,
+            "p50": 5.55782413482666,
+            "mean": 5.129243409424498,
+            "maximum": 10.518881797790527,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.5436115562915795,
+          "positive_p25_minus_negative_p99.5": -0.1210495138168336,
+          "positive_p50_minus_negative_p99.9": -0.026225792884826626
+        }
+      },
+      "43": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.7243061780929556,
+            "p99": 0.9577048850059507,
+            "p99.5": 0.9873774266242983,
+            "p99.9": 0.9961621913909912,
+            "mean": 0.14195862699722395,
+            "maximum": 0.9993909597396851,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.29044178724288944,
+            "p25": 0.7280221581459045,
+            "p50": 0.9588475823402405,
+            "mean": 0.8067609447528395,
+            "maximum": 0.9999256134033203,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": 2.4519505977630587,
+            "p99": 5.366878242492661,
+            "p99.5": 6.362879486084013,
+            "p99.9": 7.928568298339784,
+            "mean": -2.649373445032641,
+            "maximum": 9.350069046020508,
+            "count": 3225
+          },
+          "positive": {
+            "p10": -0.14061572551727264,
+            "p25": 3.3169100284576416,
+            "p50": 5.665531158447266,
+            "mean": 4.895624207300052,
+            "maximum": 10.74068832397461,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.6672630977630614,
+          "positive_p25_minus_negative_p99.5": -0.25935526847839374,
+          "positive_p50_minus_negative_p99.9": -0.03731460905075068
+        }
+      }
+    },
+    "hard": {
+      "17": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.13454615771770465,
+            "p99": 0.35476310014724616,
+            "p99.5": 0.5016139125823985,
+            "p99.9": 0.6075045518875107,
+            "mean": 0.058158237183278845,
+            "maximum": 0.7208819389343262,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.11458744853734971,
+            "p25": 0.2920406758785248,
+            "p50": 0.502388060092926,
+            "mean": 0.4638984759517929,
+            "maximum": 0.8878233432769775,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": -0.8848751902580273,
+            "p99": 1.9498302841186341,
+            "p99.5": 3.6904522705078464,
+            "p99.9": 5.309699607849065,
+            "mean": -2.886981447611668,
+            "maximum": 8.3557767868042,
+            "count": 3225
+          },
+          "positive": {
+            "p10": -1.1987623691558837,
+            "p25": 0.994744062423706,
+            "p50": 3.5712928771972656,
+            "mean": 3.5332977426679513,
+            "maximum": 10.545431137084961,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.24017565160989646,
+          "positive_p25_minus_negative_p99.5": -0.20957323670387373,
+          "positive_p50_minus_negative_p99.9": -0.10511649179458471
+        }
+      },
+      "29": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.5172897338867187,
+            "p99": 0.5180909729003906,
+            "p99.5": 0.518260326385498,
+            "p99.9": 0.518656614780426,
+            "mean": 0.5069851641969163,
+            "maximum": 0.5188267230987549,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.4821935653686523,
+            "p25": 0.510959267616272,
+            "p50": 0.5142202377319336,
+            "mean": 0.5099506634369231,
+            "maximum": 0.5181041955947876,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": 0.071207195520401,
+            "p99": 0.07446787416934966,
+            "p99.5": 0.07526717126369477,
+            "p99.9": 0.07646528792381282,
+            "mean": 0.03010461396025133,
+            "maximum": 0.07716608047485352,
+            "count": 3225
+          },
+          "positive": {
+            "p10": -0.07125589996576309,
+            "p25": 0.04622101038694382,
+            "p50": 0.059428609907627106,
+            "mean": 0.04213862006732246,
+            "maximum": 0.07478651404380798,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.03589740753173831,
+          "positive_p25_minus_negative_p99.5": -0.007301058769226043,
+          "positive_p50_minus_negative_p99.9": -0.004436377048492424
+        }
+      },
+      "43": {
+        "max_smoothed_probability": {
+          "negative": {
+            "p95": 0.5004429459571839,
+            "p99": 0.5004946041107178,
+            "p99.5": 0.5005208134651185,
+            "p99.9": 0.5005639066696167,
+            "mean": 0.5001083330960236,
+            "maximum": 0.5005852580070496,
+            "count": 3225
+          },
+          "positive": {
+            "p10": 0.4997761368751526,
+            "p25": 0.50004643201828,
+            "p50": 0.5002413988113403,
+            "mean": 0.5001736366957948,
+            "maximum": 0.5004934668540955,
+            "count": 57
+          }
+        },
+        "raw_max_temporal_logit": {
+          "negative": {
+            "p95": 0.002513398788869381,
+            "p99": 0.002877562958747147,
+            "p99.5": 0.00294501792639494,
+            "p99.9": 0.003306917432695625,
+            "mean": 0.0006963921680526678,
+            "maximum": 0.0034549827687442303,
+            "count": 3225
+          },
+          "positive": {
+            "p10": -0.0008954453282058238,
+            "p25": 0.0002757064066827297,
+            "p50": 0.001338102389127016,
+            "mean": 0.0010405083252280427,
+            "maximum": 0.0030639013275504112,
+            "count": 57
+          }
+        },
+        "probability_gaps": {
+          "positive_p10_minus_negative_p99": -0.0007184672355651789,
+          "positive_p25_minus_negative_p99.5": -0.0004743814468384233,
+          "positive_p50_minus_negative_p99.9": -0.0003225078582763663
+        }
+      }
+    }
+  },
+  "tail_aggregate": {
+    "baseline": {
+      "negative_probability": {
+        "p95": 0.5887702763080591,
+        "p99": 0.8808407012621559,
+        "p99.5": 0.9326805981000267,
+        "p99.9": 0.9746231988271072,
+        "maximum": 0.9931803743044535
+      },
+      "positive_probability": {
+        "p10": 0.2755128880341848,
+        "p25": 0.6929064790407816,
+        "p50": 0.8787480990091959
+      },
+      "negative_raw_logit": {
+        "p95": 1.8030323584874457,
+        "p99": 4.549202976226796,
+        "p99.5": 5.657763824462903,
+        "p99.9": 7.38247736104323,
+        "maximum": 8.74181874593099
+      },
+      "positive_raw_logit": {
+        "p10": 0.03176575899124168,
+        "p25": 2.825923204421997,
+        "p50": 4.923211495081584
+      },
+      "gaps": {
+        "positive_p10_minus_negative_p99": -0.6053278132279711,
+        "positive_p25_minus_negative_p99.5": -0.23977411905924498,
+        "positive_p50_minus_negative_p99.9": -0.09587509981791127
+      }
+    },
+    "hard": {
+      "negative_probability": {
+        "p95": 0.3840929458538691,
+        "p99": 0.4577828923861182,
+        "p99.5": 0.506798350811005,
+        "p99.9": 0.5422416911125179,
+        "maximum": 0.5800979733467102
+      },
+      "positive_probability": {
+        "p10": 0.3655190502603849,
+        "p25": 0.43434879183769226,
+        "p50": 0.5056165655454
+      },
+      "negative_raw_logit": {
+        "p95": -0.27038486531625233,
+        "p99": 0.675725240415577,
+        "p99.5": 1.2562214865659787,
+        "p99.9": 1.7964906044018576,
+        "maximum": 2.812132616682599
+      },
+      "positive_raw_logit": {
+        "p10": -0.42363790481661756,
+        "p25": 0.3470802597391109,
+        "p50": 1.2106865298313398
+      },
+      "gaps": {
+        "positive_p10_minus_negative_p99": -0.09226384212573331,
+        "positive_p25_minus_negative_p99.5": -0.07244955897331273,
+        "positive_p50_minus_negative_p99.9": -0.03662512556711783
+      }
+    }
+  },
+  "telekanal_by_seed": {
+    "baseline": {
+      "17": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.5969941020011902,
+            "p90": 0.9038078784942628,
+            "p95": 0.9647137314081192,
+            "p99": 0.9778610676527023,
+            "mean": 0.5274448061051468,
+            "maximum": 0.9814941883087158,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 3,
+          "false_activation_utterances_at_primary": 3
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.01570775732398033,
+            "p90": 0.182160061597824,
+            "p95": 0.3401961952447887,
+            "p99": 0.6865692281723021,
+            "mean": 0.06312959037762331,
+            "maximum": 0.9375301599502563,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 0,
+          "false_activation_utterances_at_primary": 0
+        }
+      },
+      "29": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.8997276425361633,
+            "p90": 0.9919371724128723,
+            "p95": 0.9946866512298583,
+            "p99": 0.998077797293663,
+            "mean": 0.7798818667729696,
+            "maximum": 0.9986559748649597,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 2,
+          "false_activation_utterances_at_primary": 2
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.02148735523223877,
+            "p90": 0.4332570195198059,
+            "p95": 0.6453759789466857,
+            "p99": 0.9038655078411099,
+            "mean": 0.1191706633550038,
+            "maximum": 0.9925435185432434,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 1,
+          "false_activation_utterances_at_primary": 1
+        }
+      },
+      "43": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.7862483263015747,
+            "p90": 0.9891834199428559,
+            "p95": 0.9954283595085144,
+            "p99": 0.9984811627864838,
+            "mean": 0.686137727399667,
+            "maximum": 0.9993909597396851,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 1,
+          "false_activation_utterances_at_primary": 1
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.037628527730703354,
+            "p90": 0.46110154986381524,
+            "p95": 0.6843200445175168,
+            "p99": 0.9339556276798247,
+            "mean": 0.13684896408264702,
+            "maximum": 0.9978761076927185,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 2,
+          "false_activation_utterances_at_primary": 2
+        }
+      }
+    },
+    "hard": {
+      "17": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.32861505448818207,
+            "p90": 0.5354573488235473,
+            "p95": 0.5580664306879043,
+            "p99": 0.6772771966457368,
+            "mean": 0.33132241691152253,
+            "maximum": 0.7208819389343262,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 1,
+          "false_activation_utterances_at_primary": 1
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.04179935157299042,
+            "p90": 0.10298751294612883,
+            "p95": 0.12730806320905683,
+            "p99": 0.2616410452127451,
+            "mean": 0.055593315307896275,
+            "maximum": 0.6215008497238159,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 2,
+          "false_activation_utterances_at_primary": 2
+        }
+      },
+      "29": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.5115105211734772,
+            "p90": 0.5165840864181519,
+            "p95": 0.5170199364423752,
+            "p99": 0.5182684999704361,
+            "mean": 0.5068986604611079,
+            "maximum": 0.5186966061592102,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 1,
+          "false_activation_utterances_at_primary": 1
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.511775016784668,
+            "p90": 0.5166159987449646,
+            "p95": 0.5172898173332214,
+            "p99": 0.5180809175968171,
+            "mean": 0.5069859764385671,
+            "maximum": 0.5188267230987549,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 2,
+          "false_activation_utterances_at_primary": 2
+        }
+      },
+      "43": {
+        "telekanal": {
+          "score_distribution": {
+            "p50": 0.5000426173210144,
+            "p90": 0.5003966987133026,
+            "p95": 0.5004128277301788,
+            "p99": 0.5004835730791092,
+            "mean": 0.5000781913598379,
+            "maximum": 0.500510036945343,
+            "count": 30
+          },
+          "false_activation_events_at_primary": 0,
+          "false_activation_utterances_at_primary": 0
+        },
+        "all_other_negatives": {
+          "score_distribution": {
+            "p50": 0.5001551508903503,
+            "p90": 0.500412380695343,
+            "p95": 0.5004430532455444,
+            "p99": 0.5004942703247071,
+            "mean": 0.5001086161170207,
+            "maximum": 0.5005852580070496,
+            "count": 3195
+          },
+          "false_activation_events_at_primary": 3,
+          "false_activation_utterances_at_primary": 3
+        }
+      }
+    }
+  },
+  "telekanal_aggregate": {
+    "count": 30,
+    "baseline_mean_fa_events": 2,
+    "hard_mean_fa_events": 0.6666666666666666,
+    "baseline_other_mean_fa_events": 1,
+    "hard_other_mean_fa_events": 2.3333333333333335
+  },
+  "telekanal_score_aggregate": {
+    "baseline": {
+      "telekanal": {
+        "p50": 0.7609900236129761,
+        "p90": 0.9616428236166636,
+        "p95": 0.9849429140488306,
+        "p99": 0.9914733425776163,
+        "maximum": 0.9931803743044535
+      },
+      "all_other_negatives": {
+        "p50": 0.02494121342897415,
+        "p90": 0.3588395436604817,
+        "p95": 0.5566307395696638,
+        "p99": 0.8414634545644122,
+        "maximum": 0.9759832620620728
+      }
+    },
+    "hard": {
+      "telekanal": {
+        "p50": 0.44672273099422455,
+        "p90": 0.5174793779850007,
+        "p95": 0.5251663982868194,
+        "p99": 0.5653430898984274,
+        "maximum": 0.5800295273462931
+      },
+      "all_other_negatives": {
+        "p50": 0.35124317308266956,
+        "p90": 0.3733386307954788,
+        "p95": 0.38168031126260754,
+        "p99": 0.42673874437808973,
+        "maximum": 0.5469709436098734
+      }
+    }
+  },
+  "memorization_by_seed": [
+    {
+      "seed": 17,
+      "mined_train_hard": {
+        "group": "mined TRAIN hard",
+        "before": {
+          "p50": 0.3392573297023773,
+          "p90": 0.6873308420181273,
+          "p95": 0.7972923249006262,
+          "p99": 0.9526852750778199,
+          "mean": 0.3740023803808887,
+          "maximum": 0.9897409081459045,
+          "count": 464
+        },
+        "after": {
+          "p50": 0.05908308923244476,
+          "p90": 0.15339241325855255,
+          "p95": 0.26523544639348967,
+          "p99": 0.5323336988687516,
+          "mean": 0.08617028683235323,
+          "maximum": 0.6118907928466797,
+          "count": 464
+        },
+        "mean_paired_score_reduction": 0.28783209354853545,
+        "median_paired_score_reduction": 0.2629228653386235,
+        "p99_score_reduction": 0.42035157620906827
+      },
+      "non_mined_train_negative": {
+        "group": "non-mined TRAIN negative",
+        "before": {
+          "p50": 0.012149070855230093,
+          "p90": 0.06779954656958581,
+          "p95": 0.11414879746735096,
+          "p99": 0.2727784442901586,
+          "mean": 0.030181925290317293,
+          "maximum": 0.6277880668640137,
+          "count": 4174
+        },
+        "after": {
+          "p50": 0.04270209185779095,
+          "p90": 0.09783861562609675,
+          "p95": 0.11397334747016426,
+          "p99": 0.18205362662672983,
+          "mean": 0.052105069928456704,
+          "maximum": 0.6354537010192871,
+          "count": 4174
+        },
+        "mean_paired_score_reduction": -0.021923144638139415,
+        "median_paired_score_reduction": -0.026453444792423397,
+        "p99_score_reduction": 0.09072481766342874
+      },
+      "untouched_validation_negative": {
+        "group": "untouched VALIDATION negative",
+        "before": {
+          "p50": 0.016018223017454147,
+          "p90": 0.19634298384189594,
+          "p95": 0.3600192248821253,
+          "p99": 0.755703854560852,
+          "mean": 0.06744880168671655,
+          "maximum": 0.9814941883087158,
+          "count": 3225
+        },
+        "after": {
+          "p50": 0.04220765829086304,
+          "p90": 0.10500804781913757,
+          "p95": 0.13454615771770465,
+          "p99": 0.35476310014724616,
+          "mean": 0.058158237183278845,
+          "maximum": 0.7208819389343262,
+          "count": 3225
+        },
+        "mean_paired_score_reduction": 0.009290564503437702,
+        "median_paired_score_reduction": -0.02274501696228981,
+        "p99_score_reduction": 0.4009407544136058
+      }
+    },
+    {
+      "seed": 29,
+      "mined_train_hard": {
+        "group": "mined TRAIN hard",
+        "before": {
+          "p50": 0.6046602725982666,
+          "p90": 0.9282103776931762,
+          "p95": 0.9584079265594482,
+          "p99": 0.9896885639429093,
+          "mean": 0.5960832383194618,
+          "maximum": 0.9995542764663696,
+          "count": 464
+        },
+        "after": {
+          "p50": 0.5111354291439056,
+          "p90": 0.5168033182621002,
+          "p95": 0.5174339890480042,
+          "p99": 0.5179481899738312,
+          "mean": 0.5045128101804133,
+          "maximum": 0.5182709097862244,
+          "count": 464
+        },
+        "mean_paired_score_reduction": 0.09157042813904841,
+        "median_paired_score_reduction": 0.09991240501403809,
+        "p99_score_reduction": 0.4717403739690781
+      },
+      "non_mined_train_negative": {
+        "group": "non-mined TRAIN negative",
+        "before": {
+          "p50": 0.014704081695526838,
+          "p90": 0.2152390629053118,
+          "p95": 0.35342374742031096,
+          "p99": 0.6122789102792731,
+          "mean": 0.06786466783439424,
+          "maximum": 0.9852915406227112,
+          "count": 4174
+        },
+        "after": {
+          "p50": 0.5121562778949738,
+          "p90": 0.5167608976364135,
+          "p95": 0.5173769056797027,
+          "p99": 0.518032938838005,
+          "mean": 0.507100640606469,
+          "maximum": 0.5184803009033203,
+          "count": 4174
+        },
+        "mean_paired_score_reduction": -0.4392359727720747,
+        "median_paired_score_reduction": -0.49757971428334713,
+        "p99_score_reduction": 0.094245971441268
+      },
+      "untouched_validation_negative": {
+        "group": "untouched VALIDATION negative",
+        "before": {
+          "p50": 0.022164076566696167,
+          "p90": 0.452214080095291,
+          "p95": 0.6819854259490964,
+          "p99": 0.9291133642196648,
+          "mean": 0.12531681408447326,
+          "maximum": 0.9986559748649597,
+          "count": 3225
+        },
+        "after": {
+          "p50": 0.5117706060409546,
+          "p90": 0.5166159987449646,
+          "p95": 0.5172897338867187,
+          "p99": 0.5180909729003906,
+          "mean": 0.5069851641969163,
+          "maximum": 0.5188267230987549,
+          "count": 3225
+        },
+        "mean_paired_score_reduction": -0.3816683501124431,
+        "median_paired_score_reduction": -0.4897473454475403,
+        "p99_score_reduction": 0.4110223913192742
+      }
+    },
+    {
+      "seed": 43,
+      "mined_train_hard": {
+        "group": "mined TRAIN hard",
+        "before": {
+          "p50": 0.6520298719406128,
+          "p90": 0.9509566068649292,
+          "p95": 0.9778203576803207,
+          "p99": 0.9973852270841599,
+          "mean": 0.6461180526249367,
+          "maximum": 0.9991516470909119,
+          "count": 464
+        },
+        "after": {
+          "p50": 0.5001018643379211,
+          "p90": 0.5004254341125488,
+          "p95": 0.5004564195871353,
+          "p99": 0.5004946547746658,
+          "mean": 0.5000750888781301,
+          "maximum": 0.5005202889442444,
+          "count": 464
+        },
+        "mean_paired_score_reduction": 0.14604296374680667,
+        "median_paired_score_reduction": 0.15178808569908142,
+        "p99_score_reduction": 0.49689057230949407
+      },
+      "non_mined_train_negative": {
+        "group": "non-mined TRAIN negative",
+        "before": {
+          "p50": 0.02485300414264202,
+          "p90": 0.20318635255098366,
+          "p95": 0.33131060302257537,
+          "p99": 0.6107513910531975,
+          "mean": 0.07973840855268176,
+          "maximum": 0.9200714826583862,
+          "count": 4174
+        },
+        "after": {
+          "p50": 0.5001351833343506,
+          "p90": 0.5004063129425049,
+          "p95": 0.500443360209465,
+          "p99": 0.5005001747608184,
+          "mean": 0.5000951886819662,
+          "maximum": 0.5006025433540344,
+          "count": 4174
+        },
+        "mean_paired_score_reduction": -0.42035678012928446,
+        "median_paired_score_reduction": -0.47526212502270937,
+        "p99_score_reduction": 0.1102512162923791
+      },
+      "untouched_validation_negative": {
+        "group": "untouched VALIDATION negative",
+        "before": {
+          "p50": 0.03882308676838875,
+          "p90": 0.4787374973297119,
+          "p95": 0.7243061780929556,
+          "p99": 0.9577048850059507,
+          "mean": 0.14195862699722395,
+          "maximum": 0.9993909597396851,
+          "count": 3225
+        },
+        "after": {
+          "p50": 0.5001543164253235,
+          "p90": 0.5004122734069825,
+          "p95": 0.5004429459571839,
+          "p99": 0.5004946041107178,
+          "mean": 0.5001083330960236,
+          "maximum": 0.5005852580070496,
+          "count": 3225
+        },
+        "mean_paired_score_reduction": -0.35814970609879976,
+        "median_paired_score_reduction": -0.4613249599933624,
+        "p99_score_reduction": 0.45721028089523297
+      }
+    }
+  ],
+  "memorization_aggregate": {
+    "mined_train_hard": {
+      "label": "mined TRAIN hard",
+      "mean_p99_reduction": 0.4629941741625468,
+      "mean_paired_reduction": 0.17514849514479686,
+      "median_paired_reduction": 0.17154111868391433
+    },
+    "non_mined_train_negative": {
+      "label": "non-mined TRAIN negative",
+      "mean_p99_reduction": 0.09840733513235862,
+      "mean_paired_reduction": -0.2938386325131662,
+      "median_paired_reduction": -0.33309842803282663
+    },
+    "untouched_validation_negative": {
+      "label": "untouched VALIDATION negative",
+      "mean_p99_reduction": 0.42305780887603767,
+      "mean_paired_reduction": -0.24350916390260172,
+      "median_paired_reduction": -0.3246057741343975
+    }
+  },
+  "memorization_verdict": "NO_MEMORIZATION_ONLY_PATTERN",
+  "error_analysis": [
+    {
+      "seed": 17,
+      "previous_fp_disappeared": [
+        "farfield:train:6321",
+        "farfield:train:7017"
+      ],
+      "previous_fp_remained": [
+        "farfield:train:7951"
+      ],
+      "new_fp_appeared": [
+        "farfield:train:5022",
+        "farfield:train:952"
+      ],
+      "top_validation_negatives_before": [
+        {
+          "utterance_id": "farfield:train:7951",
+          "transcript": "афина телеканал квн тв",
+          "score": 0.9814941883087158,
+          "raw_max_temporal_logit": 5.861942291259766,
+          "duration_seconds": 3.5045625,
+          "tokens": [
+            "афина",
+            "телеканал",
+            "квн",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7017",
+          "transcript": "афина открой телеканал супер",
+          "score": 0.9689661860466003,
+          "raw_max_temporal_logit": 7.600804328918457,
+          "duration_seconds": 2.7320625,
+          "tokens": [
+            "афина",
+            "открой",
+            "телеканал",
+            "супер"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6321",
+          "transcript": "смотреть телеканал первый образовательный",
+          "score": 0.9595162868499756,
+          "raw_max_temporal_logit": 7.138311386108398,
+          "duration_seconds": 3.111875,
+          "tokens": [
+            "смотреть",
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8930",
+          "transcript": "афина любимое место отдыха алымовой",
+          "score": 0.9375301599502563,
+          "raw_max_temporal_logit": 5.396501541137695,
+          "duration_seconds": 3.599875,
+          "tokens": [
+            "афина",
+            "любимое",
+            "место",
+            "отдыха",
+            "алымовой"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6116",
+          "transcript": "афина кто участвовал в бою в коралловом море",
+          "score": 0.9285505414009094,
+          "raw_max_temporal_logit": 3.526275634765625,
+          "duration_seconds": 5.5645625,
+          "tokens": [
+            "афина",
+            "кто",
+            "участвовал",
+            "в",
+            "бою",
+            "в",
+            "коралловом",
+            "море"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1393",
+          "transcript": "афина поставь охотник и рыболов",
+          "score": 0.9168985486030579,
+          "raw_max_temporal_logit": 4.54655647277832,
+          "duration_seconds": 2.399125,
+          "tokens": [
+            "афина",
+            "поставь",
+            "охотник",
+            "и",
+            "рыболов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5714",
+          "transcript": "скажи пожалуйста сколько будет стоить три тысячи минус тридцать процентов",
+          "score": 0.9167048931121826,
+          "raw_max_temporal_logit": 5.443487644195557,
+          "duration_seconds": 3.78825,
+          "tokens": [
+            "скажи",
+            "пожалуйста",
+            "сколько",
+            "будет",
+            "стоить",
+            "три",
+            "тысячи",
+            "минус",
+            "тридцать",
+            "процентов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6605",
+          "transcript": "афина к чему это могло привести",
+          "score": 0.9104548692703247,
+          "raw_max_temporal_logit": 3.678783416748047,
+          "duration_seconds": 3.6155625,
+          "tokens": [
+            "афина",
+            "к",
+            "чему",
+            "это",
+            "могло",
+            "привести"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6016",
+          "transcript": "сбер сколько кругов кровообращения имеет кровеносная система человека",
+          "score": 0.8983272314071655,
+          "raw_max_temporal_logit": 5.225594520568848,
+          "duration_seconds": 7.418625,
+          "tokens": [
+            "сбер",
+            "сколько",
+            "кругов",
+            "кровообращения",
+            "имеет",
+            "кровеносная",
+            "система",
+            "человека"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5226",
+          "transcript": "салют смотреть телеканал ржд тв",
+          "score": 0.8976180553436279,
+          "raw_max_temporal_logit": 5.350809097290039,
+          "duration_seconds": 5.55525,
+          "tokens": [
+            "салют",
+            "смотреть",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6818",
+          "transcript": "есть ли она вообще если есть то сколько им лет",
+          "score": 0.8946340084075928,
+          "raw_max_temporal_logit": 4.197951793670654,
+          "duration_seconds": 3.9613125,
+          "tokens": [
+            "есть",
+            "ли",
+            "она",
+            "вообще",
+            "если",
+            "есть",
+            "то",
+            "сколько",
+            "им",
+            "лет"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2576",
+          "transcript": "джой что такое налоговый вычет",
+          "score": 0.877728283405304,
+          "raw_max_temporal_logit": 3.0786948204040527,
+          "duration_seconds": 2.503,
+          "tokens": [
+            "джой",
+            "что",
+            "такое",
+            "налоговый",
+            "вычет"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1675",
+          "transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+          "score": 0.876000165939331,
+          "raw_max_temporal_logit": 4.782377243041992,
+          "duration_seconds": 3.8330625,
+          "tokens": [
+            "сбер",
+            "включи",
+            "пожалуйста",
+            "телевизор",
+            "через",
+            "час",
+            "и",
+            "десять",
+            "минут"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8662",
+          "transcript": "сбер какие фильмы снял и сыграл в них стив бушеми",
+          "score": 0.8704227805137634,
+          "raw_max_temporal_logit": 3.168539524078369,
+          "duration_seconds": 5.2479375,
+          "tokens": [
+            "сбер",
+            "какие",
+            "фильмы",
+            "снял",
+            "и",
+            "сыграл",
+            "в",
+            "них",
+            "стив",
+            "бушеми"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2346",
+          "transcript": "телеканал первый образовательный",
+          "score": 0.8694180846214294,
+          "raw_max_temporal_logit": 5.107274055480957,
+          "duration_seconds": 3.1705625,
+          "tokens": [
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5022",
+          "transcript": "салют какая погода на следующей неделе в барнауле",
+          "score": 0.8546079397201538,
+          "raw_max_temporal_logit": 5.9207305908203125,
+          "duration_seconds": 4.6361875,
+          "tokens": [
+            "салют",
+            "какая",
+            "погода",
+            "на",
+            "следующей",
+            "неделе",
+            "в",
+            "барнауле"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8349",
+          "transcript": "сбер какова комиссия при переводе денег",
+          "score": 0.8454439043998718,
+          "raw_max_temporal_logit": 6.323423385620117,
+          "duration_seconds": 3.2465,
+          "tokens": [
+            "сбер",
+            "какова",
+            "комиссия",
+            "при",
+            "переводе",
+            "денег"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1289",
+          "transcript": "сбер добрый вечер подскажите пожалуйста можно узнать кто мне только что перевел три с половиной тысячи",
+          "score": 0.842743992805481,
+          "raw_max_temporal_logit": 5.3785505294799805,
+          "duration_seconds": 5.8745625,
+          "tokens": [
+            "сбер",
+            "добрый",
+            "вечер",
+            "подскажите",
+            "пожалуйста",
+            "можно",
+            "узнать",
+            "кто",
+            "мне",
+            "только",
+            "что",
+            "перевел",
+            "три",
+            "с",
+            "половиной",
+            "тысячи"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3549",
+          "transcript": "афина вруби телеканал открытый мир",
+          "score": 0.8366468548774719,
+          "raw_max_temporal_logit": 3.4643747806549072,
+          "duration_seconds": 3.5124375,
+          "tokens": [
+            "афина",
+            "вруби",
+            "телеканал",
+            "открытый",
+            "мир"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8430",
+          "transcript": "афина какие виды бортового радиоэлектронного оборудования ты знаешь",
+          "score": 0.8344111442565918,
+          "raw_max_temporal_logit": 3.6386070251464844,
+          "duration_seconds": 5.4174375,
+          "tokens": [
+            "афина",
+            "какие",
+            "виды",
+            "бортового",
+            "радиоэлектронного",
+            "оборудования",
+            "ты",
+            "знаешь"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:239",
+          "transcript": "сбер она мой друг",
+          "score": 0.8320446014404297,
+          "raw_max_temporal_logit": 5.998435974121094,
+          "duration_seconds": 2.0,
+          "tokens": [
+            "сбер",
+            "она",
+            "мой",
+            "друг"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5620",
+          "transcript": "сбер можно ли заблокировать карту",
+          "score": 0.8295483589172363,
+          "raw_max_temporal_logit": 4.200927257537842,
+          "duration_seconds": 3.43125,
+          "tokens": [
+            "сбер",
+            "можно",
+            "ли",
+            "заблокировать",
+            "карту"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5034",
+          "transcript": "мао мао герой чистого",
+          "score": 0.82896488904953,
+          "raw_max_temporal_logit": 3.388779401779175,
+          "duration_seconds": 3.985,
+          "tokens": [
+            "мао",
+            "мао",
+            "герой",
+            "чистого"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3383",
+          "transcript": "хотела поменять пароль на аккаунте слишком сложный",
+          "score": 0.8104615807533264,
+          "raw_max_temporal_logit": 5.036552429199219,
+          "duration_seconds": 3.33525,
+          "tokens": [
+            "хотела",
+            "поменять",
+            "пароль",
+            "на",
+            "аккаунте",
+            "слишком",
+            "сложный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4165",
+          "transcript": "переключить на телеканал ретро",
+          "score": 0.8060585260391235,
+          "raw_max_temporal_logit": 5.418659210205078,
+          "duration_seconds": 2.468125,
+          "tokens": [
+            "переключить",
+            "на",
+            "телеканал",
+            "ретро"
+          ]
+        }
+      ],
+      "top_validation_negatives_after": [
+        {
+          "utterance_id": "farfield:train:7951",
+          "transcript": "афина телеканал квн тв",
+          "score": 0.7208819389343262,
+          "raw_max_temporal_logit": 8.3557767868042,
+          "duration_seconds": 3.5045625,
+          "tokens": [
+            "афина",
+            "телеканал",
+            "квн",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:952",
+          "transcript": "футбол среди юношеских команд две тысячи девятнадцать",
+          "score": 0.6215008497238159,
+          "raw_max_temporal_logit": 5.036397933959961,
+          "duration_seconds": 3.7875,
+          "tokens": [
+            "футбол",
+            "среди",
+            "юношеских",
+            "команд",
+            "две",
+            "тысячи",
+            "девятнадцать"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5022",
+          "transcript": "салют какая погода на следующей неделе в барнауле",
+          "score": 0.6159177422523499,
+          "raw_max_temporal_logit": 2.9882850646972656,
+          "duration_seconds": 4.6361875,
+          "tokens": [
+            "салют",
+            "какая",
+            "погода",
+            "на",
+            "следующей",
+            "неделе",
+            "в",
+            "барнауле"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3006",
+          "transcript": "страна буркина фасо какая там валюта",
+          "score": 0.6096309423446655,
+          "raw_max_temporal_logit": 5.3885908126831055,
+          "duration_seconds": 3.2956875,
+          "tokens": [
+            "страна",
+            "буркина",
+            "фасо",
+            "какая",
+            "там",
+            "валюта"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5811",
+          "transcript": "джой как узнать сколько арест на карте",
+          "score": 0.6001381278038025,
+          "raw_max_temporal_logit": 4.13134765625,
+          "duration_seconds": 4.551625,
+          "tokens": [
+            "джой",
+            "как",
+            "узнать",
+            "сколько",
+            "арест",
+            "на",
+            "карте"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5868",
+          "transcript": "какого года канадский доллар не прекращал падать по отношению к американскому доллару",
+          "score": 0.5928248167037964,
+          "raw_max_temporal_logit": 6.596076011657715,
+          "duration_seconds": 5.901375,
+          "tokens": [
+            "какого",
+            "года",
+            "канадский",
+            "доллар",
+            "не",
+            "прекращал",
+            "падать",
+            "по",
+            "отношению",
+            "к",
+            "американскому",
+            "доллару"
+          ]
+        },
+        {
+          "utterance_id": "farfield:validation:484",
+          "transcript": "афина долгота храм на крови в екатеринбурге",
+          "score": 0.591843843460083,
+          "raw_max_temporal_logit": 4.573696136474609,
+          "duration_seconds": 3.7691875,
+          "tokens": [
+            "афина",
+            "долгота",
+            "храм",
+            "на",
+            "крови",
+            "в",
+            "екатеринбурге"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8151",
+          "transcript": "сбер а можно мне поговорить с джой",
+          "score": 0.5875816345214844,
+          "raw_max_temporal_logit": 3.9005255699157715,
+          "duration_seconds": 3.1366875,
+          "tokens": [
+            "сбер",
+            "а",
+            "можно",
+            "мне",
+            "поговорить",
+            "с",
+            "джой"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6578",
+          "transcript": "телеканал матч страна",
+          "score": 0.5705207586288452,
+          "raw_max_temporal_logit": 4.370323181152344,
+          "duration_seconds": 2.7669375,
+          "tokens": [
+            "телеканал",
+            "матч",
+            "страна"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:718",
+          "transcript": "джой сколько серий в психопаспорте",
+          "score": 0.5445096492767334,
+          "raw_max_temporal_logit": 3.748547077178955,
+          "duration_seconds": 6.3790625,
+          "tokens": [
+            "джой",
+            "сколько",
+            "серий",
+            "в",
+            "психопаспорте"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3245",
+          "transcript": "салют посмотреть телеканал европа плюс тв",
+          "score": 0.5428444743156433,
+          "raw_max_temporal_logit": 4.565526962280273,
+          "duration_seconds": 3.0498125,
+          "tokens": [
+            "салют",
+            "посмотреть",
+            "телеканал",
+            "европа",
+            "плюс",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1892",
+          "transcript": "джой продолжай",
+          "score": 0.53923499584198,
+          "raw_max_temporal_logit": 4.528267860412598,
+          "duration_seconds": 2.2428125,
+          "tokens": [
+            "джой",
+            "продолжай"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6321",
+          "transcript": "смотреть телеканал первый образовательный",
+          "score": 0.5346365571022034,
+          "raw_max_temporal_logit": 6.1895904541015625,
+          "duration_seconds": 3.111875,
+          "tokens": [
+            "смотреть",
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:884",
+          "transcript": "сбер название юра на языке оригинала",
+          "score": 0.5271599292755127,
+          "raw_max_temporal_logit": 2.8669395446777344,
+          "duration_seconds": 7.2024375,
+          "tokens": [
+            "сбер",
+            "название",
+            "юра",
+            "на",
+            "языке",
+            "оригинала"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2499",
+          "transcript": "джой смотреть телеканал открытый мир",
+          "score": 0.5255365371704102,
+          "raw_max_temporal_logit": 4.241169452667236,
+          "duration_seconds": 3.0575625,
+          "tokens": [
+            "джой",
+            "смотреть",
+            "телеканал",
+            "открытый",
+            "мир"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1750",
+          "transcript": "анна комарова",
+          "score": 0.5147324800491333,
+          "raw_max_temporal_logit": 2.7372608184814453,
+          "duration_seconds": 2.0161875,
+          "tokens": [
+            "анна",
+            "комарова"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:666",
+          "transcript": "сбер поставь телеканал ржд тв",
+          "score": 0.5027287602424622,
+          "raw_max_temporal_logit": 4.410493850708008,
+          "duration_seconds": 3.063875,
+          "tokens": [
+            "сбер",
+            "поставь",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8027",
+          "transcript": "телеканал усадьба",
+          "score": 0.49343836307525635,
+          "raw_max_temporal_logit": 2.872978687286377,
+          "duration_seconds": 2.0,
+          "tokens": [
+            "телеканал",
+            "усадьба"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7017",
+          "transcript": "афина открой телеканал супер",
+          "score": 0.48312315344810486,
+          "raw_max_temporal_logit": 3.878786087036133,
+          "duration_seconds": 2.7320625,
+          "tokens": [
+            "афина",
+            "открой",
+            "телеканал",
+            "супер"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:612",
+          "transcript": "сбер сколько можно купить тенге на двести тысяч рублей",
+          "score": 0.464537650346756,
+          "raw_max_temporal_logit": 2.202375888824463,
+          "duration_seconds": 4.314375,
+          "tokens": [
+            "сбер",
+            "сколько",
+            "можно",
+            "купить",
+            "тенге",
+            "на",
+            "двести",
+            "тысяч",
+            "рублей"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3461",
+          "transcript": "сбер найти телеканал футбол",
+          "score": 0.4554268419742584,
+          "raw_max_temporal_logit": 3.4160032272338867,
+          "duration_seconds": 4.639625,
+          "tokens": [
+            "сбер",
+            "найти",
+            "телеканал",
+            "футбол"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5226",
+          "transcript": "салют смотреть телеканал ржд тв",
+          "score": 0.45030540227890015,
+          "raw_max_temporal_logit": 3.034274101257324,
+          "duration_seconds": 5.55525,
+          "tokens": [
+            "салют",
+            "смотреть",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4856",
+          "transcript": "джой повторите пожалуйста",
+          "score": 0.4481120705604553,
+          "raw_max_temporal_logit": 3.921977996826172,
+          "duration_seconds": 3.0059375,
+          "tokens": [
+            "джой",
+            "повторите",
+            "пожалуйста"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:907",
+          "transcript": "салют телеканал наше новое кино",
+          "score": 0.43477874994277954,
+          "raw_max_temporal_logit": 3.727877140045166,
+          "duration_seconds": 5.3739375,
+          "tokens": [
+            "салют",
+            "телеканал",
+            "наше",
+            "новое",
+            "кино"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1675",
+          "transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+          "score": 0.40987181663513184,
+          "raw_max_temporal_logit": 1.6503276824951172,
+          "duration_seconds": 3.8330625,
+          "tokens": [
+            "сбер",
+            "включи",
+            "пожалуйста",
+            "телевизор",
+            "через",
+            "час",
+            "и",
+            "десять",
+            "минут"
+          ]
+        }
+      ],
+      "recurring_tokens_after": [
+        [
+          "афина",
+          1
+        ],
+        [
+          "телеканал",
+          1
+        ],
+        [
+          "квн",
+          1
+        ],
+        [
+          "тв",
+          1
+        ],
+        [
+          "салют",
+          1
+        ],
+        [
+          "какая",
+          1
+        ],
+        [
+          "погода",
+          1
+        ],
+        [
+          "на",
+          1
+        ],
+        [
+          "следующей",
+          1
+        ],
+        [
+          "неделе",
+          1
+        ],
+        [
+          "в",
+          1
+        ],
+        [
+          "барнауле",
+          1
+        ],
+        [
+          "футбол",
+          1
+        ],
+        [
+          "среди",
+          1
+        ],
+        [
+          "юношеских",
+          1
+        ],
+        [
+          "команд",
+          1
+        ],
+        [
+          "две",
+          1
+        ],
+        [
+          "тысячи",
+          1
+        ],
+        [
+          "девятнадцать",
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 29,
+      "previous_fp_disappeared": [
+        "farfield:train:2346",
+        "farfield:train:6321",
+        "farfield:train:8779"
+      ],
+      "previous_fp_remained": [],
+      "new_fp_appeared": [
+        "farfield:train:2540",
+        "farfield:train:6620",
+        "farfield:train:7689"
+      ],
+      "top_validation_negatives_before": [
+        {
+          "utterance_id": "farfield:train:6321",
+          "transcript": "смотреть телеканал первый образовательный",
+          "score": 0.9986559748649597,
+          "raw_max_temporal_logit": 9.274582862854004,
+          "duration_seconds": 3.111875,
+          "tokens": [
+            "смотреть",
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2346",
+          "transcript": "телеканал первый образовательный",
+          "score": 0.9966622591018677,
+          "raw_max_temporal_logit": 7.569636344909668,
+          "duration_seconds": 3.1705625,
+          "tokens": [
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8779",
+          "transcript": "салют название нижнесилезское воеводство на языке оригинала",
+          "score": 0.9925435185432434,
+          "raw_max_temporal_logit": 6.016382217407227,
+          "duration_seconds": 4.998125,
+          "tokens": [
+            "салют",
+            "название",
+            "нижнесилезское",
+            "воеводство",
+            "на",
+            "языке",
+            "оригинала"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4165",
+          "transcript": "переключить на телеканал ретро",
+          "score": 0.9922720193862915,
+          "raw_max_temporal_logit": 8.083297729492188,
+          "duration_seconds": 2.468125,
+          "tokens": [
+            "переключить",
+            "на",
+            "телеканал",
+            "ретро"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7951",
+          "transcript": "афина телеканал квн тв",
+          "score": 0.9918999671936035,
+          "raw_max_temporal_logit": 8.864214897155762,
+          "duration_seconds": 3.5045625,
+          "tokens": [
+            "афина",
+            "телеканал",
+            "квн",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1393",
+          "transcript": "афина поставь охотник и рыболов",
+          "score": 0.9911061525344849,
+          "raw_max_temporal_logit": 6.940119743347168,
+          "duration_seconds": 2.399125,
+          "tokens": [
+            "афина",
+            "поставь",
+            "охотник",
+            "и",
+            "рыболов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6994",
+          "transcript": "афина извлеки корень из ста двадцати одного",
+          "score": 0.9841874837875366,
+          "raw_max_temporal_logit": 5.44467830657959,
+          "duration_seconds": 3.5056875,
+          "tokens": [
+            "афина",
+            "извлеки",
+            "корень",
+            "из",
+            "ста",
+            "двадцати",
+            "одного"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6278",
+          "transcript": "сбер найти телеканал футбол",
+          "score": 0.9832144975662231,
+          "raw_max_temporal_logit": 5.790300369262695,
+          "duration_seconds": 3.4814375,
+          "tokens": [
+            "сбер",
+            "найти",
+            "телеканал",
+            "футбол"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1675",
+          "transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+          "score": 0.9807696342468262,
+          "raw_max_temporal_logit": 5.813234329223633,
+          "duration_seconds": 3.8330625,
+          "tokens": [
+            "сбер",
+            "включи",
+            "пожалуйста",
+            "телевизор",
+            "через",
+            "час",
+            "и",
+            "десять",
+            "минут"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5226",
+          "transcript": "салют смотреть телеканал ржд тв",
+          "score": 0.9759307503700256,
+          "raw_max_temporal_logit": 6.219178199768066,
+          "duration_seconds": 5.55525,
+          "tokens": [
+            "салют",
+            "смотреть",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8349",
+          "transcript": "сбер какова комиссия при переводе денег",
+          "score": 0.9742867946624756,
+          "raw_max_temporal_logit": 6.108511924743652,
+          "duration_seconds": 3.2465,
+          "tokens": [
+            "сбер",
+            "какова",
+            "комиссия",
+            "при",
+            "переводе",
+            "денег"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5714",
+          "transcript": "скажи пожалуйста сколько будет стоить три тысячи минус тридцать процентов",
+          "score": 0.9720432162284851,
+          "raw_max_temporal_logit": 4.562700271606445,
+          "duration_seconds": 3.78825,
+          "tokens": [
+            "скажи",
+            "пожалуйста",
+            "сколько",
+            "будет",
+            "стоить",
+            "три",
+            "тысячи",
+            "минус",
+            "тридцать",
+            "процентов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7022",
+          "transcript": "салют включи телеканал матч тв",
+          "score": 0.9706070423126221,
+          "raw_max_temporal_logit": 5.35630989074707,
+          "duration_seconds": 4.0260625,
+          "tokens": [
+            "салют",
+            "включи",
+            "телеканал",
+            "матч",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1683",
+          "transcript": "валюта коморских островов салют чем была ознаменована вторая половина двухтысячных годов афина какая погода в среду в сосновом бору",
+          "score": 0.9671136736869812,
+          "raw_max_temporal_logit": 5.583721160888672,
+          "duration_seconds": 14.550125,
+          "tokens": [
+            "валюта",
+            "коморских",
+            "островов",
+            "салют",
+            "чем",
+            "была",
+            "ознаменована",
+            "вторая",
+            "половина",
+            "двухтысячных",
+            "годов",
+            "афина",
+            "какая",
+            "погода",
+            "в",
+            "среду",
+            "в",
+            "сосновом",
+            "бору"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8308",
+          "transcript": "салют область агроном",
+          "score": 0.9670318961143494,
+          "raw_max_temporal_logit": 5.4620161056518555,
+          "duration_seconds": 3.129375,
+          "tokens": [
+            "салют",
+            "область",
+            "агроном"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2490",
+          "transcript": "салют где я могу забрать свою карту которая перевыпускается",
+          "score": 0.9664328694343567,
+          "raw_max_temporal_logit": 6.0903472900390625,
+          "duration_seconds": 5.4893125,
+          "tokens": [
+            "салют",
+            "где",
+            "я",
+            "могу",
+            "забрать",
+            "свою",
+            "карту",
+            "которая",
+            "перевыпускается"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3461",
+          "transcript": "сбер найти телеканал футбол",
+          "score": 0.9655980467796326,
+          "raw_max_temporal_logit": 5.600924491882324,
+          "duration_seconds": 4.639625,
+          "tokens": [
+            "сбер",
+            "найти",
+            "телеканал",
+            "футбол"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1289",
+          "transcript": "сбер добрый вечер подскажите пожалуйста можно узнать кто мне только что перевел три с половиной тысячи",
+          "score": 0.9651514291763306,
+          "raw_max_temporal_logit": 6.807568550109863,
+          "duration_seconds": 5.8745625,
+          "tokens": [
+            "сбер",
+            "добрый",
+            "вечер",
+            "подскажите",
+            "пожалуйста",
+            "можно",
+            "узнать",
+            "кто",
+            "мне",
+            "только",
+            "что",
+            "перевел",
+            "три",
+            "с",
+            "половиной",
+            "тысячи"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:334",
+          "transcript": "можно ли найти банкомат рядом с автомойкой",
+          "score": 0.9643613696098328,
+          "raw_max_temporal_logit": 5.512590408325195,
+          "duration_seconds": 4.2415625,
+          "tokens": [
+            "можно",
+            "ли",
+            "найти",
+            "банкомат",
+            "рядом",
+            "с",
+            "автомойкой"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6116",
+          "transcript": "афина кто участвовал в бою в коралловом море",
+          "score": 0.9634716510772705,
+          "raw_max_temporal_logit": 4.380863189697266,
+          "duration_seconds": 5.5645625,
+          "tokens": [
+            "афина",
+            "кто",
+            "участвовал",
+            "в",
+            "бою",
+            "в",
+            "коралловом",
+            "море"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7761",
+          "transcript": "джой когда ногу свело начал работать",
+          "score": 0.955488383769989,
+          "raw_max_temporal_logit": 4.285591125488281,
+          "duration_seconds": 2.6919375,
+          "tokens": [
+            "джой",
+            "когда",
+            "ногу",
+            "свело",
+            "начал",
+            "работать"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3918",
+          "transcript": "афина переведи пожалуйста пятьсот рублей другу андрею",
+          "score": 0.955199122428894,
+          "raw_max_temporal_logit": 5.392447471618652,
+          "duration_seconds": 7.959625,
+          "tokens": [
+            "афина",
+            "переведи",
+            "пожалуйста",
+            "пятьсот",
+            "рублей",
+            "другу",
+            "андрею"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:952",
+          "transcript": "футбол среди юношеских команд две тысячи девятнадцать",
+          "score": 0.9528754949569702,
+          "raw_max_temporal_logit": 4.707979679107666,
+          "duration_seconds": 3.7875,
+          "tokens": [
+            "футбол",
+            "среди",
+            "юношеских",
+            "команд",
+            "две",
+            "тысячи",
+            "девятнадцать"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1750",
+          "transcript": "анна комарова",
+          "score": 0.9508846998214722,
+          "raw_max_temporal_logit": 4.989472389221191,
+          "duration_seconds": 2.0161875,
+          "tokens": [
+            "анна",
+            "комарова"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4743",
+          "transcript": "афина выполни перевод тамаре михайловне две тысячи рублей",
+          "score": 0.9476848244667053,
+          "raw_max_temporal_logit": 4.248668670654297,
+          "duration_seconds": 4.866875,
+          "tokens": [
+            "афина",
+            "выполни",
+            "перевод",
+            "тамаре",
+            "михайловне",
+            "две",
+            "тысячи",
+            "рублей"
+          ]
+        }
+      ],
+      "top_validation_negatives_after": [
+        {
+          "utterance_id": "farfield:train:2540",
+          "transcript": "салют переведи деньги моему родственнику василию",
+          "score": 0.5188267230987549,
+          "raw_max_temporal_logit": 0.07585527002811432,
+          "duration_seconds": 4.1556875,
+          "tokens": [
+            "салют",
+            "переведи",
+            "деньги",
+            "моему",
+            "родственнику",
+            "василию"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6620",
+          "transcript": "салют переключи на телеканал еда",
+          "score": 0.5186966061592102,
+          "raw_max_temporal_logit": 0.07626833021640778,
+          "duration_seconds": 2.8683125,
+          "tokens": [
+            "салют",
+            "переключи",
+            "на",
+            "телеканал",
+            "еда"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7689",
+          "transcript": "салют перевел деньги ошибочно на другой счет как вернуть",
+          "score": 0.51869136095047,
+          "raw_max_temporal_logit": 0.07716608047485352,
+          "duration_seconds": 3.8755,
+          "tokens": [
+            "салют",
+            "перевел",
+            "деньги",
+            "ошибочно",
+            "на",
+            "другой",
+            "счет",
+            "как",
+            "вернуть"
+          ]
+        },
+        {
+          "utterance_id": "farfield:validation:1",
+          "transcript": "сбер облачность вечером",
+          "score": 0.5186854004859924,
+          "raw_max_temporal_logit": 0.07671982049942017,
+          "duration_seconds": 2.8435,
+          "tokens": [
+            "сбер",
+            "облачность",
+            "вечером"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5164",
+          "transcript": "какая валюта у жителей бора бора",
+          "score": 0.5185568928718567,
+          "raw_max_temporal_logit": 0.07652214169502258,
+          "duration_seconds": 2.902625,
+          "tokens": [
+            "какая",
+            "валюта",
+            "у",
+            "жителей",
+            "бора",
+            "бора"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2963",
+          "transcript": "джой где стоял гранд макет россия",
+          "score": 0.5184895992279053,
+          "raw_max_temporal_logit": 0.07673510909080505,
+          "duration_seconds": 4.2794375,
+          "tokens": [
+            "джой",
+            "где",
+            "стоял",
+            "гранд",
+            "макет",
+            "россия"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:105",
+          "transcript": "джой есть на примете интересные места для отпуска",
+          "score": 0.5184422731399536,
+          "raw_max_temporal_logit": 0.07552888989448547,
+          "duration_seconds": 3.6005,
+          "tokens": [
+            "джой",
+            "есть",
+            "на",
+            "примете",
+            "интересные",
+            "места",
+            "для",
+            "отпуска"
+          ]
+        },
+        {
+          "utterance_id": "farfield:validation:300",
+          "transcript": "когда будет готово",
+          "score": 0.5184391736984253,
+          "raw_max_temporal_logit": 0.07500070333480835,
+          "duration_seconds": 2.1371875,
+          "tokens": [
+            "когда",
+            "будет",
+            "готово"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1090",
+          "transcript": "сбер перемешай песни в обратном порядке",
+          "score": 0.518370509147644,
+          "raw_max_temporal_logit": 0.07582968473434448,
+          "duration_seconds": 3.620375,
+          "tokens": [
+            "сбер",
+            "перемешай",
+            "песни",
+            "в",
+            "обратном",
+            "порядке"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3498",
+          "transcript": "афина джангиров родился в россии",
+          "score": 0.5183559656143188,
+          "raw_max_temporal_logit": 0.07579654455184937,
+          "duration_seconds": 3.05075,
+          "tokens": [
+            "афина",
+            "джангиров",
+            "родился",
+            "в",
+            "россии"
+          ]
+        },
+        {
+          "utterance_id": "farfield:validation:346",
+          "transcript": "джой какую валюту брать с собой на каморы",
+          "score": 0.5183245539665222,
+          "raw_max_temporal_logit": 0.07430140674114227,
+          "duration_seconds": 3.46925,
+          "tokens": [
+            "джой",
+            "какую",
+            "валюту",
+            "брать",
+            "с",
+            "собой",
+            "на",
+            "каморы"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:757",
+          "transcript": "какие свободы вероисповедания ты знаешь",
+          "score": 0.5183244943618774,
+          "raw_max_temporal_logit": 0.07529400289058685,
+          "duration_seconds": 3.33025,
+          "tokens": [
+            "какие",
+            "свободы",
+            "вероисповедания",
+            "ты",
+            "знаешь"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7950",
+          "transcript": "боевик с николасом кейджем в главной роли",
+          "score": 0.518308699131012,
+          "raw_max_temporal_logit": 0.07501247525215149,
+          "duration_seconds": 4.543625,
+          "tokens": [
+            "боевик",
+            "с",
+            "николасом",
+            "кейджем",
+            "в",
+            "главной",
+            "роли"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5593",
+          "transcript": "афина что такое инвестиционный пай",
+          "score": 0.5182934403419495,
+          "raw_max_temporal_logit": 0.07459361851215363,
+          "duration_seconds": 3.284,
+          "tokens": [
+            "афина",
+            "что",
+            "такое",
+            "инвестиционный",
+            "пай"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3269",
+          "transcript": "пятьсот рублей можно узнать данные карты",
+          "score": 0.5182745456695557,
+          "raw_max_temporal_logit": 0.07599306106567383,
+          "duration_seconds": 2.6888125,
+          "tokens": [
+            "пятьсот",
+            "рублей",
+            "можно",
+            "узнать",
+            "данные",
+            "карты"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3556",
+          "transcript": "как расплачиваться на украине",
+          "score": 0.5182640552520752,
+          "raw_max_temporal_logit": 0.0748884379863739,
+          "duration_seconds": 2.878375,
+          "tokens": [
+            "как",
+            "расплачиваться",
+            "на",
+            "украине"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1348",
+          "transcript": "салют что такое акт провозглашения независимости украины",
+          "score": 0.5182613134384155,
+          "raw_max_temporal_logit": 0.07494185864925385,
+          "duration_seconds": 4.612625,
+          "tokens": [
+            "салют",
+            "что",
+            "такое",
+            "акт",
+            "провозглашения",
+            "независимости",
+            "украины"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8457",
+          "transcript": "джой какое свойство алмаза находит свое применение в промышленности",
+          "score": 0.5182530879974365,
+          "raw_max_temporal_logit": 0.07578685879707336,
+          "duration_seconds": 4.1438125,
+          "tokens": [
+            "джой",
+            "какое",
+            "свойство",
+            "алмаза",
+            "находит",
+            "свое",
+            "применение",
+            "в",
+            "промышленности"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5393",
+          "transcript": "джой скажи пожалуйста какой баланс на моей карте",
+          "score": 0.5182502865791321,
+          "raw_max_temporal_logit": 0.07393708825111389,
+          "duration_seconds": 3.43175,
+          "tokens": [
+            "джой",
+            "скажи",
+            "пожалуйста",
+            "какой",
+            "баланс",
+            "на",
+            "моей",
+            "карте"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3646",
+          "transcript": "джуд лоу играл в театре",
+          "score": 0.5182430148124695,
+          "raw_max_temporal_logit": 0.07626008987426758,
+          "duration_seconds": 2.4295,
+          "tokens": [
+            "джуд",
+            "лоу",
+            "играл",
+            "в",
+            "театре"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:9389",
+          "transcript": "джой без меня скучно было",
+          "score": 0.5181784629821777,
+          "raw_max_temporal_logit": 0.07513774931430817,
+          "duration_seconds": 2.7699375,
+          "tokens": [
+            "джой",
+            "без",
+            "меня",
+            "скучно",
+            "было"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7422",
+          "transcript": "какая погода продержится до конца дня",
+          "score": 0.5181779265403748,
+          "raw_max_temporal_logit": 0.07367610931396484,
+          "duration_seconds": 2.9909375,
+          "tokens": [
+            "какая",
+            "погода",
+            "продержится",
+            "до",
+            "конца",
+            "дня"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3199",
+          "transcript": "афина",
+          "score": 0.5181669592857361,
+          "raw_max_temporal_logit": 0.074118971824646,
+          "duration_seconds": 2.0,
+          "tokens": [
+            "афина"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7395",
+          "transcript": "сбер включи рахматуллаева",
+          "score": 0.5181547999382019,
+          "raw_max_temporal_logit": 0.07465043663978577,
+          "duration_seconds": 2.8558125,
+          "tokens": [
+            "сбер",
+            "включи",
+            "рахматуллаева"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8687",
+          "transcript": "афина здравствуйте как мне подключить бонус спасибо",
+          "score": 0.5181515216827393,
+          "raw_max_temporal_logit": 0.07412425428628922,
+          "duration_seconds": 4.3313125,
+          "tokens": [
+            "афина",
+            "здравствуйте",
+            "как",
+            "мне",
+            "подключить",
+            "бонус",
+            "спасибо"
+          ]
+        }
+      ],
+      "recurring_tokens_after": [
+        [
+          "салют",
+          3
+        ],
+        [
+          "деньги",
+          2
+        ],
+        [
+          "на",
+          2
+        ],
+        [
+          "перевел",
+          1
+        ],
+        [
+          "ошибочно",
+          1
+        ],
+        [
+          "другой",
+          1
+        ],
+        [
+          "счет",
+          1
+        ],
+        [
+          "как",
+          1
+        ],
+        [
+          "вернуть",
+          1
+        ],
+        [
+          "переключи",
+          1
+        ],
+        [
+          "телеканал",
+          1
+        ],
+        [
+          "еда",
+          1
+        ],
+        [
+          "переведи",
+          1
+        ],
+        [
+          "моему",
+          1
+        ],
+        [
+          "родственнику",
+          1
+        ],
+        [
+          "василию",
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 43,
+      "previous_fp_disappeared": [
+        "farfield:train:6923",
+        "farfield:train:7951",
+        "farfield:train:8662"
+      ],
+      "previous_fp_remained": [],
+      "new_fp_appeared": [
+        "farfield:train:4921",
+        "farfield:train:7137",
+        "farfield:train:7728"
+      ],
+      "top_validation_negatives_before": [
+        {
+          "utterance_id": "farfield:train:7951",
+          "transcript": "афина телеканал квн тв",
+          "score": 0.9993909597396851,
+          "raw_max_temporal_logit": 9.350069046020508,
+          "duration_seconds": 3.5045625,
+          "tokens": [
+            "афина",
+            "телеканал",
+            "квн",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8662",
+          "transcript": "сбер какие фильмы снял и сыграл в них стив бушеми",
+          "score": 0.9978761076927185,
+          "raw_max_temporal_logit": 7.3704328536987305,
+          "duration_seconds": 5.2479375,
+          "tokens": [
+            "сбер",
+            "какие",
+            "фильмы",
+            "снял",
+            "и",
+            "сыграл",
+            "в",
+            "них",
+            "стив",
+            "бушеми"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6923",
+          "transcript": "сбер какие фильмы снял и сыграл в них стив бушеми",
+          "score": 0.9969001412391663,
+          "raw_max_temporal_logit": 6.919992446899414,
+          "duration_seconds": 4.6701875,
+          "tokens": [
+            "сбер",
+            "какие",
+            "фильмы",
+            "снял",
+            "и",
+            "сыграл",
+            "в",
+            "них",
+            "стив",
+            "бушеми"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5226",
+          "transcript": "салют смотреть телеканал ржд тв",
+          "score": 0.9962537288665771,
+          "raw_max_temporal_logit": 6.684469223022461,
+          "duration_seconds": 5.55525,
+          "tokens": [
+            "салют",
+            "смотреть",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8930",
+          "transcript": "афина любимое место отдыха алымовой",
+          "score": 0.9958450794219971,
+          "raw_max_temporal_logit": 6.482728958129883,
+          "duration_seconds": 3.599875,
+          "tokens": [
+            "афина",
+            "любимое",
+            "место",
+            "отдыха",
+            "алымовой"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1289",
+          "transcript": "сбер добрый вечер подскажите пожалуйста можно узнать кто мне только что перевел три с половиной тысячи",
+          "score": 0.9952633380889893,
+          "raw_max_temporal_logit": 8.362394332885742,
+          "duration_seconds": 5.8745625,
+          "tokens": [
+            "сбер",
+            "добрый",
+            "вечер",
+            "подскажите",
+            "пожалуйста",
+            "можно",
+            "узнать",
+            "кто",
+            "мне",
+            "только",
+            "что",
+            "перевел",
+            "три",
+            "с",
+            "половиной",
+            "тысячи"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2576",
+          "transcript": "джой что такое налоговый вычет",
+          "score": 0.9944907426834106,
+          "raw_max_temporal_logit": 5.780173301696777,
+          "duration_seconds": 2.503,
+          "tokens": [
+            "джой",
+            "что",
+            "такое",
+            "налоговый",
+            "вычет"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2346",
+          "transcript": "телеканал первый образовательный",
+          "score": 0.9944195747375488,
+          "raw_max_temporal_logit": 7.61572265625,
+          "duration_seconds": 3.1705625,
+          "tokens": [
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1393",
+          "transcript": "афина поставь охотник и рыболов",
+          "score": 0.9929904341697693,
+          "raw_max_temporal_logit": 8.632179260253906,
+          "duration_seconds": 2.399125,
+          "tokens": [
+            "афина",
+            "поставь",
+            "охотник",
+            "и",
+            "рыболов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6818",
+          "transcript": "есть ли она вообще если есть то сколько им лет",
+          "score": 0.9921472668647766,
+          "raw_max_temporal_logit": 6.869807243347168,
+          "duration_seconds": 3.9613125,
+          "tokens": [
+            "есть",
+            "ли",
+            "она",
+            "вообще",
+            "если",
+            "есть",
+            "то",
+            "сколько",
+            "им",
+            "лет"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6605",
+          "transcript": "афина к чему это могло привести",
+          "score": 0.9908775091171265,
+          "raw_max_temporal_logit": 5.189873695373535,
+          "duration_seconds": 3.6155625,
+          "tokens": [
+            "афина",
+            "к",
+            "чему",
+            "это",
+            "могло",
+            "привести"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5714",
+          "transcript": "скажи пожалуйста сколько будет стоить три тысячи минус тридцать процентов",
+          "score": 0.9898353219032288,
+          "raw_max_temporal_logit": 6.423908233642578,
+          "duration_seconds": 3.78825,
+          "tokens": [
+            "скажи",
+            "пожалуйста",
+            "сколько",
+            "будет",
+            "стоить",
+            "три",
+            "тысячи",
+            "минус",
+            "тридцать",
+            "процентов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:8779",
+          "transcript": "салют название нижнесилезское воеводство на языке оригинала",
+          "score": 0.9898010492324829,
+          "raw_max_temporal_logit": 5.848238945007324,
+          "duration_seconds": 4.998125,
+          "tokens": [
+            "салют",
+            "название",
+            "нижнесилезское",
+            "воеводство",
+            "на",
+            "языке",
+            "оригинала"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4328",
+          "transcript": "афина рославль режим работы сбербанка на красноармейской девять",
+          "score": 0.9887641668319702,
+          "raw_max_temporal_logit": 5.781835556030273,
+          "duration_seconds": 5.0933125,
+          "tokens": [
+            "афина",
+            "рославль",
+            "режим",
+            "работы",
+            "сбербанка",
+            "на",
+            "красноармейской",
+            "девять"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4021",
+          "transcript": "сбер чем платят у бурундийцев сбер какая рнк может быть химически модифицирована",
+          "score": 0.988732099533081,
+          "raw_max_temporal_logit": 5.246438980102539,
+          "duration_seconds": 9.966125,
+          "tokens": [
+            "сбер",
+            "чем",
+            "платят",
+            "у",
+            "бурундийцев",
+            "сбер",
+            "какая",
+            "рнк",
+            "может",
+            "быть",
+            "химически",
+            "модифицирована"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6727",
+          "transcript": "сбер телеканал ржд тв",
+          "score": 0.9886016249656677,
+          "raw_max_temporal_logit": 5.320058822631836,
+          "duration_seconds": 4.3370625,
+          "tokens": [
+            "сбер",
+            "телеканал",
+            "ржд",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1892",
+          "transcript": "джой продолжай",
+          "score": 0.9876272082328796,
+          "raw_max_temporal_logit": 5.7174577713012695,
+          "duration_seconds": 2.2428125,
+          "tokens": [
+            "джой",
+            "продолжай"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3383",
+          "transcript": "хотела поменять пароль на аккаунте слишком сложный",
+          "score": 0.9855456948280334,
+          "raw_max_temporal_logit": 6.131444931030273,
+          "duration_seconds": 3.33525,
+          "tokens": [
+            "хотела",
+            "поменять",
+            "пароль",
+            "на",
+            "аккаунте",
+            "слишком",
+            "сложный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4165",
+          "transcript": "переключить на телеканал ретро",
+          "score": 0.9820654392242432,
+          "raw_max_temporal_logit": 8.011295318603516,
+          "duration_seconds": 2.468125,
+          "tokens": [
+            "переключить",
+            "на",
+            "телеканал",
+            "ретро"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1675",
+          "transcript": "сбер включи пожалуйста телевизор через час и десять минут",
+          "score": 0.9816007018089294,
+          "raw_max_temporal_logit": 6.448070526123047,
+          "duration_seconds": 3.8330625,
+          "tokens": [
+            "сбер",
+            "включи",
+            "пожалуйста",
+            "телевизор",
+            "через",
+            "час",
+            "и",
+            "десять",
+            "минут"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7404",
+          "transcript": "афина найди телеканал кто есть кто",
+          "score": 0.98117995262146,
+          "raw_max_temporal_logit": 7.6419782638549805,
+          "duration_seconds": 2.706,
+          "tokens": [
+            "афина",
+            "найди",
+            "телеканал",
+            "кто",
+            "есть",
+            "кто"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5152",
+          "transcript": "афина роад контроль",
+          "score": 0.9788745045661926,
+          "raw_max_temporal_logit": 5.646337509155273,
+          "duration_seconds": 2.4998125,
+          "tokens": [
+            "афина",
+            "роад",
+            "контроль"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:5022",
+          "transcript": "салют какая погода на следующей неделе в барнауле",
+          "score": 0.9780896306037903,
+          "raw_max_temporal_logit": 6.519162178039551,
+          "duration_seconds": 4.6361875,
+          "tokens": [
+            "салют",
+            "какая",
+            "погода",
+            "на",
+            "следующей",
+            "неделе",
+            "в",
+            "барнауле"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6321",
+          "transcript": "смотреть телеканал первый образовательный",
+          "score": 0.9740412831306458,
+          "raw_max_temporal_logit": 7.590584754943848,
+          "duration_seconds": 3.111875,
+          "tokens": [
+            "смотреть",
+            "телеканал",
+            "первый",
+            "образовательный"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3549",
+          "transcript": "афина вруби телеканал открытый мир",
+          "score": 0.9708964228630066,
+          "raw_max_temporal_logit": 3.9172513484954834,
+          "duration_seconds": 3.5124375,
+          "tokens": [
+            "афина",
+            "вруби",
+            "телеканал",
+            "открытый",
+            "мир"
+          ]
+        }
+      ],
+      "top_validation_negatives_after": [
+        {
+          "utterance_id": "farfield:train:7728",
+          "transcript": "широта пряные острова",
+          "score": 0.5005852580070496,
+          "raw_max_temporal_logit": 0.0034549827687442303,
+          "duration_seconds": 2.6708125,
+          "tokens": [
+            "широта",
+            "пряные",
+            "острова"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4921",
+          "transcript": "джой алиса сколько осталось до звонка будильника",
+          "score": 0.5005776286125183,
+          "raw_max_temporal_logit": 0.003360189963132143,
+          "duration_seconds": 3.7795,
+          "tokens": [
+            "джой",
+            "алиса",
+            "сколько",
+            "осталось",
+            "до",
+            "звонка",
+            "будильника"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7137",
+          "transcript": "джой где находится штаб квартира ижорские заводы",
+          "score": 0.5005662441253662,
+          "raw_max_temporal_logit": 0.003175024874508381,
+          "duration_seconds": 4.07325,
+          "tokens": [
+            "джой",
+            "где",
+            "находится",
+            "штаб",
+            "квартира",
+            "ижорские",
+            "заводы"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:9049",
+          "transcript": "салют банкомат заехать",
+          "score": 0.500564694404602,
+          "raw_max_temporal_logit": 0.0031247949227690697,
+          "duration_seconds": 2.93725,
+          "tokens": [
+            "салют",
+            "банкомат",
+            "заехать"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:7740",
+          "transcript": "джой",
+          "score": 0.5005611777305603,
+          "raw_max_temporal_logit": 0.003310131374746561,
+          "duration_seconds": 3.6931875,
+          "tokens": [
+            "джой"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4793",
+          "transcript": "афина добрый вечер почему не начисляются бонусы спасибо",
+          "score": 0.500560462474823,
+          "raw_max_temporal_logit": 0.0031594852916896343,
+          "duration_seconds": 3.85,
+          "tokens": [
+            "афина",
+            "добрый",
+            "вечер",
+            "почему",
+            "не",
+            "начисляются",
+            "бонусы",
+            "спасибо"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3525",
+          "transcript": "переведи моей тете евгении валерьевне девятьсот рублей",
+          "score": 0.5005488395690918,
+          "raw_max_temporal_logit": 0.00294520054012537,
+          "duration_seconds": 4.5525,
+          "tokens": [
+            "переведи",
+            "моей",
+            "тете",
+            "евгении",
+            "валерьевне",
+            "девятьсот",
+            "рублей"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:323",
+          "transcript": "джой расскажи интересные факты о древних римлянах",
+          "score": 0.5005453824996948,
+          "raw_max_temporal_logit": 0.003421221859753132,
+          "duration_seconds": 3.7336875,
+          "tokens": [
+            "джой",
+            "расскажи",
+            "интересные",
+            "факты",
+            "о",
+            "древних",
+            "римлянах"
+          ]
+        },
+        {
+          "utterance_id": "farfield:validation:61",
+          "transcript": "сбер веб сайт десять наиболее разыскиваемых фбр беглецов",
+          "score": 0.5005396008491516,
+          "raw_max_temporal_logit": 0.003295783419162035,
+          "duration_seconds": 4.3195,
+          "tokens": [
+            "сбер",
+            "веб",
+            "сайт",
+            "десять",
+            "наиболее",
+            "разыскиваемых",
+            "фбр",
+            "беглецов"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2908",
+          "transcript": "возьми талон к врачу",
+          "score": 0.5005345940589905,
+          "raw_max_temporal_logit": 0.003088842611759901,
+          "duration_seconds": 2.2746875,
+          "tokens": [
+            "возьми",
+            "талон",
+            "к",
+            "врачу"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3126",
+          "transcript": "джой привет как дела у твоего приятеля",
+          "score": 0.5005276203155518,
+          "raw_max_temporal_logit": 0.003177070990204811,
+          "duration_seconds": 3.78425,
+          "tokens": [
+            "джой",
+            "привет",
+            "как",
+            "дела",
+            "у",
+            "твоего",
+            "приятеля"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4033",
+          "transcript": "джой когда будет готова моя карта",
+          "score": 0.5005274415016174,
+          "raw_max_temporal_logit": 0.0027596745640039444,
+          "duration_seconds": 3.091625,
+          "tokens": [
+            "джой",
+            "когда",
+            "будет",
+            "готова",
+            "моя",
+            "карта"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:516",
+          "transcript": "сбер где находится антарктида",
+          "score": 0.5005249977111816,
+          "raw_max_temporal_logit": 0.003030848689377308,
+          "duration_seconds": 3.4491875,
+          "tokens": [
+            "сбер",
+            "где",
+            "находится",
+            "антарктида"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1136",
+          "transcript": "джой в каком регионе находится город прямого подчинения тегу",
+          "score": 0.5005246996879578,
+          "raw_max_temporal_logit": 0.0028998958878219128,
+          "duration_seconds": 4.5556875,
+          "tokens": [
+            "джой",
+            "в",
+            "каком",
+            "регионе",
+            "находится",
+            "город",
+            "прямого",
+            "подчинения",
+            "тегу"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1898",
+          "transcript": "салют здравствуйте скажите пожалуйста как отключить мобильный банк",
+          "score": 0.500523567199707,
+          "raw_max_temporal_logit": 0.0028814231045544147,
+          "duration_seconds": 8.719375,
+          "tokens": [
+            "салют",
+            "здравствуйте",
+            "скажите",
+            "пожалуйста",
+            "как",
+            "отключить",
+            "мобильный",
+            "банк"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4852",
+          "transcript": "джой найти ближайший банк для снятия наличных",
+          "score": 0.5005217790603638,
+          "raw_max_temporal_logit": 0.002801099792122841,
+          "duration_seconds": 4.6159375,
+          "tokens": [
+            "джой",
+            "найти",
+            "ближайший",
+            "банк",
+            "для",
+            "снятия",
+            "наличных"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:1363",
+          "transcript": "можно мне воспользоваться работой таймера салют",
+          "score": 0.5005214214324951,
+          "raw_max_temporal_logit": 0.0029646074399352074,
+          "duration_seconds": 8.865875,
+          "tokens": [
+            "можно",
+            "мне",
+            "воспользоваться",
+            "работой",
+            "таймера",
+            "салют"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4664",
+          "transcript": "сбербанк капитал это дочерняя компания сбербанка",
+          "score": 0.5005163550376892,
+          "raw_max_temporal_logit": 0.0029244725592434406,
+          "duration_seconds": 4.9549375,
+          "tokens": [
+            "сбербанк",
+            "капитал",
+            "это",
+            "дочерняя",
+            "компания",
+            "сбербанка"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3069",
+          "transcript": "джой кто руководит мок",
+          "score": 0.5005146861076355,
+          "raw_max_temporal_logit": 0.003076443448662758,
+          "duration_seconds": 2.4985,
+          "tokens": [
+            "джой",
+            "кто",
+            "руководит",
+            "мок"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4721",
+          "transcript": "джой как используется перископ",
+          "score": 0.5005123019218445,
+          "raw_max_temporal_logit": 0.0028822114691138268,
+          "duration_seconds": 3.0479375,
+          "tokens": [
+            "джой",
+            "как",
+            "используется",
+            "перископ"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6578",
+          "transcript": "телеканал матч страна",
+          "score": 0.500510036945343,
+          "raw_max_temporal_logit": 0.0028632227331399918,
+          "duration_seconds": 2.7669375,
+          "tokens": [
+            "телеканал",
+            "матч",
+            "страна"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:3874",
+          "transcript": "сбер кто режиссер сериала сирена",
+          "score": 0.5005090236663818,
+          "raw_max_temporal_logit": 0.002578780520707369,
+          "duration_seconds": 3.3584375,
+          "tokens": [
+            "сбер",
+            "кто",
+            "режиссер",
+            "сериала",
+            "сирена"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:4808",
+          "transcript": "запустить квн тв",
+          "score": 0.5005068182945251,
+          "raw_max_temporal_logit": 0.0029041264206171036,
+          "duration_seconds": 3.8064375,
+          "tokens": [
+            "запустить",
+            "квн",
+            "тв"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:2490",
+          "transcript": "салют где я могу забрать свою карту которая перевыпускается",
+          "score": 0.500505805015564,
+          "raw_max_temporal_logit": 0.0027995514683425426,
+          "duration_seconds": 5.4893125,
+          "tokens": [
+            "салют",
+            "где",
+            "я",
+            "могу",
+            "забрать",
+            "свою",
+            "карту",
+            "которая",
+            "перевыпускается"
+          ]
+        },
+        {
+          "utterance_id": "farfield:train:6311",
+          "transcript": "афина когда возник президент бразилии",
+          "score": 0.500499427318573,
+          "raw_max_temporal_logit": 0.002828736323863268,
+          "duration_seconds": 7.4139375,
+          "tokens": [
+            "афина",
+            "когда",
+            "возник",
+            "президент",
+            "бразилии"
+          ]
+        }
+      ],
+      "recurring_tokens_after": [
+        [
+          "джой",
+          2
+        ],
+        [
+          "где",
+          1
+        ],
+        [
+          "находится",
+          1
+        ],
+        [
+          "штаб",
+          1
+        ],
+        [
+          "квартира",
+          1
+        ],
+        [
+          "ижорские",
+          1
+        ],
+        [
+          "заводы",
+          1
+        ],
+        [
+          "широта",
+          1
+        ],
+        [
+          "пряные",
+          1
+        ],
+        [
+          "острова",
+          1
+        ],
+        [
+          "алиса",
+          1
+        ],
+        [
+          "сколько",
+          1
+        ],
+        [
+          "осталось",
+          1
+        ],
+        [
+          "до",
+          1
+        ],
+        [
+          "звонка",
+          1
+        ],
+        [
+          "будильника",
+          1
+        ]
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.3.5",
+    "torch": "2.13.0",
+    "device": "cpu"
+  },
+  "stop": "No iterative mining, additional runs, or sealed evaluation"
+}

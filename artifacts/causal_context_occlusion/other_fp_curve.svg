@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="Helvetica,Arial,sans-serif" font-size="12">
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="74" y="26" font-size="15" font-weight="600" fill="#1f2328">OTHER HIGH-SCORING NEGATIVES — causal context retention (top-50 × 3 seeds)</text>
+<line x1="74" y1="364.0" x2="702" y2="364.0" stroke="#e6e8eb"/>
+<text x="66" y="368.0" text-anchor="end" fill="#57606a">-18.6</text>
+<line x1="74" y1="300.4" x2="702" y2="300.4" stroke="#e6e8eb"/>
+<text x="66" y="304.4" text-anchor="end" fill="#57606a">-14.6</text>
+<line x1="74" y1="236.8" x2="702" y2="236.8" stroke="#e6e8eb"/>
+<text x="66" y="240.8" text-anchor="end" fill="#57606a">-10.6</text>
+<line x1="74" y1="173.2" x2="702" y2="173.2" stroke="#e6e8eb"/>
+<text x="66" y="177.2" text-anchor="end" fill="#57606a">-6.6</text>
+<line x1="74" y1="109.6" x2="702" y2="109.6" stroke="#e6e8eb"/>
+<text x="66" y="113.6" text-anchor="end" fill="#57606a">-2.6</text>
+<line x1="74" y1="46.0" x2="702" y2="46.0" stroke="#e6e8eb"/>
+<text x="66" y="50.0" text-anchor="end" fill="#57606a">1.4</text>
+<line x1="74" y1="67.9" x2="702" y2="67.9" stroke="#8c959f" stroke-dasharray="4 3"/>
+<line x1="74.0" y1="46" x2="74.0" y2="364" stroke="#f2f4f6"/>
+<text x="74.0" y="384" text-anchor="middle" fill="#57606a">105</text>
+<line x1="136.8" y1="46" x2="136.8" y2="364" stroke="#f2f4f6"/>
+<text x="136.8" y="384" text-anchor="middle" fill="#57606a">155</text>
+<line x1="199.6" y1="46" x2="199.6" y2="364" stroke="#f2f4f6"/>
+<text x="199.6" y="384" text-anchor="middle" fill="#57606a">205</text>
+<line x1="262.4" y1="46" x2="262.4" y2="364" stroke="#f2f4f6"/>
+<text x="262.4" y="384" text-anchor="middle" fill="#57606a">255</text>
+<line x1="325.2" y1="46" x2="325.2" y2="364" stroke="#f2f4f6"/>
+<text x="325.2" y="384" text-anchor="middle" fill="#57606a">305</text>
+<line x1="450.8" y1="46" x2="450.8" y2="364" stroke="#f2f4f6"/>
+<text x="450.8" y="384" text-anchor="middle" fill="#57606a">405</text>
+<line x1="576.4" y1="46" x2="576.4" y2="364" stroke="#f2f4f6"/>
+<text x="576.4" y="384" text-anchor="middle" fill="#57606a">505</text>
+<line x1="702.0" y1="46" x2="702.0" y2="364" stroke="#f2f4f6"/>
+<text x="702.0" y="384" text-anchor="middle" fill="#57606a">605</text>
+<text x="388" y="404" text-anchor="middle" fill="#1f2328">retained causal context L (ms), receptive field = 605 ms</text>
+<text x="18" y="205" text-anchor="middle" fill="#1f2328" transform="rotate(-90 18 205)">delta_logit  (occluded − original)</text>
+<polygon points="74.0,267.5 136.8,281.3 199.6,279.6 262.4,251.4 325.2,247.6 450.8,214.8 576.4,114.4 702.0,67.9 702.0,67.9 576.4,177.6 450.8,271.6 325.2,318.6 262.4,318.7 199.6,342.1 136.8,341.5 74.0,330.0" fill="#1f6feb" fill-opacity="0.10"/>
+<polyline points="74.0,294.4 136.8,304.4 199.6,306.7 262.4,287.4 325.2,288.5 450.8,242.4 576.4,153.6 702.0,67.9" fill="none" stroke="#1f6feb" stroke-width="2.2"/>
+<circle cx="74.0" cy="294.4" r="3" fill="#1f6feb"/>
+<circle cx="136.8" cy="304.4" r="3" fill="#1f6feb"/>
+<circle cx="199.6" cy="306.7" r="3" fill="#1f6feb"/>
+<circle cx="262.4" cy="287.4" r="3" fill="#1f6feb"/>
+<circle cx="325.2" cy="288.5" r="3" fill="#1f6feb"/>
+<circle cx="450.8" cy="242.4" r="3" fill="#1f6feb"/>
+<circle cx="576.4" cy="153.6" r="3" fill="#1f6feb"/>
+<circle cx="702.0" cy="67.9" r="3" fill="#1f6feb"/>
+<rect x="86" y="54" width="11" height="11" fill="#1f6feb"/>
+<text x="103" y="64" fill="#1f2328">median delta_logit</text>
+</svg>

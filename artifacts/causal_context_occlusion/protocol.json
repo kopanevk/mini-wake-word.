@@ -1,0 +1,137 @@
+{
+  "experiment": "kanal-causal-context-occlusion-v1",
+  "scope": "read-only diagnostic on frozen CLEAN checkpoints; VALIDATION only",
+  "declared_before_results": true,
+  "no_training": true,
+  "sealed_sets_untouched": [
+    "TEST",
+    "FINAL_FA_HOLDOUT",
+    "PHONETIC_CONFUSABLE"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "receptive_field": {
+    "input_frames": 59,
+    "waveform_ms": 605.0,
+    "output_stride_frames": 2,
+    "output_rate_hz": 50.0,
+    "output_score_time_seconds": "t(j) = 0.025 + 0.020*j",
+    "newest_input_frame_of_output_j": "2*j"
+  },
+  "context_grid": {
+    "relation": "keeping the k newest input frames retains 10*k + 15 ms of causal history",
+    "selection_rule": "smallest achievable L >= requested",
+    "points": [
+      {
+        "requested_ms": 100,
+        "keep_frames": 9,
+        "exact_ms": 105.0
+      },
+      {
+        "requested_ms": 150,
+        "keep_frames": 14,
+        "exact_ms": 155.0
+      },
+      {
+        "requested_ms": 200,
+        "keep_frames": 19,
+        "exact_ms": 205.0
+      },
+      {
+        "requested_ms": 250,
+        "keep_frames": 24,
+        "exact_ms": 255.0
+      },
+      {
+        "requested_ms": 300,
+        "keep_frames": 29,
+        "exact_ms": 305.0
+      },
+      {
+        "requested_ms": 400,
+        "keep_frames": 39,
+        "exact_ms": 405.0
+      },
+      {
+        "requested_ms": 500,
+        "keep_frames": 49,
+        "exact_ms": 505.0
+      },
+      {
+        "requested_ms": 605,
+        "keep_frames": 59,
+        "exact_ms": 605.0
+      }
+    ]
+  },
+  "occlusion": {
+    "domain": "TRAIN-normalized log-Mel features",
+    "baseline_value": 0.0,
+    "baseline_meaning": "TRAIN mean in log-Mel space (frozen TRAIN normalization statistics)",
+    "masked_region": "every input frame strictly older than the retained window",
+    "future_frames_used": false,
+    "mask_optimized": false,
+    "noise_mask": false,
+    "validation_statistics_used": false
+  },
+  "peak_selection": "argmax raw temporal logit over valid outputs of the unmodified full-context pass, per seed",
+  "metric": {
+    "primary": "delta_logit(L) = occluded_logit(L) - original_logit",
+    "probability_view": "sigmoid only, for visualization",
+    "ratios_of_probabilities": false
+  },
+  "effective_context_length": {
+    "definition": "smallest L on the grid with original_logit - occluded_logit(L) <= tolerance",
+    "primary_tolerance_logit": 0.5,
+    "sensitivity_tolerance_logit": 1.0,
+    "note": "diagnostic quantity only; not a claim about the physical receptive field"
+  },
+  "groups": {
+    "TP": "all VALIDATION positives (target family genuinely present)",
+    "TELEKANAL": "all VALIDATION negatives containing the token 'телеканал'",
+    "OTHER_FP": "top-50 VALIDATION negatives by max smoothed probability, per seed, excluding any token containing 'канал'"
+  },
+  "decision_rule": {
+    "FRAGMENT_SUPPORTED": "TP median effective_context_ms <= 250 AND TP median delta_logit at L=305 ms >= -0.5",
+    "FULL_CONTEXT_SUPPORTED": "TP median effective_context_ms >= 400 AND TP median delta_logit at L=205 ms <= -1.0",
+    "MIXED": "neither branch holds, or the three seeds disagree on which branch holds",
+    "INCONCLUSIVE": "a sanity check fails"
+  },
+  "position_control": {
+    "declared_before_results": false,
+    "reason": "added after the cumulative sweep, to rule out the confound that a mean-valued mask suppresses the output wherever it is placed rather than because specific acoustic history was removed",
+    "method": "zero a fixed 10-frame (100 ms) window at varying offsets from the oldest edge of the receptive field; masked area is constant",
+    "offsets_frames": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      49
+    ],
+    "status": "control only; it does not feed the pre-declared decision rule"
+  },
+  "frozen_input_sha256": {
+    "clean/checkpoints/seed_17.pt": "c75e522009bd5d0c9f4a2cf3a37b98f5a5a10ad8193c43d7a189043108d78bf6",
+    "clean/checkpoints/seed_29.pt": "27bcbdfde5d16c4f779283830d0fc8ea1a5a0461b0ad55ff883c26a37a562a0a",
+    "clean/checkpoints/seed_43.pt": "9c53745439276abbe0b52661155658bf6706de3869239fa8dd6f482aaa942010",
+    "splits/development_validation.jsonl": "c611b8cc3ae5edf7b8cfb71fd7b049daf10b3e1ffa246c423d7be8e59db0f0a1",
+    "frontend_stats/train_logmel_stats.npz": "83fe3ff46e6f82865da3ec74044b13ed6653c774768d5d6707ba0a53807ff5c6",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051"
+  },
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.3.5",
+    "torch": "2.13.0",
+    "device": "cpu"
+  }
+}

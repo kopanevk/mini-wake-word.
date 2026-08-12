@@ -1,0 +1,86 @@
+{
+  "branch": "topk_k3",
+  "seed": 17,
+  "selected_epoch_old": 1,
+  "selected_epoch_new": 1,
+  "epochs_ran_new": 7,
+  "checkpoint": "artifacts/checkpoint_selection_diagnostic/checkpoints/topk_k3/seed_17.pt",
+  "checkpoint_sha256": "38e68557c2f6ceacc3083a9534b842f75119848972d9e67034598da7ccbc6f04",
+  "validation_bce": 0.37484145348576314,
+  "validation_bce_definition": "balanced clip BCE for TOP-K(k=3) pooled logits",
+  "validation_frame_roc_auc": 0.5794656991539486,
+  "validation_clip_max_frame_roc_auc": 0.9272830725462304,
+  "common_checkpoint_metric": {
+    "count": 944,
+    "positive_count": 19,
+    "negative_count": 925,
+    "roc_auc": 0.9272830725462304
+  },
+  "branch_validation_metrics": {
+    "count": 944,
+    "positive_count": 19,
+    "negative_count": 925,
+    "loss": 0.26231787773441145,
+    "positive_loss": 0.49208456111189564,
+    "negative_loss": 0.2575983458596307,
+    "balanced_loss": 0.37484145348576314,
+    "roc_auc": 0.9108961593172119,
+    "average_precision": 0.5318909343098107,
+    "positive_pooled_logit_mean": 2.1264920830726624,
+    "positive_pooled_logit_median": 2.647736072540283,
+    "negative_pooled_logit_mean": -2.2427976217483345,
+    "negative_pooled_logit_median": -2.4980547428131104,
+    "positive_pooled_probability_mean": 0.7622025242199371,
+    "negative_pooled_probability_mean": 0.16932521116285762
+  },
+  "validation_inventory": {
+    "positive_count": 19,
+    "positive_hours": 0.024341701388888887,
+    "negative_count": 925,
+    "negative_hours": 1.0070205034722222,
+    "one_event_fa_per_hour_step": 0.9930284403862529,
+    "zero_event_approx_one_sided_95_upper_fa_per_hour": 2.9790853211587587,
+    "zero_event_exact_two_sided_95_upper_fa_per_hour": 3.663162211091651
+  },
+  "operating_points": {
+    "0": {
+      "threshold": 0.965,
+      "frr": 0.8421052631578947,
+      "false_rejects": 16,
+      "fa_per_hour": 0.0,
+      "false_activations": 0
+    },
+    "1": {
+      "threshold": 0.935,
+      "frr": 0.7894736842105263,
+      "false_rejects": 15,
+      "fa_per_hour": 0.9930284403862529,
+      "false_activations": 1
+    },
+    "3.663": {
+      "threshold": 0.8815506696701051,
+      "frr": 0.7368421052631579,
+      "false_rejects": 14,
+      "fa_per_hour": 1.9860568807725059,
+      "false_activations": 2
+    },
+    "10": {
+      "threshold": 0.778087079524994,
+      "frr": 0.5263157894736842,
+      "false_rejects": 10,
+      "fa_per_hour": 4.965142201931265,
+      "false_activations": 5
+    }
+  },
+  "trajectory_reproduction": {
+    "matches_original_for_all_originally_run_epochs": true,
+    "original_epochs_compared": 7,
+    "numeric_values_compared": 112,
+    "maximum_absolute_difference": 0.0,
+    "excluded_fields": [
+      "best",
+      "epoch_seconds"
+    ],
+    "old_history_sha256": "71c1608bfc30597f540a8a679283f585912e9bdd2abf753e39dfe22a68dddb2b"
+  }
+}

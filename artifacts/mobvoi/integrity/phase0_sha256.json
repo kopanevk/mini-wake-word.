@@ -1,0 +1,18 @@
+{
+  "phase0_files_sha256": {
+    "artifacts/mobvoi/phase0/metadata_audit.json": "612463db6dc1b7a6607e9a49f53fa79034fd1f4d0896a68280fd08131724369d",
+    "artifacts/mobvoi/phase0/audio_duration_audit.json": "acd53dbd460b43ca9eeefee482bb9c5bd93c3af456d1e867ffed33d3ceac6531",
+    "artifacts/mobvoi/phase0/train_positive_duration_sample.jsonl": "93c1c7fe41fb8e171518b3d644ffced31c4dc2121ce69152cd3f2dca03f6e45b",
+    "artifacts/mobvoi/phase0/phase0_summary.json": "427ca5dd8065881a6a53f6836aa4ce130095c89350b0cf1c441157ee1dfe4011",
+    "artifacts/mobvoi/protocol.json": "6f511cac35cf26426142b8d6a88f8ac39eef668a31b402fe9da5dbffd708f02a",
+    "src/miniwakeword/mobvoi_phase0.py": "eff7f09e8b1c9a7d2b22a173ccb2dec7affbd95981bc428c77ec693f486b9f5c",
+    "scripts/audit_mobvoi_phase0.py": "f31813fce1d09533520ca4309b035a63c0acc967442b189699b00ca2fb710e2e",
+    "src/miniwakeword/frontend.py": "22214f5cb131b50652978cd82d176cec1d9e3b05a364bd4cde0479ff00338051",
+    "src/miniwakeword/models/baseline.py": "c6b89bccd12438e08e4c2582892acef263ddfae2ab7a4755a1c41b037daa8bb1"
+  },
+  "external_input_sha256": {
+    "bounded_audio_prefix": "eaf62cf8059397998a687cecf96fc4e78ec1ebfb150a472df7d66128765f590c",
+    "vad_model": "e1122837f4154c511485fe0b9c64455f7b929c96fbb8d79fbdb336383ebd3720",
+    "resources_archive": "b6b83fcf038fc73337bf2a9dcf23c38a0c2f989aa8d87dd389efca99b5e5b432"
+  }
+}
